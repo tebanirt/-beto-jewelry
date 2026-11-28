@@ -59,6 +59,8 @@ Rayane : « je commence vraiment à être tanné de toujours te donner des autor
 - **Un plan déjà décidé s'applique sans redemander.** Exemple : Supermetrics, payé pour un seul mois (décision du 22 nov.), est annulé avant son renouvellement, même si l'accès Meta officiel n'est pas fini. Ensuite seulement, l'agent demande la suite : finir l'accès Meta ou repayer Supermetrics.
 - **Claude** : toujours gardé, c'est la base de tout ; toute hausse de prix est signalée à Rayane.
 
+**Liste « À décider par Rayane »** (28 nov. 2026) : table Supabase `decisions`, page `/admin/decisions` (onglet « À décider »). Toute session ou tout agent qui a besoin de Rayane y ajoute une fiche (sujet, question en une ligne, recommandation, 2 ou 3 choix, `urgent` seulement si un client attend aujourd'hui) au lieu de lui demander dans le chat. Rayane répond en lot, une fois par jour ; une réponse donnée est appliquée sans redemander. Le registre des abonnements est sur la même page.
+
 **Lauren** (Rayane, 28 nov. 2026 : « elle agit un peu comme ma comptable aussi, c'est ma femme ») : elle voit tout, marges et décisions d'argent comprises, et reçoit en copie cachée les courriels aux clients. Seule exception : les ventes d'avant la société (§4), qui restent à Rayane.
 
 **Mise en ligne du site** :
