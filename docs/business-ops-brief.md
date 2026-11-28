@@ -236,6 +236,13 @@ Quand quelqu'un réserve via Calendly, Calendly envoie une notification « New E
 
 **Entente avec le comptable (Abraham, confirmée par Rayane le 4 nov. 2026)** : la TPS/TVQ est perçue sur chaque paiement (dépôt, 50 % à l'approbation, solde) **dès maintenant, même avant la réception des numéros** (Abraham l'a confirmé à Rayane au téléphone le 6 nov. 2026 ; avant : « à partir de la réception des numéros ») ; la comptabilité de la société commence avec la première vente taxée. **Tous les coûts et prix donnés par Rayane** (fournisseurs, `pricing_config`, soumissions) **sont avant taxes** (6 nov. 2026) : les marges se calculent avant taxes des deux côtés, puisque les taxes payées aux fournisseurs sont récupérées (CTI/RTI) — garder toutes les factures fournisseurs. Ne plus parler du seuil de 30 000 $ ni des ventes d'avant dans les messages au comptable. La rémunération de Rayane et de Lauren se règle à l'interne, pas avec le comptable. **Fermeture trimestrielle** : le bilan avec le comptable se fait à chaque trimestre (tous les 3 mois), pas chaque mois.
 
+**Dépenses d'entreprise payées avec la carte personnelle** (classement décidé par Rayane le 28 nov. 2026, à partir de son relevé Visa du 22 oct. au 23 nov.) :
+- **100 % entreprise** : pubs Meta (comptes de Rayane et de Lauren), bureaux privés (Swivl Saint-Laurent, 1188 Union), stationnements à Montréal, abonnements logiciels de l'entreprise, équipement acheté sur Amazon (plateau tournant, lumières…), repas pris sur la route pendant le travail (déductibilité à confirmer avec Abraham).
+- **Essence : 90 % entreprise, 10 % personnel** (allers-retours entre les bureaux de Saint-Laurent et du centre-ville, rencontres chez les clients). Un registre de kilométrage la justifie.
+- **Personnel** : SAQ, épicerie, Spotify, gym, Uber, dépanneurs, pharmacie, amendes, intérêts de la carte.
+- Avant le 6 nov. 2026 : déclaration personnelle de Rayane. Depuis : la société rembourse Rayane sur un rapport de dépenses avec les reçus. Les rapports et les relevés vont dans Drive `Comptabilité/{année}/{mois}`.
+- Depuis le 28 nov. 2026, jour où Rayane a reçu sa carte d'entreprise, toute dépense d'entreprise passe sur cette carte.
+
 - QuickBooks / comptabilité et notifications bancaires RBC : après incorporation légale de l'entreprise.
 - Parsing automatique des factures fournisseurs pour calcul de marge : bloqué sur les mêmes clients post-incorporation.
 
