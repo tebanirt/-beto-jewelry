@@ -7,6 +7,7 @@ import { LogoutButton } from "./clients/ClientRowControls";
  */
 
 const SECTIONS = [
+  { key: "decisions", href: "/admin/decisions", label: "À décider" },
   { key: "clients", href: "/admin/clients", label: "Clients" },
   { key: "finances", href: "/admin/finances", label: "Finances" },
   { key: "funnel", href: "/admin/funnel", label: "Formulaire" },

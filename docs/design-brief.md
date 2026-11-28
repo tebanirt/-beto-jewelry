@@ -29,11 +29,11 @@ Luxe moderne, épuré. Pas tape-à-l'œil, pas "bling". La confiance passe avant
 2. **SUGGESTION** — proposer une direction, jamais l'appliquer.
 3. **BROUILLON** — construire une maquette (canvas de design), jamais toucher le code en production.
 4. **APPROBATION** — Beto approuve explicitement avant que ça touche le vrai code ou avant toute fusion vers `main`.
-5. **EXÉCUTION AUTO** — seulement pour des actions explicitement préautorisées par Beto.
+5. **EXÉCUTION AUTO** — seulement pour des actions explicitement préautorisées par Beto. **Préautorisé depuis le 28 nov. 2026** : les mises en ligne de la liste « oui » de la charte d'autonomie (`docs/business-ops-brief.md` §2bis : fautes, liens brisés, images plus légères, SEO technique, bugs, accessibilité, infos déjà approuvées, vraies photos fournies par Beto). Tout ce qui touche la direction visuelle reste soumis aux étapes 1 à 4.
 
 ## 6. Interdits absolus
 
-- Ne jamais modifier le site en direct (`main`) sans l'approbation explicite de Beto.
+- Ne jamais modifier le site en direct (`main`) sans l'approbation explicite de Beto, sauf la liste « oui » de la charte d'autonomie (`docs/business-ops-brief.md` §2bis, 28 nov. 2026).
 - Ne jamais inventer une photo ou un visuel — toujours utiliser ce que Beto fournit, ou un espace réservé clairement identifié comme tel.
 - Ne jamais installer un skill ou outil tiers non vérifié juste "pour essayer" — surtout si ses statistiques (étoiles, popularité) semblent gonflées ou invérifiables.
 - Ne jamais sacrifier la lisibilité ou l'accessibilité pour un effet esthétique.

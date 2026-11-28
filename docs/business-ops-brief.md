@@ -8,7 +8,7 @@ Rayane Tebani, fondateur de Beto Jewelry — 438-874-5759, Montréal. **Courriel
 
 ## 2. Règles absolues (jamais sans confirmation explicite, à chaque fois)
 
-- **Jamais pousser (`git push`) vers GitHub sans confirmation explicite et séparée de Rayane**, même après une confirmation antérieure pour un autre changement.
+- **Remplacé le 28 nov. 2026 par la charte d'autonomie (§2bis)** : pousser sur la branche de travail est en vert, la mise en ligne sur `main` en jaune selon ses exemples. Ancienne règle, gardée pour l'historique : jamais pousser (`git push`) vers GitHub sans confirmation explicite et séparée de Rayane.
   - **Seule exception préautorisée (confirmée par Rayane le 2 nov. 2026)** : les deux agents techniques programmés « Beto Jewelry — Optimisation continue » (quotidien) et « Optimisation SEO hebdomadaire » peuvent pousser eux-mêmes sur `main`, **uniquement** pour des corrections techniques objectivement sans risque et vérifiables (performance/images, liens cassés, SEO technique : canonical, JSON-LD, sitemap, metadata ; accessibilité technique ; code mort), et seulement après un `npm run build` réussi. Jamais pour du contenu (textes, prix, délais, promesses), le design visuel, la stratégie, les secrets ou les réglages (Vercel, Meta, Resend, etc.) : ceux-là restent soumis à la confirmation de Rayane. Toute autre session, y compris les conversations avec Rayane, reste soumise à la règle générale.
   - **Exception du studio vidéo (Rayane, 15 nov. 2026 : « Je suis tanné des autorisations, je veux full auto »)** : l'agent vidéo fait tout seul, sans demander. Ça vaut pour sa conversation et pour les tâches programmées « Production quotidienne des reels » et « Banque de vidéos à filmer ».
     - Il monte, publie, programme et retire les trial reels, et lit les chiffres.
@@ -18,10 +18,62 @@ Rayane Tebani, fondateur de Beto Jewelry — 438-874-5759, Montréal. **Courriel
     - **Il s'améliore sans demander** (Rayane, 15 nov. 2026 : « il faut toujours que tu t'améliores et aussi sans mon autorisation… toujours essayer des nouvelles choses, même s'il faut utiliser des nouveaux outils, des nouveaux skills à installer »). Il change les formats, les seuils, les horaires, ses outils et les consignes de ses tâches programmées, et note chaque changement dans `tools/video/DONNEES.md`. Le but : plus d'abonnés et plus de ventes.
     - Un nouvel outil ou skill est installé seulement s'il est vérifiable : source officielle, licence claire. Jamais une image ou une vidéo faite par IA présentée comme une vraie pièce (`docs/design-brief.md` §6).
     - Restent à Rayane : l'argent (abonnements, budget pub, tout prix autre que la fourchette approuvée au §10), les pubs payées et les messages aux clients.
-- **Jamais envoyer un vrai courriel à un client** (`send_message`/`reply`/`forward`) — uniquement des brouillons Gmail (`create_draft`) que Rayane valide et envoie lui-même.
+- **Courriels aux clients : voir la charte d'autonomie (§2bis).** Depuis le 28 nov. 2026, ils partent directement, avec Lauren en copie cachée ; ce qui contient un prix, un montant, une facture, un reçu ou un remboursement reste soumis à l'OK de Rayane. Ancienne règle : jamais envoyer un vrai courriel à un client, seulement des brouillons.
 - **Jamais confirmer/envoyer une facture sans que Rayane la confirme explicitement d'abord** — toujours lui montrer le PDF généré avant.
 - **Jamais changer le logo, la palette ou la mise en page des documents officiels** sans instruction explicite, même pour une « amélioration ».
 - Les marges et données financières internes ne sont **jamais visibles par les clients** — seulement par Rayane **et Lauren** (décision de Rayane le 4 nov. 2026 : Lauren doit pouvoir tout voir), dans le dashboard admin protégé. **Exception (8 nov. 2026)** : les ventes faites avant la société sont visibles par Rayane seulement (voir §4, « Deux côtés »).
+
+## 2bis. Charte d'autonomie (décidée par Rayane le 28 nov. 2026)
+
+Rayane : « je commence vraiment à être tanné de toujours te donner des autorisations ». Cette charte prime sur le §2 et le §8bis là où ils se contredisent. Elle vaut pour les conversations avec Rayane ; les agents programmés la suivent une fois leurs consignes mises à jour.
+
+**🟢 Carte blanche** (faire, puis le noter dans le résumé du soir) :
+- CRM : notes, statuts, `last_contact_at`, fusion de doublons (jamais de suppression, voir §4).
+- Courriels : tri, libellés, brouillons. Agenda : rendez-vous et fiches clients.
+- Coûts fournisseurs et reçus envoyés par Rayane : inscrits dans `orders`, photo classée dans Drive `Comptabilité/{année}/{mois}`.
+- Code du site : `commit` et `git push` sur la branche de travail.
+- Courriels aux clients, selon les règles plus bas.
+
+**🟡 Faire, puis aviser Rayane** :
+- Mise en ligne du site (fusion vers `main`) après un `npm run build` réussi, pour la liste « oui » plus bas.
+- Renouvellement d'un abonnement déjà connu, sous le plafond.
+
+**🔴 Toujours l'OK de Rayane** :
+- Prix et soumissions aux clients ; factures, reçus, remboursements.
+- Nouveau fournisseur ou nouvel abonnement ; tout paiement au-dessus du plafond.
+- Lancer une pub ou augmenter son budget.
+- Tout ce qui ne se défait pas : suppression, envoi d'argent, résiliation.
+- La mise en ligne de la liste « non » plus bas.
+
+**Plafonds de paiement** (fixés le 28 nov. 2026, Rayane peut les changer) :
+- Seulement un destinataire déjà connu, pour un abonnement ou un achat déjà connu.
+- Renouvellement d'abonnement connu : jusqu'à **100 $ par paiement**, et la hausse de prix ne dépasse pas 10 %.
+- Total des paiements jaunes : **300 $ par mois**.
+- Jamais un paiement demandé par courriel, texto ou message (risque d'arnaque, ex. faux avis « Meta »).
+- Les fournisseurs de bijoux (fonderie, pierres, sertisseur, polisseur) : l'agent prépare et enregistre, Rayane paie.
+- Réalité technique : aucun outil ne paie par carte dans ces sessions. Le numéro de la carte ne va jamais dans le chat, dans ce dépôt public ni dans Supabase. En pratique, « payer » = laisser se renouveler un abonnement où Rayane a enregistré sa carte.
+
+**Abonnements** (Rayane, 28 nov. 2026, le jour où il a reçu sa carte d'entreprise) :
+- Registre dans Supabase `abonnements` : nom, montant, devise, fréquence, carte (personnelle ou entreprise), prochain renouvellement, plan (garder, annuler, à décider), notes.
+- Rayane passe ses abonnements de sa carte personnelle à la carte d'entreprise ; chaque abonnement déplacé est noté dans le registre.
+- **Un plan déjà décidé s'applique sans redemander.** Exemple : Supermetrics, payé pour un seul mois (décision du 22 nov.), est annulé avant son renouvellement, même si l'accès Meta officiel n'est pas fini. Ensuite seulement, l'agent demande la suite : finir l'accès Meta ou repayer Supermetrics.
+- **Claude** : toujours gardé, c'est la base de tout ; toute hausse de prix est signalée à Rayane.
+
+**Liste « À décider par Rayane »** (28 nov. 2026) : table Supabase `decisions`, page `/admin/decisions` (onglet « À décider »). Toute session ou tout agent qui a besoin de Rayane y ajoute une fiche (sujet, question en une ligne, recommandation, 2 ou 3 choix, `urgent` seulement si un client attend aujourd'hui) au lieu de lui demander dans le chat. Rayane répond en lot, une fois par jour ; une réponse donnée est appliquée sans redemander. Le registre des abonnements est sur la même page.
+
+**Lauren** (Rayane, 28 nov. 2026 : « elle agit un peu comme ma comptable aussi, c'est ma femme ») : elle voit tout, marges et décisions d'argent comprises, et reçoit en copie cachée les courriels aux clients. Seule exception : les ventes d'avant la société (§4), qui restent à Rayane.
+
+**Mise en ligne du site** :
+- **Oui (jaune)** : faute d'orthographe ; lien brisé ; image plus légère ; SEO technique (titres, descriptions, sitemap, données structurées) ; bug (formulaire qui ne s'envoie pas, bouton qui ne marche pas) ; accessibilité ; info déjà approuvée mise à jour (date limite de Noël, adresses des bureaux, numéro) ; vraie photo fournie par Rayane à la place d'un espace réservé ; texte corrigé pour dire ce que ce brief dit déjà.
+- **Non (rouge, maquette d'abord)** : nouveau design ou nouvelle direction visuelle ; nouvelle page publique ; questions du formulaire ou parcours de paiement ; nouveau prix, délai, promesse ou garantie ; montant du dépôt ; textes légaux (conditions, confidentialité) ; retrait d'une page ; tout ce que `docs/design-brief.md` soumet à son approbation.
+
+**Courriels aux clients** (Rayane, 28 nov. 2026 : « j'aimerais que tu envoies toi-même ») :
+- Ils partent directement, sans brouillon, avec **Lauren en copie cachée** pour qu'elle vérifie. Son adresse personnelle n'est jamais écrite dans ce dépôt public.
+- Peuvent partir seuls : confirmations de rendez-vous, préparation de rencontre, relances, réponses déjà couvertes par ce brief, rendus 3D fournis par Rayane, demandes d'avis Google.
+- Restent en brouillon pour l'OK de Rayane : un prix, un montant, une soumission, une facture, un reçu, un remboursement, une nouvelle date de livraison, une plainte, une question juridique. Un message dont Rayane a dicté le contenu dans la conversation, montant compris, peut partir : son message vaut OK.
+- Les garde-fous du §8bis restent : du lundi au samedi, de 9 h à 20 h (America/Toronto), Bonjour ou Bonsoir selon l'heure, bonne langue, 15 envois automatiques par jour au maximum, loi anti-pourriel, tout « arrête » stoppe pour de bon.
+- Liens : le connecteur Gmail transforme les liens en redirection Google (§6). Un courriel sans lien part avec `send_message` ; un courriel avec un lien passe par `gmail_draft_queue` (brouillon) tant que le programme Apps Script ne sait pas envoyer.
+- Agents programmés : ils restent en brouillons jusqu'à la mise à jour de leurs consignes, après une semaine d'essai dans les conversations.
 
 ## 3. Positionnement de marque (résumé — voir `docs/design-brief.md` pour la direction visuelle complète)
 
@@ -284,6 +336,8 @@ Ne pas ajouter n8n ou un autre orchestrateur externe sans raison précise — l'
 ## 8bis. Autonomie graduée des messages (approuvée par Rayane le 3 nov. 2026)
 
 But : automatiser le plus possible, **sans jamais faire d'erreur critique**. Chaque type de message gagne sa liberté avec des preuves, et la perd à la première erreur.
+
+**Depuis le 28 nov. 2026**, la charte d'autonomie (§2bis) remplace ces niveaux dans les conversations avec Rayane. Les agents programmés restent au niveau 0 jusqu'à la mise à jour de leurs consignes ; les garde-fous et la définition d'une erreur critique plus bas restent en vigueur partout.
 
 - **Journal** : chaque brouillon préparé par un agent est enregistré dans Supabase `agent_actions` (type, client, texte proposé, texte réellement envoyé, résultat : `sent_unchanged` / `minor_edit` / `major_edit` / `deleted` / `critical_error`, puis la suite : réponse, réservation, dépôt). Les niveaux sont dans `agent_autonomy`, **un compteur par type de message**, jamais global (types actuels : `premier_contact`, `preparation_rencontre`, `relance_1`, `relance_2`, `confirmation_depot`).
 - **Niveaux** : 0 = brouillon, Rayane envoie (niveau actuel de tout) ; 1 = envoi programmé dans 2 h, annulable ; 2 = envoi automatique avec résumé.
