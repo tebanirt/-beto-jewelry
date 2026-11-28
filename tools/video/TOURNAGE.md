@@ -316,3 +316,93 @@ Ce qui rend une vidéo « cinéma » : la lumière, le cadrage, des mouvements l
 **Côté montage (agent vidéo)**
 - Le moteur de montage convertit aujourd'hui la vidéo HDR (HLG) de l'iPhone. **Il ne lit pas encore le Log** : la conversion avec la LUT officielle (Apple Log ou S-Log3) est à ajouter avant le premier tournage en Log, sinon l'image sort grise et délavée.
 - Les fichiers Log (surtout ProRes) sont très lourds : prévoir l'espace de stockage (Google Drive plein le 16 nov. 2026).
+
+## 8. Le plateau Beto : décor, lumière, angles et plans à réutiliser (28 nov. 2026)
+
+Demande de Rayane (28 nov.) : « trouver le meilleur décor… pour les face cam et le contenu, plan complet : background, lumière, résultat espéré, ce qui marche le mieux… quels B-roll je dois avoir obligatoirement… tous les angles possibles ». Base : nos chiffres (`REGLES_CONTENU.md` §1 et §11), l'étude des créateurs du 28 nov. et des guides de tournage (NEEWER, Synthesia, Percify, U.S. Chamber of Commerce ; Photigy et Creative COW pour l'éclat des pierres ; National Jeweler pour l'atelier).
+
+### 8.1 Ce qui marche, d'après nos données et l'étude
+
+- **Un visage et une voix dès 0 s**. Nos reels avec un humain, un avis lu ou un mythe démonté sont sautés par 49 à 55 % des gens ; une bague seule, par 80 à 98 %. Les comptes qui percent (James Ly, les histoires de clients à plusieurs millions de vues) parlent à la caméra, en son original.
+- **Le décor ne crée pas les vues** : c'est l'accroche et l'idée. Le décor sert à 3 choses : la **confiance** (on voit un vrai joaillier dans un vrai lieu), la **reconnaissance** (le même décor à chaque vidéo devient la signature de la marque), et la **qualité perçue**, qui garde les gens quelques secondes de plus.
+- **Un décor simple et profond** bat un décor chargé : un fond à 1,5 ou 2 m, une lampe allumée dans le cadre, une séparation de lumière entre la personne et le fond.
+
+### 8.2 Deux décors fixes, toujours les mêmes
+
+**Décor A, « le bureau » (confiance et luxe)** : pour les explications, les avis lus, les prix, les histoires de clients. C'est le lieu où le client te rencontrera.
+- Fond **foncé et chaud**, jamais noir pur : un mur ou une toile anthracite, brun ou taupe, à 1,5 à 2 m derrière toi. Le noir pur fait disparaître les cheveux et les épaules.
+- Dans le cadre, flous : **une lampe chaude allumée** (la lumière d'ambiance qui donne la profondeur), **un plateau de velours avec 3 ou 4 bagues ou pierres**, une petite plante, et un objet de marque (l'écrin Beto ou un petit logo, jamais au centre).
+- Toi assis, coudes sur une table ou un bureau sombre, les mains visibles (tu peux montrer une bague pendant que tu parles).
+
+**Décor B, « l'établi » (savoir-faire)** : pour la fabrication, les détails techniques, les opinions de joaillier.
+- L'établi en arrière-plan ou de côté : outils, chalumeau, loupe, microscope, plateaux de pierres. Ranger 80 % de l'établi, garder 4 ou 5 outils reconnaissables.
+- Une lampe d'établi allumée dans le cadre.
+- Tu peux être debout ou assis, une pièce ou un outil à la main.
+
+Les deux décors gardent la **même couleur et la même lumière** d'une vidéo à l'autre : c'est ce qui donne l'air « établi » dont parle le brief.
+
+### 8.3 La lumière du face caméra (4 lumières, du plus important au moins important)
+
+| Lumière | Où | Rôle | Avec quoi |
+|---|---|---|---|
+| 1. Principale | Boîte à lumière à 45° de ton visage, un peu au-dessus des yeux, à environ 1 m | Un visage net et doux | Softbox (NEEWER NK103 du §7.3), réglée en 5600 K |
+| 2. Débouchage | De l'autre côté, faible ; ou un carton blanc ou un mur blanc | Adoucir l'ombre, garder du relief | Carton blanc (Dollarama) ou 2e softbox au plus bas |
+| 3. Contre-jour | Derrière toi, en hauteur, du côté opposé à la principale, vers ta tête et tes épaules | Te détacher du fond foncé : c'est ce qui fait « pro » | Petite lampe VL49 |
+| 4. Fond | Une petite lumière chaude dirigée sur le mur, plus la lampe dans le cadre | La profondeur, le côté chaleureux et luxe | Lampe d'ambiance chaude (2700 K) + au besoin une VL49 avec filtre chaud |
+
+- Balance des blancs bloquée à **5600 K** : la lampe chaude du fond paraît dorée, ton visage reste naturel.
+- Plafonnier éteint, jamais de fenêtre dans le dos. Une fenêtre de côté peut servir de lumière principale le jour, mais elle change avec la météo : la softbox donne le même rendu à chaque tournage.
+- Pas de lumière annulaire de face : elle aplatit le visage et se reflète dans les yeux et les lunettes.
+
+### 8.4 Tous les angles (une séance = plusieurs angles du même contenu)
+
+| # | Angle | Objectif | À quoi il sert |
+|---|---|---|---|
+| 1 | Face caméra principal, hauteur des yeux, des épaules au-dessus de la tête, yeux au tiers supérieur | 2x | La voix et le visage dès 0 s (format E) |
+| 2 | Deuxième angle de trois quarts, plus large (un 2e téléphone, même ancien) | 1x | Couper d'un angle à l'autre toutes les 3 à 5 s : le rythme sans effets |
+| 3 | Vue du dessus, sur la table : tes mains, la bague, le croquis, la loupe | 1x ou 2x, sur un bras | Montrer ce dont tu parles, sans couper ta voix |
+| 4 | Gros plan sur la bague ou la pierre | 4x ou macro | Les détails (§7.2) |
+| 5 | Par-dessus ton épaule, sur l'écran MatrixGold | 1x | Le rendu 3D en 48 h (notre mécanisme) |
+| 6 | Point de vue du client (téléphone tenu à hauteur de poitrine) : entrer au bureau, recevoir l'écrin | 0,5x ou 1x | Le spectateur se met à la place du client |
+| 7 | Toi qui marches en ville (Montréal, l'hiver, la rue du bureau) | 1x, en suivant ou de face | L'identité : « Rayane en ville » est notre meilleure pub |
+| 8 | L'établi en gros plan : chalumeau, lime, polissage | 2x ou macro | Le savoir-faire, les transitions |
+
+Règle simple : à chaque tournage face caméra, garder **l'angle 1 et l'angle 3** en même temps. Le reste se fait en séances de plans (§8.5).
+
+### 8.5 Les plans à avoir obligatoirement (à filmer une fois, réutilisés des dizaines de fois)
+
+Chaque plan : 10 à 15 s, stable, en 2 ou 3 angles. Ils servent de fin de vidéo, de transition, de preuve et de première image pour les pubs.
+
+| # | Plan | Réutilisé dans |
+|---|---|---|
+| 1 | **L'écrin Beto qui s'ouvre**, la bague qui brille | Fins, appels à l'action, pubs, histoires (H) |
+| 2 | **La bague glissée à l'annulaire** (mains seulement, jamais l'auriculaire) | Boucles (A), avant le oui (F), pubs |
+| 3 | **Toi qui examines une pierre à la loupe** (visage et loupe) | Confiance, explications (E), mythes |
+| 4 | **Une pince qui pose un diamant** sur un plateau ; des pierres de formes différentes alignées | Comparaisons (D), formes, carats |
+| 5 | **Le rendu 3D qui tourne**, enregistré directement depuis l'ordinateur (pas filmé à l'écran) | « Ton design en 3D en 48 h », histoires |
+| 6 | **Ton croquis à la main** qui devient le rendu 3D | Histoires (H), POV (C) |
+| 7 | **La cire et la fonte** (chez la fonderie, avec son accord) | Fabrication, avant le oui (F) |
+| 8 | **Le sertissage au microscope** (avec l'accord du sertisseur) | Savoir-faire, ralentis |
+| 9 | **Le polissage** (la roue, l'éclat qui apparaît) | Transitions, révélations |
+| 10 | **Le plateau tournant** (déjà en place, §7.2) | Boucles produit (A) |
+| 11 | **Le certificat IGI et l'inscription laser** à la loupe (numéro flouté au montage) | Confiance, labo contre naturel |
+| 12 | **L'accueil au bureau** : la porte, la poignée de main, le café (une personne de dos, jamais un client sans accord) | Histoires, pubs « consultation gratuite » |
+| 13 | **Toi en ville** : marcher, entrer dans l'immeuble du bureau, l'hiver | Pubs, présentation, identité |
+| 14 | **Les tailles comparées sur la main** (1, 2 et 3 ct, à l'annulaire) | Comparaisons (D), questions « laquelle ? » |
+| 15 | **La remise** : le sac ou l'écrin tendu, une réaction (accord écrit du client) | Fin des histoires, avis |
+| 16 | **L'éclat au stylo lumineux** : arc-en-ciel sur la pierre, dans le noir | Premières images, accroches |
+| 17 | **Tes réactions courtes** : sourire, hochement, « wow », sourcil levé (2 s chacune) | Mèmes (G), réponses aux commentaires |
+
+Ordre de tournage proposé : une demi-journée pour les plans 1 à 6, 10, 11, 14, 16 et 17 (au bureau et sur le plateau) ; une sortie pour 7 à 9 (fonderie et sertisseur) ; une marche de 20 minutes pour 12 et 13.
+
+### 8.6 Ce que ça coûte (proposition, l'achat reste à Rayane)
+
+- **Version à 0 $** : le bureau tel quel, une lampe que tu as déjà dans le cadre, la fenêtre de côté comme lumière principale, un carton blanc en débouchage, l'iPhone et le DJI Mic. Ça suffit pour commencer cette semaine.
+- **Version à environ 150 à 250 $** : softbox (si les NEEWER ne sont pas déjà achetées), une petite lampe VL49 pour le contre-jour, une lampe d'ambiance chaude, un plateau en velours pour les bagues, un bras pour la vue du dessus, une toile de fond foncée si le mur du bureau ne convient pas.
+- La caméra Sony (§7.4) n'est pas nécessaire maintenant : la lumière et le décor comptent plus que la caméra.
+
+### 8.7 Le résultat attendu, honnêtement
+
+- **Ce que le décor change** : un look reconnaissable et plus haut de gamme, plus de confiance, et quelques secondes de plus regardées. Objectif mesurable : faire passer le taux de saut des reels face caméra **sous 65 %** (nos meilleurs actuels : 49 à 55 %), et le temps regardé au-dessus de 5 s.
+- **Ce qu'il ne change pas** : une mauvaise accroche reste une mauvaise accroche. Les vues viennent d'abord de l'idée et de la première phrase (`REGLES_CONTENU.md` §10 et §11).
+- **Le vrai gain des plans à réutiliser** : une fois la banque faite, chaque nouvelle explication de 30 s ne demande que l'angle 1 (5 minutes de tournage), et le montage pioche dans les 17 plans. C'est ce qui permet de tenir 3 reels par jour sans refaire une séance à chaque fois.
