@@ -1135,3 +1135,11 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
 - Règles écrites dans `REGLES_CONTENU.md` §10 (fiche Schwartz obligatoire), §11 (étude : @itsjamesly_, @smirostudio et 7 histoires de clients sur TikTok, dont 3 comptes de moins de 8 000 abonnés entre 659 k et 4,38 M de vues), §12 (structure des pubs par niveau de conscience).
 - **Pour le bilan de dimanche (29 nov., 20 h 20)** : la proposition suit §12. Une pub à un public froid ne montre ni la bague ni le prix en premier. « Marquise 2 ct » et « Collection avec prix » sont les candidates à la pause. Les nouvelles pubs dépendent de ce que Rayane filme (l'histoire de Danny avec son accord, « Labo, un faux ? »).
 - Coût de l'étude : 5 crédits Firecrawl (4 reels, 2 comptes, 1 recherche TikTok).
+
+## 50. Vidéo « Website Booking » ajoutée aux pubs de Noël (28 nov. 2026)
+
+- Rayane, 28 nov. : « recommencer la vidéo website booking… ajoute-la à la bundle de 40 $… c'est une vidéo qui a été très bien filmée ».
+- Essai 1, refusé par Meta : un deuxième ensemble de pubs « réservation Calendly » (conversion Schedule du pixel) dans la campagne de Noël. Meta exige le même objectif d'optimisation pour tous les ensembles d'une campagne à budget de campagne au coût le plus bas (erreur 100/1885760).
+- Fait : la version **V1** de la « VIDEO 01 » (vidéo `1587419309352078`, la meilleure d'octobre : 75 clics pour 1 175 impressions, 6,4 %) est ajoutée comme pub du formulaire qualifié de Noël : `52570537675979`, « NOËL | Vidéo 01 Website Booking (V1) | consultation ». Même formulaire (qui mène au Calendly), texte d'origine + « Pour Noël, commande avant le 11 décembre ». Budget inchangé : 40 $ par jour pour toute la campagne. En revue chez Meta au moment de l'ajout.
+- La V3 d'octobre (338 clics pour 1 324 impressions, 22 %) n'est pas retenue : un taux de clics aussi élevé vient presque toujours de clics accidentels.
+- Si Rayane veut une pub qui mène directement au Calendly : rallumer l'ancienne campagne « BETO | WEBSITE BOOKING | OCT 2026 | V1 » (52561385176379) à 10 $ par jour et baisser Noël à 30 $, pour garder 40 $ au total. C'est un changement de budget : il faut son « go ».
