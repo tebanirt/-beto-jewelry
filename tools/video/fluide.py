@@ -77,7 +77,9 @@ def speed_map(speed, dur):
 
 
 def prep(clip, t0, length, eq=""):
-    """60 fps, graded, 1080x1920 window [t0, t0+length] of a clip. Cached by content key."""
+    """60 fps, graded, 1080x1920 window [t0, t0+length] of a clip. Cached by content key. The length is rounded up
+    to the next half second, so a change of tempo (a few % on every segment) reuses the prepared windows."""
+    length = math.ceil(length * 2) / 2
     key = hashlib.sha1(json.dumps([clip, round(t0, 3), round(length, 3), eq, GRADE, MI]).encode()).hexdigest()[:16]
     out = os.path.join(CACHE, f"src_{os.path.basename(clip).split('.')[0]}_{key}.mp4")
     if os.path.exists(out) and os.path.getsize(out) > 1000:
@@ -560,6 +562,7 @@ def render(spec, outdir):
     final = os.path.join(outdir, f"{spec['name']}.mp4")
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", app, "-ss", str(spec.get("music_start", 0)),
                     "-i", mus, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af",
+                    (f"atempo={spec['music_atempo']}," if spec.get("music_atempo") else "") +
                     f"afade=t=in:d=0.15,afade=t=out:st={total - 1.6:.2f}:d=1.6,loudnorm=I=-14:TP=-1.5:LRA=11",
                     "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", final],
                    check=True)
