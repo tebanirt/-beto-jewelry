@@ -30,7 +30,7 @@ Chaque reel est noté sur 10 avant d'être programmé. **Sous 8/10, il ne sort p
 | Rythme | 1 | Un nouveau plan ou un nouveau texte toutes les 1,5 à 3 s. Aucun temps mort. Le texte reste à l'écran le temps d'être lu (`pacing.py`). |
 | Fin | 1 | Une boucle ou un appel clair : une question en commentaire, « envoie-la à… », la consultation gratuite. |
 
-Règles absolues (un seul manquement suffit pour bloquer la publication) : les faits viennent seulement de `FAITS.md` ; toujours « diamant de laboratoire » ; aucun écran d'une autre marque ; aucune image IA présentée comme une vraie pièce ; aucune mention de crédit sauf celles qui sont permises.
+Règles absolues (un seul manquement suffit pour bloquer la publication) : les faits viennent seulement de `FAITS.md` ; toujours « diamant de laboratoire » ; aucun écran d'une autre marque ; aucune image IA présentée comme une vraie pièce ; aucune mention de crédit sauf celles qui sont permises ; **aucun schéma, dessin ou maquette** de pierre ou de bague (Rayane, 29 nov. 2026 : « pas des mock-ups » ; seulement de vraies images, ou un rendu IA photoréaliste de qualité pro, marqué « Illustration » et validé par Rayane).
 
 **Une personne dans la première image (règle resserrée le 29 nov. 2026)** : hors format A, un reel ne sort pas si sa première image ne montre pas le visage de Rayane, ses mains au travail, ou une vraie main qui porte la bague à l'annulaire, même s'il a 8/10. Avant, c'était 2 points sur 10 ; c'est maintenant une condition. Preuve, semaine du 22 au 28 nov. : les 2 reels avec Rayane en première image (T06_avis_parfait, W02_EN_mistakes) ont fait **59,4 % de saut et 120 vues** en moyenne ; les 12 reels sans personne (ceux de plus de 5 vues) ont fait **89,6 % de saut et 53 vues**.
 
