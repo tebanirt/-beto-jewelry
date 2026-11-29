@@ -122,43 +122,60 @@ def seg_shot(s, dur, out):
 
 
 def seg_page(s, dur, out):
-    """Cream magazine page: 900x1350 inset (2:3) at y=330, serif title above, small caps line below."""
-    n = max(1, round(dur * FPS))
-    cx, cy = s.get("center") or center_of(s["clip"], s["start"], dur)
-    ch = 1620
-    y0 = int(min(max(cy * H - ch / 2, 0), H - ch))
-    fc = source(0, s, dur)
-    fc += (f";[src0]crop={W}:{ch}:0:{y0},{zoom(1.0, s.get('zin', 1.1), n, cx, (cy * H - y0) / ch, 900, 1350)},"
-           f"{GRADE},setsar=1[ins]")
-    fc += f";color=c={CREAM}:s={W}x{H}:r={FPS}:d={dur:.3f}[bg];[bg][ins]overlay=90:330:shortest=1[pg]"
+    """Cream magazine page: 900x1350 inset (2:3) at y=330, serif title above, small caps line below.
+    The inset can cut on the beat between several clips ("insets": [[clip, start], ...]) while the title stays."""
+    insets = s.get("insets") or [[s["clip"], s["start"]]]
+    share = dur / len(insets)
+    inputs, fc, labels = [], [], []
+    for k, (clip, st) in enumerate(insets):
+        inputs += ["-i", clip]
+        dk = share
+        nk = max(1, round(dk * FPS))
+        cx, cy = s.get("center") or center_of(clip, st, dk)
+        ch = 1620
+        y0 = int(min(max(cy * H - ch / 2, 0), H - ch))
+        fc.append(source(k, {"start": st}, dk))
+        fc.append(f"[src{k}]scale={W}:{H},crop={W}:{ch}:0:{y0},"
+                  f"{zoom(1.0, s.get('zin', 1.1), nk, cx, (cy * H - y0) / ch, 900, 1350)},{GRADE}"
+                  f"{',' + s['eq'] if s.get('eq') else ''},setsar=1[i{k}]")
+        labels.append(f"[i{k}]")
+    fc.append("".join(labels) + f"concat=n={len(insets)}:v=1:a=0[ins]")
+    fc.append(f"color=c={CREAM}:s={W}x{H}:r={FPS}:d={dur:.3f}[bg];[bg][ins]overlay=90:330:shortest=1[pg]")
+    bare = s.get("bare", False)   # short pages: no small labels (every text must stay on screen at least 2 s)
     texts = [
-        {"text": s.get("num", ""), "font": "sans", "size": 30, "y": 92, "x": "90", "t": 0.05, "color": MUTED},
-        {"text": "BETO JEWELRY", "font": "sans", "size": 30, "y": 92, "x": "w-text_w-90", "t": 0.05, "color": MUTED},
-        {"text": s["title"], "font": "serif", "size": 138, "y": 150, "t": 0.12, "color": INK},
+        {"text": "" if bare else s.get("num", ""), "font": "sans", "size": 30, "y": 92, "x": "90", "t": 0.05,
+         "color": MUTED},
+        {"text": "" if bare else "BETO JEWELRY", "font": "sans", "size": 30, "y": 92, "x": "w-text_w-90", "t": 0.05,
+         "color": MUTED},
+        {"text": s.get("title", ""), "font": "serif", "size": 138, "y": 150, "t": 0.12, "color": INK},
         {"text": s.get("sub", ""), "font": "sans", "size": s.get("sub_size", 34), "y": 1745, "t": 0.45, "color": INK},
     ]
-    fc += (f";[pg]drawbox=x=90:y=1712:w=900:h=2:color={INK}@0.35:t=fill,"
-           + ",".join(dtext(t) for t in texts if t["text"]) + "[t]")
-    encode(["-i", s["clip"]], fc, "t", out, dur)
+    fc.append(f"[pg]drawbox=x=90:y=1712:w=900:h=2:color={INK}@0.35:t=fill"
+              + "".join("," + dtext(t) for t in texts if t["text"]) + "[t]")
+    encode(inputs, ";".join(fc), "t", out, dur)
 
 
 def seg_tri(s, dur, out):
-    """Triptych: three 336x1400 strips (12 px gutters) that slide up one after the other."""
+    """Strips side by side (3 to 5), 1400 px tall with 10 to 12 px gutters, sliding up one after the other."""
     n = max(1, round(dur * FPS))
     inputs, fc = [], []
-    pw, ph, top = 336, 1400, 270
+    m = len(s["clips"])
+    gap = 12 if m <= 3 else 10
+    pw, ph, top = (W - 48 - gap * (m - 1)) // m, 1400, 270
+    left = (W - (pw * m + gap * (m - 1))) // 2
     for k, (clip, st) in enumerate(s["clips"]):
         inputs += ["-i", clip]
         cx, cy = center_of(clip, st, dur)
         cw = round(H * pw / ph)
         x0 = int(min(max(cx * W - cw / 2, 0), W - cw))
         fc.append(source(k, {"start": st}, dur))
-        fc.append(f"[src{k}]crop={cw}:{H}:{x0}:0,{zoom(1.0, 1.08, n, 0.5, cy, pw, ph)},{GRADE},setsar=1[p{k}]")
+        fc.append(f"[src{k}]scale={W}:{H},crop={cw}:{H}:{x0}:0,{zoom(1.0, 1.08, n, 0.5, cy, pw, ph)},{GRADE},"
+                  f"setsar=1[p{k}]")
     fc.append(f"color=c={CREAM}:s={W}x{H}:r={FPS}:d={dur:.3f}[bg0]")
     cur = "bg0"
     step = s.get("stagger", 0.29)
     for k in range(len(s["clips"])):
-        x = 24 + k * (pw + 12)
+        x = left + k * (pw + gap)
         t0 = k * step
         fc.append(f"[{cur}][p{k}]overlay=x={x}:y='{top}+60*max(0,1-(t-{t0})/0.35)':"
                   f"enable='gte(t,{t0})':shortest=1[bg{k + 1}]")
