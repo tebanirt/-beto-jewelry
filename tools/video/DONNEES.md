@@ -1165,3 +1165,24 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - « christmas proposal engagement ring jeweler » : des boucles produit de 5 à 12 s, avec une question de note ou un POV, passent les 750 000 vues sur de tout petits comptes. @akkcento (3 836 abonnés) : « Tu donnes combien à cet ensemble alliance + bague ? », 5 s, 757 000 vues, 34 000 partages. @queensunjewelry2 (242 abonnés) : « Si mon chum me demandait avec cette bague… je dirais OUI », 11 s, 779 000 vues. @diamaura : marquise 3,2 ct, 9 s, 2,7 M de vues et 90 000 enregistrements.
   - **Prochain test du format A**, une seule variable : le texte. Une version avec une question de note (« Tu lui donnes combien sur 10 ? »), contre la même boucle avec le titre seul. À faire sur la prochaine pierre de couleur filmée.
 - **Rien de monté ni de programmé** : aucun plan neuf. Les bagues d'Elliott et d'Ismail attendent l'accord des clients. Toujours programmé : C02_carrousel_carats (ce soir 19 h 30).
+
+## 52. Montage éditorial fluide des 6 bagues, publié le 29 nov. 2026
+
+- **Demande de Rayane** : un « edit pro » des dernières bagues, à partir d'un reel exemple (@adi_visuals006, `DTgPvLbk63L`, style éditorial « Forest Essentials »).
+  - Ses retours : « ça a l'air un peu saccadé… il faut que toute la vidéo soit fluide », « pas de vidéo de pierre, juste les bagues », « ajoute la tête florale de Jobby, pas les shots où ça tremble », « la musique n'est pas assez trendy… gratuit, j'ai pas envie de payer ».
+- **Moteurs** :
+  - `editorial.py` (24 i/s, ffmpeg) : premier essai.
+  - `fluide.py` : le moteur retenu.
+    - Mesure des saccades de la v1 : transitions de 5 images, rampes de vitesse en une image, bandes qui apparaissent d'un coup, zooms de zoompan par pas entiers.
+    - Ce que fait le nouveau moteur : 60 i/s par interpolation MCI, zooms au sous-pixel, transitions de 0,4 à 0,55 s adoucies, flou de mouvement, accélérations en cloche.
+    - Contrôle : 1 638 images, aucune image figée, aucun saut.
+- **Les 6 bagues** : solitaire rose de Léo (ROSE72W/73W), duo marquise et jonc pavé (DUO68W), ovale d'Elliott (C074 à C076), marquise 3 ct d'Ismail (C079 à C082), navette (C083/C084), florale de Jobby (JOBBY56W, plateau tournant : les prises à la main tremblent, mesure de 1 à 2 px d'oscillation).
+- **Musique** :
+  - Coupes au tempo de « Angel Of My Dreams » (JADE, 128 BPM, environ 328 000 reels en nov. 2026), à ajouter dans l'app sur la version `_APP`.
+  - Rayane a préféré la version avec la piste Mixkit « Emperor » (477), recalée à 128 BPM : c'est celle qui est publiée.
+  - Pixabay Music est ajouté au réseau de l'environnement (gratuit, licence commerciale), mais sa protection anti-robot bloque le téléchargement automatique : Rayane peut télécharger une piste et la mettre sur le Drive.
+- **Publication** (Supermetrics) :
+  - `F03_six_bagues` : reel normal, partagé au fil, dim. 29 nov. à 19 h 30 (`scheduled_id` 43777).
+  - `F03b_six_bagues_laquelle` : reel d'essai, accroche « Laquelle tu choisis ? Réponds de 1 à 6. », 21 h (`scheduled_id` 43789). C'est un fichier différent : jamais le même fichier publié deux fois.
+  - Le carrousel des carats (C02) est décalé de 19 h 30 à 22 h 15.
+- **Écarts aux règles, décidés par Rayane** : aucune personne en première image (`REGLES_CONTENU.md` §2) ; bagues d'Elliott et d'Ismail publiées à sa demande, après le rappel sur l'accord des clients.
