@@ -32,6 +32,8 @@ Chaque reel est noté sur 10 avant d'être programmé. **Sous 8/10, il ne sort p
 
 Règles absolues (un seul manquement suffit pour bloquer la publication) : les faits viennent seulement de `FAITS.md` ; toujours « diamant de laboratoire » ; aucun écran d'une autre marque ; aucune image IA présentée comme une vraie pièce ; aucune mention de crédit sauf celles qui sont permises.
 
+**Une personne dans la première image (règle resserrée le 29 nov. 2026)** : hors format A, un reel ne sort pas si sa première image ne montre pas le visage de Rayane, ses mains au travail, ou une vraie main qui porte la bague à l'annulaire, même s'il a 8/10. Avant, c'était 2 points sur 10 ; c'est maintenant une condition. Preuve, semaine du 22 au 28 nov. : les 2 reels avec Rayane en première image (T06_avis_parfait, W02_EN_mistakes) ont fait **59,4 % de saut et 120 vues** en moyenne ; les 12 reels sans personne (ceux de plus de 5 vues) ont fait **89,6 % de saut et 53 vues**.
+
 ## 3. Volume
 
 - **3 reels d'essai par jour au maximum**, chacun noté 8/10 ou plus. S'il n'y en a qu'un de bon, on n'en publie qu'un. Rayane veut « essayer le plus de choses » : les reels d'essai sont faits pour ça, parce qu'ils ne touchent pas les abonnés. Mais on n'essaie que des choses de qualité.
@@ -69,6 +71,9 @@ Seuls ces formats peuvent être montés. Chacun vient des vidéos de bijoutiers 
 | F | **Avant le oui** : la fin d'abord (la main qui porte la bague), puis « 48 h plus tôt… » : le rendu 3D, la fonte, le sertissage, la remise. | 15 à 25 s | La bague portée | Son tendance ou voix | Des plans de l'atelier, avec l'accord du client |
 | G | **Mème de joaillier** : « Client : “quelque chose de simple” / Moi, révision 3 du rendu ». | 7 à 9 s | Le texte du mème | Son tendance | Rien, ou une réaction de Rayane |
 | H | **Histoire d'un client** : le prénom (avec son accord écrit), ce qui était en jeu, la bague. | 45 à 90 s | La phrase d'enjeu dite par Rayane | Sa voix | La voix ou le visage, et l'accord écrit du client |
+| I | **Le joaillier note vos bagues** (ajouté le 29 nov. 2026) : Rayane face caméra, la photo d'une bague derrière lui, une note sur 10 et un conseil par bague, toujours avec bienveillance (jamais se moquer). Seulement des photos envoyées par leur propriétaire, avec son accord écrit. Tant qu'on n'en a pas : « Je note les 6 styles de bague » (solitaire, halo, halo caché, trois pierres, éternité, vintage) avec nos propres photos ou schémas. Fin : « Envoie-moi la tienne en message. » | 30 à 90 s | Le visage de Rayane et la première photo | Sa voix | Le visage et la voix |
+
+Source du format I (veille du 29 nov., TikTok, 3 derniers mois) : @michaelsjewelers_nj (10 500 abonnés) « Montrez-moi vos bagues » : 1,17 M de vues et 14 700 enregistrements ; la série « Rating your engagement rings » de @dougthejeweler (20 400 abonnés) : 400 000 à 731 000 vues par épisode ; @jonnyritz (14 300 abonnés) en est à la 22e partie.
 
 **Ce qui est interdit** : les reels de prix seuls sur une bague seule, sans son tendance (série C_, 4 à 124 vues) ; les montages de 20 à 30 s sans voix ; la comparaison avec le site d'une autre marque (une marque à l'écran est interdite).
 

@@ -1143,3 +1143,25 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
 - Fait : la version **V1** de la « VIDEO 01 » (vidéo `1587419309352078`, la meilleure d'octobre : 75 clics pour 1 175 impressions, 6,4 %) est ajoutée comme pub du formulaire qualifié de Noël : `52570537675979`, « NOËL | Vidéo 01 Website Booking (V1) | consultation ». Même formulaire (qui mène au Calendly), texte d'origine + « Pour Noël, commande avant le 11 décembre ». Budget inchangé : 40 $ par jour pour toute la campagne. En revue chez Meta au moment de l'ajout.
 - La V3 d'octobre (338 clics pour 1 324 impressions, 22 %) n'est pas retenue : un taux de clics aussi élevé vient presque toujours de clics accidentels.
 - Si Rayane veut une pub qui mène directement au Calendly : rallumer l'ancienne campagne « BETO | WEBSITE BOOKING | OCT 2026 | V1 » (52561385176379) à 10 $ par jour et baisser Noël à 30 $, pour garder 40 $ au total. C'est un changement de budget : il faut son « go ».
+
+## 51. Production et revue du dimanche 29 nov. 2026
+
+- **Compte** : 241 abonnés (aucun gain). Aucun nouveau plan dans Drive depuis le 28 nov.
+- **Supabase** : les écritures remarchent. Le retard du 28 nov. (§48) est appliqué : statuts, leçons, `ig_media_id` de X01_formes, C01_carrousel_formes et N02_rose_natif, et les chiffres des 43 reels mesurés (`metrics`, relevé de 15 h UTC).
+- **Sortis hier** : C01_carrousel_formes (`18079850168732187`, 17 h 18 ; un carrousel n'a pas de chiffres de reel) et N02_rose_natif (`17954332047052322`, 19 h 33) : 39 vues en 14 h, 67,6 % de saut, 4 s regardées, le meilleur temps regardé des reels sans personne.
+- **Règle des 72 h, retirés** : T2_details (108 vues, 85,7 %, 2 s), R_laquelle (100 vues, 79,5 %, 3 s, aucun commentaire) et S4_indice (0 vue : Instagram ne l'a montré à personne, publication à vérifier dans l'app). Aucun reel à 600 vues. S1B, S3 et X01 sont jugés dans les prochains jours.
+- **Revue de la semaine (reels publiés du 22 au 28 nov.)** :
+  - Les 3 meilleurs : T06_avis_parfait (112 vues, 53,6 % de saut), W02_EN_mistakes (127 vues, 65,2 %), N02_rose_natif (39 vues en 14 h, 67,6 %, 4 s, encore provisoire).
+  - Les 3 pires : S1B_devine_le_prix (21 vues, 100 %), S5_noel (7 vues, 100 %), T5_feu (103 vues, 98 %, 1 s). S4_indice (0 vue) est exclu : c'est un problème de publication.
+  - **Accroche** : les meilleurs parlent au spectateur (une erreur à éviter, la phrase d'une cliente). Les pires nomment la bague ou le prix (« Le feu d'une marquise », « Devine le prix », « Encore possible pour Noël ? »).
+  - **Première image et humain** : la variable la plus forte. Avec Rayane : 59,4 % de saut, 120 vues en moyenne (2 reels). Sans personne : 89,6 % de saut, 53 vues (12 reels de plus de 5 vues). → Règle resserrée dans `REGLES_CONTENU.md` §2.
+  - **Durée** : aucun effet visible. Tous les reels sont regardés 1 à 4 s, donc tout se joue dans les 3 premières secondes.
+  - **Son** : toujours des pistes libres de droits, aucune différence mesurable. Le son tendance ajouté dans l'app n'est pas encore testé.
+  - **Sujet** : l'éducation et la preuve sociale battent le prix et Noël. Parmi les reels sans personne, la pierre de couleur (N02, rose) fait le moins de saut (67,6 %, contre 79 à 100 %), comme dans la veille du 28 nov. (@highland_labdiamond).
+  - **Heure** : les 2 meilleurs sont sortis la fin de semaine, à 17 h 10 et 22 h 15. Pas de changement aux créneaux.
+  - **Seuils** : médiane de la semaine, 39,5 vues et environ 85 % de saut. Elle ne dépasse aucun seuil, donc aucun seuil ne monte.
+- **Veille** (2 recherches TikTok, 3 derniers mois, 2 crédits) :
+  - « jeweler engagement ring mistakes » : la série « je note vos bagues » de comptes de 10 000 à 20 000 abonnés (@dougthejeweler : 400 000 à 731 000 vues par épisode ; @jonnyritz : 22e partie ; @michaelsjewelers_nj : 1,17 M) → nouveau **format I** dans `REGLES_CONTENU.md` §6. @askgaugetv : « Tu as dit une bague. Les joailliers en voient six », 580 000 vues et 38 000 partages.
+  - « christmas proposal engagement ring jeweler » : des boucles produit de 5 à 12 s, avec une question de note ou un POV, passent les 750 000 vues sur de tout petits comptes. @akkcento (3 836 abonnés) : « Tu donnes combien à cet ensemble alliance + bague ? », 5 s, 757 000 vues, 34 000 partages. @queensunjewelry2 (242 abonnés) : « Si mon chum me demandait avec cette bague… je dirais OUI », 11 s, 779 000 vues. @diamaura : marquise 3,2 ct, 9 s, 2,7 M de vues et 90 000 enregistrements.
+  - **Prochain test du format A**, une seule variable : le texte. Une version avec une question de note (« Tu lui donnes combien sur 10 ? »), contre la même boucle avec le titre seul. À faire sur la prochaine pierre de couleur filmée.
+- **Rien de monté ni de programmé** : aucun plan neuf. Les bagues d'Elliott et d'Ismail attendent l'accord des clients. Toujours programmé : C02_carrousel_carats (ce soir 19 h 30).
