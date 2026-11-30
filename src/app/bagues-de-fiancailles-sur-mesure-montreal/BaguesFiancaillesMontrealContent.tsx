@@ -43,8 +43,8 @@ const PROCESS_STEPS = [
 ];
 
 const FAQS = [
-  { q: "Combien de temps faut-il pour créer une bague de fiançailles sur mesure à Montréal ?", a: "Généralement 3 à 6 semaines de l'approbation du design à la livraison, selon la complexité et le volume de production en cours. Nous vous donnons un calendrier précis au début de votre projet." },
-  { q: "Qu'est-ce que le dépôt de design de 250 $ ?", a: "Le dépôt de design de 250 $ CAD sécurise votre projet et initie le processus de design. Il est non remboursable, mais crédité à 100% vers le prix final de votre bague si vous procédez." },
+  { q: "Combien de temps faut-il pour créer une bague de fiançailles sur mesure à Montréal ?", a: "Votre rendu 3D est prêt en environ 48 heures. Une fois le design approuvé, votre bague est généralement prête en environ 2 semaines (3 semaines en platine) ; les pièces plus complexes prennent de 2 à 4 semaines. Nous vous donnons un calendrier ferme au début de votre projet." },
+  { q: "Qu'est-ce que le dépôt de design de 250 $ ?", a: "Le dépôt de design de 250 $ CAD sécurise votre projet et lance le travail de design. Il est crédité à 100 % sur le prix final de votre pièce. Une fois le design lancé, il n'est pas remboursable, sauf si aucun de nos designs ne vous convient : nous vous remboursons alors 100 $ et conservons 150 $." },
 ];
 
 const serviceJsonLd = {
