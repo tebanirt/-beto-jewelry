@@ -1186,3 +1186,20 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - `F03b_six_bagues_laquelle` : reel d'essai, accroche « Laquelle tu choisis ? Réponds de 1 à 6. », 21 h (`scheduled_id` 43789). C'est un fichier différent : jamais le même fichier publié deux fois.
   - Le carrousel des carats (C02) est décalé de 19 h 30 à 22 h 15.
 - **Écarts aux règles, décidés par Rayane** : aucune personne en première image (`REGLES_CONTENU.md` §2) ; bagues d'Elliott et d'Ismail publiées à sa demande, après le rappel sur l'accord des clients.
+
+## 53. Production du lundi 30 nov. 2026
+
+- **Compte** : 241 abonnés (aucun gain). Aucun nouveau plan sur le Drive depuis le 27 nov. (« 00 · À trier » et « Bague vidéo pro »). Projet vitrine de Danny : `a_demander` et surprise, rien à monter.
+- **Sortis hier** :
+  - `F03_six_bagues` (reel normal, `18111574829284302`, 19 h 33) : 127 vues en 19 h, 79,3 % de saut, **6 s regardées** en moyenne, le meilleur temps regardé de la semaine. Le montage fluide retient ceux qui restent ; sans personne en première image, il perd la plupart des gens à 0 s.
+  - `F03b_six_bagues_laquelle` (reel d'essai, `18456822172193960`, 21 h 06) : **0 vue en 17 h**, comme S4_indice le 25 nov. Deux reels d'essai à 0 vue : à vérifier dans l'app (Reels d'essai) qu'il est bien sorti.
+  - N02_rose_natif, à 38 h : 108 vues, 70,7 % de saut, 3 s.
+- **Règle des 72 h, retirés** : S1B_prix_marquise_jobby (21 vues, 100 % de saut) et S3_trois_details (63 vues, 82 %, 2 s, aucun partage). Aucun reel à 600 vues ni à 1 000 vues. X01_formes est jugé demain.
+- **Veille** (1 recherche TikTok, 3 derniers mois, « custom engagement ring cad to real », 1 crédit) :
+  - @tmcfinejewellers : « from our hands to yours… Would you say yes? », 15 s, 7,8 M de vues, 57 750 partages → nouveau **format J « Des mains aux tiennes »** (`REGLES_CONTENU.md` §6) et plan 0a dans `LISTE_A_FILMER.md`.
+  - @princessbridediamonds : détails d'une bague personnalisée par le client, 12 s, 4,9 M de vues, 70 500 partages (format A).
+  - @massoyanjewelers : l'histoire de Sabrina et de la bague de sa grand-mère, 75 s, 7,0 M de vues (format H).
+  - @brooker_brothers : « Would you wear a 5 carat diamond ring? Watch me hand craft this… », 70 s, 3,0 M (format F raconté).
+  - @thetruthfuljeweler : « Beaucoup de bijoutiers disent faire du sur mesure, mais avec plein de règles : gros dépôt… », 45 s, 439 000 vues (format E). Bon angle pour notre dépôt de 250 $ crédité à 100 %.
+- **Rien de monté ni de programmé** : la règle du 29 nov. demande une personne en première image (hors format A), et il ne reste aucun plan inédit avec Rayane ou une main à l'annulaire. Les plans de la consultation (« Frame ») sont exclus. IMG_6041 (pierre dans la paume du gant, certificat IGI) attend le carat et un numéro flouté. Pas de version `_APP` : celle de F03 reprendrait une vidéo déjà sur la page.
+- **Les 2 plans prioritaires** : la séance express face caméra, à commencer par « Un diamant de laboratoire, c'est un faux ? », puis le format J avec la prochaine bague livrée (mains de Rayane, puis la main de la cliente, accord écrit).
