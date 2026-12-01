@@ -9,19 +9,25 @@ OW, OH = 1080, 1350
 LUMA = np.array([0.2126, 0.7152, 0.0722], np.float32)
 yy, xx = np.mgrid[0:OH, 0:OW].astype(np.float32)
 RR = np.sqrt(((xx / (OW - 1)) - 0.5) ** 2 + ((yy / (OH - 1)) - 0.5) ** 2) / 0.7071
-VIG = (1 - 0.22 * RR ** 2.2)[..., None]
+LEVELS = {  # output tone points (bg, mid, 0.6, 0.75, 0.9) and vignette strength
+    "dark":   ([0.0, 0.025, 0.07, 0.36, 0.60, 0.79, 0.94, 0.99], 0.22),
+    "medium": ([0.0, 0.06, 0.15, 0.44, 0.67, 0.83, 0.955, 0.99], 0.13),
+    "bright": ([0.0, 0.09, 0.22, 0.50, 0.72, 0.86, 0.965, 0.99], 0.08),
+}
+LEVEL = os.environ.get("BETO_LEVEL", "medium")
+YS, VS = LEVELS[LEVEL]
+VIG = (1 - VS * RR ** 2.2)[..., None]
 
 
 def make_curve(bg):
     xs = [0.0, bg * 0.55, bg, bg + 0.5 * (0.6 - bg), 0.6, 0.75, 0.9, 1.0]
-    ys = [0.0, 0.025, 0.07, 0.36, 0.60, 0.79, 0.94, 0.99]
-    return PchipInterpolator(xs, ys)
+    return PchipInterpolator(xs, YS)
 
 
 def grade(c, curve):
     c = np.clip(curve(np.clip(c, 0, 1)), 0, 1).astype(np.float32)
     lum = c @ LUMA
-    ring = np.clip((gaussian_filter(lum, 3) - 0.11) / 0.12, 0, 1)
+    ring = np.clip((gaussian_filter(lum, 3) - (YS[2] + 0.05)) / 0.12, 0, 1)
     det = lum - gaussian_filter(lum, OH / 90)
     c = c * (1 + 0.45 * det * ring / np.maximum(lum, 1e-3))[..., None]
     m = np.clip((np.minimum(c[..., 0], c[..., 1]) - c[..., 2]) * 5, 0, 1)[..., None]
