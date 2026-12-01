@@ -13,6 +13,12 @@ Pour chaque bague, une annonce séparée : jamais plusieurs bagues dans la même
 - Seulement des faits confirmés par Rayane. Ce qu'on ne sait pas reste entre [crochets] et l'annonce n'est pas publiée tant que ce n'est pas rempli.
 - Jamais le nom du client dans l'annonce. Une pierre dont la nature n'est pas confirmée (la pierre rose cachée de Benny) n'est pas mentionnée.
 
+## Qualité des photos (Rayane, 1er déc. 2026 : « trop saturées de blanc… pas assez de profondeur… un peu blurry… une belle vue de face, la première photo que les gens voient, c'est la plus importante »)
+- Toujours `studio_still.py` (plus `stills_pick.py` seul) : fond noir profond, courbe en S, contraste local, or réchauffé, hautes lumières adoucies pour garder les facettes, netteté fine sur la bague seulement, fond lissé, léger vignetage. Rien n'est ajouté ni retiré de la bague.
+- **Jamais d'agrandissement** : la photo garde les vrais pixels de la vidéo 4K (1 200 à 2 048 px de côté). Agrandir rendait les photos floues.
+- **Photo 1 = vraie vue de face** : `studio_still.py front` cherche dans chaque image de la vidéo la plus symétrique et la plus nette, et la cadre au centre (la bague occupe environ 70 % de la photo).
+- Chaque photo envoyée séparément (Rayane : « sépare chaque photo »), dans l'ordre : face, face éclat, trois quarts, profils, dos.
+
 ## Modèle
 ```
 TITRE : Bague de fiançailles <coupe> <carat> ct, diamant de laboratoire, or <couleur> <14k|18k>
