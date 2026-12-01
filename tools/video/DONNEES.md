@@ -1203,3 +1203,14 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - @thetruthfuljeweler : « Beaucoup de bijoutiers disent faire du sur mesure, mais avec plein de règles : gros dépôt… », 45 s, 439 000 vues (format E). Bon angle pour notre dépôt de 250 $ crédité à 100 %.
 - **Rien de monté ni de programmé** : la règle du 29 nov. demande une personne en première image (hors format A), et il ne reste aucun plan inédit avec Rayane ou une main à l'annulaire. Les plans de la consultation (« Frame ») sont exclus. IMG_6041 (pierre dans la paume du gant, certificat IGI) attend le carat et un numéro flouté. Pas de version `_APP` : celle de F03 reprendrait une vidéo déjà sur la page.
 - **Les 2 plans prioritaires** : la séance express face caméra, à commencer par « Un diamant de laboratoire, c'est un faux ? », puis le format J avec la prochaine bague livrée (mains de Rayane, puis la main de la cliente, accord écrit).
+
+## 54. Production du mardi 1er déc. 2026
+
+- **Compte** : 241 abonnés (aucun gain). Aucun nouveau plan sur le Drive depuis le 27 nov. Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Chiffres** :
+  - `F03_six_bagues` (reel normal), à 43 h : 171 vues, 1 enregistrement, 6 s regardées, 80 % de saut. Le meilleur des 7 derniers jours en vues et en temps regardé.
+  - `F03b_six_bagues_laquelle` (reel d'essai) : toujours **0 vue après 40 h**, comme S4_indice. Deux reels d'essai programmés à 21 h et jamais distribués : à vérifier dans l'app (Reels d'essai).
+- **Règle des 72 h** : X01_formes retiré (21 vues, 85,7 % de saut). Aucun reel à 600 ni à 1 000 vues.
+- **Veille** (1 recherche, « jeweler hands engagement ring reveal », 1 crédit) : @thebijoulab, réponse à « ma bague ne ressemblait pas à la vidéo », 14 s, 2,0 M → nouveau **format K « Sans filtre »** (`REGLES_CONTENU.md` §6, plan 0b de `LISTE_A_FILMER.md`). @aleni.diamond.cus, POV « 5CT ring… », 12 s, 3,25 M (format C).
+- **Rien de monté ni de programmé** : aucun plan neuf avec une personne en première image. Les plans C074 à C084 sont les bagues d'Elliott, d'Ismail et probablement de William (soumission BJ-2026-1115-2, marquise 3,5 ct, anneau de marquises et de ronds) : accord des clients ou demande surprise en attente.
+- **Prêt pour plus tard** : les vidéos de 6 s et les photos de qualité studio faites pour Marketplace le 1er déc. (`studio_clip.py`, `studio_still.py`) peuvent servir de boucles produit (format A) dès que les clients acceptent.
