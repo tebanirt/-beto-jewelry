@@ -19,31 +19,29 @@ Pour chaque bague, une annonce séparée : jamais plusieurs bagues dans la même
 - **Photo 1 = vraie vue de face** : `studio_still.py front` cherche dans chaque image de la vidéo la plus symétrique et la plus nette, et la cadre au centre (la bague occupe environ 70 % de la photo).
 - Chaque photo envoyée séparément (Rayane : « sépare chaque photo »), dans l'ordre : face, face éclat, trois quarts, profils, dos.
 
-## Modèle
+## Modèle (format donné le 1er déc. 2026)
 ```
-TITRE : Bague de fiançailles <coupe> <carat> ct, diamant de laboratoire, or <couleur> <14k|18k>
-PRIX : <chiffre>
-CATÉGORIE : Bijoux et montres · ÉTAT : Neuf
+<Titre : Bague de fiançailles <modèle> <carat> ct, diamant de laboratoire, or <couleur> <14k|18k>>
 
-Bague de fiançailles <coupe> <carat> carats<, détail>, faite sur mesure à Montréal.
+<Une phrase : le modèle>, faite sur mesure à Montréal.
 
 · Diamant de laboratoire de <carat> carats, taille <coupe>, couleur E, pureté VVS2
 · Certificat IGI pour la pierre centrale
-· Or <couleur> <14k|18k>
-· <détail du modèle>
-· <anneau : taille en mm, petites pierres de laboratoire, forme et taille en mm>
+· Or <couleur> <14k|18k> (disponible en or blanc ou or rose)
+· <détail du modèle : tête, halo caché, anneau, pont…>
+· Gravure gratuite à l'intérieur de la bague
 
-<prix> $ + taxes.
+Prix : <prix> $ + taxes.
 
-Fabriquée sur commande, à votre taille : design 3D en 48 h, bague prête environ 2 semaines après votre approbation.
+Fabriquée sur commande, à votre taille : design 3D en 48 h, prête en 2 à 3 semaines après votre approbation (période des Fêtes).
 Inclus : une mise à grandeur offerte après la remise, et le nettoyage et le polissage à vie.
 Écrivez-moi pour plus d'infos.
 
-—
+English:
 
-<la même chose en anglais>
-Message me for more info.
+<the same in English> … Price: $<price> + taxes. … Message me for more info.
 ```
+« + taxes » reste dans le texte (règle du 21 nov.) ; le champ Prix de Marketplace contient seulement le chiffre.
 
 ## Annonces faites
 - Benny : marquise 2 ct, or blanc 14k, 2 600 $ + taxes (21 nov. 2026).
