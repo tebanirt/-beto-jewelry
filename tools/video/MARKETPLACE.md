@@ -55,7 +55,7 @@ Les prix ci-dessus sont des prix des Fêtes (Rayane, 21 nov. 2026) : voir FAITS.
 ## Annonces préparées le 1er déc. 2026 (photos 2048 px tirées des originaux 4K, vidéo de 6 s en 4:5 : face puis dos)
 - Solitaire rond 3 ct, diamant de laboratoire rose vif (Vivid Pink), or jaune 14k, monture cathédrale à 6 griffes, tête florale : **2 800 $ + taxes** (prix Marketplace donné par Rayane, 22 nov.). Prête à publier.
 - Ovale 3,5 ct, diamant de laboratoire E VVS2, halo caché, or jaune 14k : 2 350 $ est le prix de la vente au client ; le prix de l'annonce et l'accord du client restent à confirmer par Rayane.
-- Marquise 3 ct, tête florale, pont serti, anneau européen : bague d'un client, demande en mariage surprise ; rien avant la demande et son accord. Nature de la pierre, or et prix à confirmer.
+- Marquise 3 ct, diamant de laboratoire E VVS2 IGI, or jaune 14k, monture cathédrale, tête florale, halo caché, pont serti, anneau européen (Euro shank) : **3 000 $ + taxes** pour l'annonce (donné le 1er déc. ; le client a payé 2 850 $, soumission BJ-2026-1111). Bague d'un client, demande surprise : rien avant la demande et son accord.
 - Marquise solitaire sur anneau de petites marquises et de petits ronds, or jaune : carat, titre de l'or, nature des petites pierres et prix à confirmer.
 - La pierre verte cachée dans l'anneau (ovale et marquise 3 ct) n'est jamais mentionnée tant que Rayane n'a pas dit ce que c'est.
 - Outils : `still.py` et `cropbox.py` (recadrage carré autour de la bague entière, d'après `ringframe.extents`) ; ils restent dans le dossier de travail.
