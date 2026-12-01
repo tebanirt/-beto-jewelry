@@ -325,7 +325,12 @@ Ne pas ajouter n8n ou un autre orchestrateur externe sans raison précise — l'
 - **Notes gardées pour la réévaluation de fin 2027** :
   - Buts de la formation : monter en gamme (micro-pavé, éternité complète, haute joaillerie de 5 000 à 30 000 $), filmer des pièces serties par Rayane au microscope, renforcer la confiance (un joaillier qui dessine **et** sertit lui-même).
   - Écoles comparées le 12 nov. 2026 (prix à revérifier ; Rayane compare lui-même) :
-    - Gerardi Setting School (Accademia delle Arti Orafe, Rome) : 300 h en 2 mois de sertissage et de micro-sertissage. Prix non publié.
+    - Gerardi Setting School (Accademia delle Arti Orafe, Rome) : 300 h en 2 mois de sertissage et de micro-sertissage. Grille de prix reçue par Rayane le 1er déc. 2026 (brochure du 21 sept. 2026, cours du lundi au vendredi, 9 h à 13 h et 14 h à 18 h, à réserver 3 à 4 mois d'avance) :
+      - Sertissage et micro-sertissage au GraverMax : 2 500 € (40 h, 1 semaine), 4 500 € (80 h), 7 300 € (160 h), 12 500 € (320 h, 8 à 9 semaines), 15 000 € (400 h).
+      - Sertissage et micro-sertissage au burin (traditionnel) : 2 000 € (40 h), 3 800 € (80 h), 5 000 € (160 h), 8 000 € (300 h), 12 000 € (400 h).
+      - Gravure et micro-gravure au GraverMax : 2 500 € (40 h), 4 500 € (80 h), 6 000 € (120 h), 7 500 € (160 h).
+      - Forfaits combinés (orfèvrerie, modelage en cire, sertissage au microscope) : 7 000 € (160 h, dont 40 h de sertissage), 11 000 € (320 h, dont 80 h), 15 000 € (420 h, dont 160 h).
+      - Aussi : orfèvrerie de 2 000 € (40 h) à 12 000 € (400 h), modelage en cire 4 500 € (80 h) ou 8 000 € (160 h), CAO-FAO 7 500 € (50 h).
     - Robert Deda Jewelry Academy (Gjakova, Kosovo) : 5 500 € pour 1 mois, 10 500 € pour 2 mois, 13 000 € pour 3 mois. 5 élèves au maximum, de 9 h à 18 h.
     - New Approach School (Tennessee) : Graduate Bench Jeweler, 12 semaines, 20 170 $ US. C'est de la bijouterie complète, pas seulement du sertissage.
     - Moins cher, sans longue absence : des stages d'une semaine, comme GRS Intro to Pavé (1 650 $ US) ou NASJ Advanced Stone Setting (environ 1 650 $ US).
