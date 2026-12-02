@@ -1214,3 +1214,18 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
 - **Veille** (1 recherche, « jeweler hands engagement ring reveal », 1 crédit) : @thebijoulab, réponse à « ma bague ne ressemblait pas à la vidéo », 14 s, 2,0 M → nouveau **format K « Sans filtre »** (`REGLES_CONTENU.md` §6, plan 0b de `LISTE_A_FILMER.md`). @aleni.diamond.cus, POV « 5CT ring… », 12 s, 3,25 M (format C).
 - **Rien de monté ni de programmé** : aucun plan neuf avec une personne en première image. Les plans C074 à C084 sont les bagues d'Elliott, d'Ismail et probablement de William (soumission BJ-2026-1115-2, marquise 3,5 ct, anneau de marquises et de ronds) : accord des clients ou demande surprise en attente.
 - **Prêt pour plus tard** : les vidéos de 6 s et les photos de qualité studio faites pour Marketplace le 1er déc. (`studio_clip.py`, `studio_still.py`) peuvent servir de boucles produit (format A) dès que les clients acceptent.
+
+## 55. Production du mercredi 2 déc. 2026
+
+- **Compte** : 243 abonnés (+2 depuis hier). Aucun nouveau plan sur le Drive (« 00 · À trier », « Bague vidéo pro ») depuis le 27 nov. Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Chiffres** :
+  - `F03_six_bagues` (reel normal), à 62 h : 182 vues, 125 comptes, 78,4 % de saut, 6 s regardées, 1 enregistrement. Toujours le meilleur des 7 derniers jours.
+  - `N02_rose_natif` (reel d'essai), à 72 h : 108 vues, 70,7 % de saut, 3 s, 0 partage, 0 abonnement → **retiré** (règle des 72 h).
+  - `F03b_six_bagues_laquelle` (reel d'essai) : **0 vue à 60 h**. Jugé ce soir à 72 h ; troisième reel d'essai de 21 h jamais distribué (avec S4_indice). À vérifier dans l'app.
+- **Aucun reel à 600 ni à 1 000 vues.**
+- **Veille** (1 recherche, « engagement ring under 2000 lab diamond », 1 crédit) :
+  - @lajoyajewelry (11 750 abonnés) : une série de mèmes de 7 à 9 s sur le diamant de laboratoire, avec son tendance : 4,0 M (« Make it make sense »), 942 k, 573 k, 489 k, 199 k. Un petit compte qui répète un seul format court → preuve pour le **format G (mème de joaillier)**.
+  - @diamondwisevirginia (19 590 abonnés) : « Just one paycheck! This 1.75ct radiant… only $2000 including tax! », 7 s, 560 k → preuve pour le **format B (prix d'abord)**, cadré comme une comparaison qui parle au budget (« une seule paie »), avec son tendance. Nos reels de prix seuls ont échoué sans son tendance et sans cadrage.
+  - Déjà connus : @massoyanjewelers (histoire de Sabrina, 7,1 M, format H), @prestigiojewelers (« arrête de payer trop cher », 1,9 M, 36 900 partages).
+- **Lien avec les ventes** : deux leads de la pub « Solitaire rond 3 ct rose » (Mélissa : 2 000 à 3 000 $ ; Pablo : moins de 2 000 $) ont un budget sous le prix de la bague montrée (2 800 $). Le contenu qui parle du budget (« ce qu'on fait sous 2 000 $ ») a une demande réelle, mais tout prix sous 2 000 $ reste à Rayane.
+- **Rien de monté ni de programmé** : aucun plan neuf avec une personne en première image ; la bague rose (seule bague publiable) a déjà eu sa première image publiée (N02). Pas de version _APP aujourd'hui.

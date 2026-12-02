@@ -81,6 +81,8 @@ Source du format J (veille du 30 nov., TikTok, 3 derniers mois, recherche « cus
 
 Source du format K (veille du 1er déc., TikTok, 3 derniers mois, « jeweler hands engagement ring reveal ») : @thebijoulab (123 000 abonnés) répond à un commentaire « ma bague ne ressemblait pas du tout à la vidéo », 14 s, 2,0 M de vues et 23 700 enregistrements. Dans la même recherche : @aleni.diamond.cus (22 500 abonnés), « POV: You wanted a 5CT ring… but one ring still didn't feel complete », 12 s, 3,25 M de vues et 27 700 partages (format C).
 
+Preuves ajoutées aux formats G et B (veille du 2 déc., TikTok, 3 derniers mois, « engagement ring under 2000 lab diamond ») : @lajoyajewelry (11 750 abonnés) répète des mèmes de 7 à 9 s sur le diamant de laboratoire, avec son tendance, de 199 k à 4,0 M de vues (format G) ; @diamondwisevirginia (19 590 abonnés), « Just one paycheck! This 1.75ct radiant… only $2000 including tax! », 7 s, 560 k (format B : le prix cadré par rapport au budget, avec son tendance, jamais un prix seul sur une bague seule).
+
 **Ce qui est interdit** : les reels de prix seuls sur une bague seule, sans son tendance (série C_, 4 à 124 vues) ; les montages de 20 à 30 s sans voix ; la comparaison avec le site d'une autre marque (une marque à l'écran est interdite).
 
 ## 7. Étude des vidéos à plus d'un million de vues (TikTok, juin à nov. 2026)
