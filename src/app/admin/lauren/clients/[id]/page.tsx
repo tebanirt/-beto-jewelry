@@ -112,7 +112,14 @@ export default async function ClientCard({ params }: PageProps<"/admin/lauren/cl
                           {PAYMENT_METHODS.find((m) => m.value === p.method)?.label}
                           {p.note ? <span className="text-beto-gray-light"> — {p.note}</span> : null}
                         </span>
-                        <span className="font-medium">{money(Number(p.amount))}</span>
+                        <span className="font-medium text-right">
+                          {money(Number(p.amount))}
+                          {Number(p.tps ?? 0) + Number(p.tvq ?? 0) > 0 && (
+                            <span className="block text-xs font-normal text-beto-gray-light">
+                              + taxes {money(Number(p.tps ?? 0) + Number(p.tvq ?? 0))}
+                            </span>
+                          )}
+                        </span>
                       </li>
                     ))}
                 </ul>
@@ -122,6 +129,7 @@ export default async function ClientCard({ params }: PageProps<"/admin/lauren/cl
                 <OrderStatusButtons order={o} />
                 <PaymentForm
                   orderId={o.id}
+                  taxable={o.entite !== "personnel"}
                   suggested={
                     depositPaid
                       ? { kind: "balance", amount: balance && balance > 0 ? balance : null }

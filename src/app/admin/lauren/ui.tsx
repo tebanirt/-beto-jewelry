@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { TEMPLATE_IDS, renderTemplate, templateLabel, STATUS_WORDS, type Lang, type TemplateId } from "@/lib/laurenTemplates";
-import { ORDER_STATUSES, PAYMENT_METHODS, MARKETPLACE_DEPOSIT, money, type Order, type OrderStatus } from "@/lib/workspace";
+import { ORDER_STATUSES, PAYMENT_METHODS, MARKETPLACE_DEPOSIT, money, splitTaxIncluded, withTaxes, type Order, type OrderStatus } from "@/lib/workspace";
 
 export const input =
   "w-full px-3 py-3 border border-beto-gray-subtle bg-beto-white text-base sm:text-sm text-beto-black placeholder:text-beto-gray-light focus:outline-none focus:border-beto-gold";
@@ -533,11 +533,24 @@ export function EditOrderButton({ clientId, order }: { clientId: string; order: 
 
 /* ---------- Payments ---------- */
 
-export function PaymentForm({ orderId, suggested }: { orderId: string; suggested: { kind: "deposit" | "balance"; amount: number | null } }) {
+export function PaymentForm({
+  orderId,
+  suggested,
+  taxable = true,
+}: {
+  orderId: string;
+  suggested: { kind: "deposit" | "balance"; amount: number | null };
+  /** Company orders carry GST + QST; pre-company ones (entite = personnel) never do. */
+  taxable?: boolean;
+}) {
   const { busy, error, run } = useAction();
   const [open, setOpen] = useState(false);
   const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Toronto" });
-  const [p, setP] = useState({ amount: str(suggested.amount), method: "", kind: suggested.kind as string, receivedAt: today, note: "" });
+  const [taxes, setTaxes] = useState<"included" | "none">(taxable ? "included" : "none");
+  const prefill = suggested.amount !== null && taxable ? withTaxes(suggested.amount) : suggested.amount;
+  const [p, setP] = useState({ amount: str(prefill), method: "", kind: suggested.kind as string, receivedAt: today, note: "" });
+  const typed = Number(String(p.amount).replace(",", "."));
+  const preview = taxable && taxes === "included" && Number.isFinite(typed) && typed > 0 ? splitTaxIncluded(typed) : null;
 
   if (!open)
     return (
@@ -551,13 +564,13 @@ export function PaymentForm({ orderId, suggested }: { orderId: string; suggested
       className="space-y-2 bg-beto-offwhite border border-beto-gray-subtle p-3 mt-2"
       onSubmit={async (e) => {
         e.preventDefault();
-        const res = await run("/api/admin/workspace/payments", "POST", { ...p, orderId });
+        const res = await run("/api/admin/workspace/payments", "POST", { ...p, orderId, taxes: taxable ? taxes : "none" });
         if (res.ok) setOpen(false);
       }}
     >
       <div className="grid grid-cols-2 gap-2">
         <label className="text-xs text-beto-gray-light">
-          Amount ($)
+          {taxable && taxes === "included" ? "Total received, taxes incl. ($)" : "Amount ($)"}
           <input className={input} required inputMode="decimal" value={p.amount} onChange={(e) => setP({ ...p, amount: e.target.value })} />
         </label>
         <label className="text-xs text-beto-gray-light">
@@ -588,6 +601,26 @@ export function PaymentForm({ orderId, suggested }: { orderId: string; suggested
           </label>
         ))}
       </div>
+      {taxable && (
+        <fieldset>
+          <legend className="text-xs text-beto-gray-light mb-1">Taxes</legend>
+          <div className="flex flex-col gap-1">
+            <label className="flex items-center gap-2 text-sm text-beto-gray">
+              <input type="radio" name={`taxes-${orderId}`} checked={taxes === "included"} onChange={() => setTaxes("included")} />
+              The amount includes GST + QST
+            </label>
+            <label className="flex items-center gap-2 text-sm text-beto-gray">
+              <input type="radio" name={`taxes-${orderId}`} checked={taxes === "none"} onChange={() => setTaxes("none")} />
+              No taxes charged on this payment
+            </label>
+          </div>
+          {preview && (
+            <p className="text-xs text-beto-gray-light mt-1">
+              = {money(preview.amount)} on the order + GST {money(preview.tps)} + QST {money(preview.tvq)}
+            </p>
+          )}
+        </fieldset>
+      )}
       <input className={input} placeholder="Note (optional — e.g. cash at pickup)" value={p.note} onChange={(e) => setP({ ...p, note: e.target.value })} />
       <div className="flex gap-2">
         <button type="submit" disabled={busy || !p.method} className={`${primaryBtn} flex-1`}>

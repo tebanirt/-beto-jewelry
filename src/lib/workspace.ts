@@ -56,6 +56,8 @@ export interface Order {
   total_price: number | null;
   deposit_amount: number | null;
   production_cost: number | null;
+  /** Company side (brief §4, « Deux côtés ») — set by the database, never by the app. */
+  entite?: "personnel" | "societe";
   status: OrderStatus;
   promised_date: string | null;
   quote_number: string | null;
@@ -64,6 +66,30 @@ export interface Order {
   created_at: string;
   updated_at: string;
   payments?: Payment[];
+}
+
+/** Quebec sales taxes, charged on every company payment since 6 Nov. 2026 (brief §7). */
+export const GST_RATE = 0.05;
+export const QST_RATE = 0.09975;
+
+/**
+ * Splits money actually received (taxes included) into the before-tax amount
+ * applied to the order, GST and QST. The before-tax part absorbs the rounding
+ * so the three lines always add up to the cent to what the client paid.
+ */
+export function splitTaxIncluded(total: number) {
+  const cents = Math.round(total * 100);
+  const base = cents / (1 + GST_RATE + QST_RATE);
+  const tps = Math.round(base * GST_RATE);
+  const tvq = Math.round(base * QST_RATE);
+  return { amount: (cents - tps - tvq) / 100, tps: tps / 100, tvq: tvq / 100 };
+}
+
+/** Before-tax amount → what the client pays with GST and QST. */
+export function withTaxes(amount: number) {
+  const tps = Math.round(amount * 100 * GST_RATE);
+  const tvq = Math.round(amount * 100 * QST_RATE);
+  return (Math.round(amount * 100) + tps + tvq) / 100;
 }
 
 /** Marketplace deposit (Rayane, 4 Nov. 2026). Other channels stay at 250 $. */
