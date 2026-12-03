@@ -81,6 +81,8 @@ const jsonLd = {
   "@type": ["JewelryStore", "LocalBusiness"],
   "@id": "https://betojewelry.com/#business",
   name: "Beto Jewelry",
+  // Autres façons dont les gens écrivent le nom (Google et les assistants IA les relient à la même entreprise).
+  alternateName: ["Beto", "Beto Jewellery", "Beto Bijoux", "Bijouterie Beto", "Beto Jewelry Montréal"],
   description:
     "Custom engagement rings, wedding bands and fine jewelry in Montreal, designed with you by certified goldsmith Rayane Tebani. 3D CAD rendering in 48 hours, engagement rings delivered in about two weeks.",
   url: "https://betojewelry.com",
@@ -104,6 +106,34 @@ const jsonLd = {
     latitude: 45.5019,
     longitude: -73.5674,
   },
+  // Les deux bureaux privés (rencontres sur rendez-vous), adresses approuvées (docs/business-ops-brief.md §6).
+  location: [
+    {
+      "@type": "Place",
+      name: "Beto Jewelry — bureau privé centre-ville",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "1188, avenue Union",
+        addressLocality: "Montréal",
+        addressRegion: "QC",
+        postalCode: "H3B 0E5",
+        addressCountry: "CA",
+      },
+    },
+    {
+      "@type": "Place",
+      name: "Beto Jewelry — bureau privé Saint-Laurent",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "9900, boul. Cavendish, bureau 200",
+        addressLocality: "Saint-Laurent",
+        addressRegion: "QC",
+        postalCode: "H4M 2V2",
+        addressCountry: "CA",
+      },
+    },
+  ],
+  hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJoWCKM2lkjKgRH7il8ZKEJho",
   areaServed: [
     { "@type": "City", name: "Montreal" },
     { "@type": "AdministrativeArea", name: "Quebec" },
@@ -157,6 +187,7 @@ const jsonLd = {
   sameAs: [
     "https://instagram.com/betojewelry",
     "https://facebook.com/betojewelry",
+    "https://www.google.com/maps/place/?q=place_id:ChIJoWCKM2lkjKgRH7il8ZKEJho",
   ],
 };
 
