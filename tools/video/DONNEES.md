@@ -1229,3 +1229,19 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - Déjà connus : @massoyanjewelers (histoire de Sabrina, 7,1 M, format H), @prestigiojewelers (« arrête de payer trop cher », 1,9 M, 36 900 partages).
 - **Lien avec les ventes** : deux leads de la pub « Solitaire rond 3 ct rose » (Mélissa : 2 000 à 3 000 $ ; Pablo : moins de 2 000 $) ont un budget sous le prix de la bague montrée (2 800 $). Le contenu qui parle du budget (« ce qu'on fait sous 2 000 $ ») a une demande réelle, mais tout prix sous 2 000 $ reste à Rayane.
 - **Rien de monté ni de programmé** : aucun plan neuf avec une personne en première image ; la bague rose (seule bague publiable) a déjà eu sa première image publiée (N02). Pas de version _APP aujourd'hui.
+
+## 56. Reprise des publications (soir du 2 déc. 2026)
+
+Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut continuer ».
+
+- **Pourquoi ça s'était arrêté** : aucun plan neuf depuis le 27 nov. ; les nouvelles bagues (C074 à C084) appartiennent à des clients et attendent leur accord ; et la bague rose, seule bague publiable, avait déjà eu sa première image publiée (N02). Le format A (boucle produit) n'a jamais été bloqué par la règle « une personne dans la première image » (`REGLES_CONTENU.md` §2 la limite aux autres formats) : c'est le manque de première image neuve qui bloquait.
+- **Décision** : refaire la bague rose en vrai format A, avec une première image jamais publiée (macro de la pierre en 4K) au lieu du plan de face de N02.
+- **Nouvel outil** `boucle_studio.py` : boucle de 10 s à partir des plans 4K du plateau tournant, étalonnage « studio » de niveau moyen (`studio_clip.py`, courbe mesurée une fois par plan, sans scintillement), coupes au tempo (`beats.py`), le dernier plan rejoint le premier pour la boucle, accroche sur 2 lignes en Bodoni italique 100 px. Teinte de la pierre vérifiée : 6,4° avant, 7,9° après (rose vif inchangé).
+- **Programmé (reels d'essai, SS_PERFORMANCE)**, 3 versions qui ne changent que l'accroche :
+  - `R01b_rose_ou_blanc` « Rose ou blanc ? Sois honnête. » : jeu. 3 déc. à 15 h (53968).
+  - `R01c_rose_envoie` « Envoie-la à quelqu'un qui doit la voir. » : jeu. 3 déc. à 17 h 10 (53969).
+  - `R01a_rose_oui` « Tu dirais oui à celle-ci ? » : jeu. 3 déc. à 19 h 30 (53967).
+  - Pas de 21 h : les deux derniers reels d'essai de 21 h n'ont jamais été distribués.
+- **Note** : 8/10 chacun (format A, boucle propre, texte lisible ; point faible : pas de personne). Hypothèse : moins de 65 % de saut, contre 70,7 % pour N02.
+- **Versions _APP** (sans musique) gardées pour Rayane : elles ne sortent en reel normal que si une des 3 versions passe la barre des 72 h, et jamais le même jour qu'elles.
+- **Ce qui débloquerait plus de volume** : l'accord d'Elliott et de William (ou une réponse de Rayane) pour leurs bagues, et les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`.
