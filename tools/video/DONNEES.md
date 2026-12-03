@@ -1245,3 +1245,14 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Note** : 8/10 chacun (format A, boucle propre, texte lisible ; point faible : pas de personne). Hypothèse : moins de 65 % de saut, contre 70,7 % pour N02.
 - **Versions _APP** (sans musique) gardées pour Rayane : elles ne sortent en reel normal que si une des 3 versions passe la barre des 72 h, et jamais le même jour qu'elles.
 - **Ce qui débloquerait plus de volume** : l'accord d'Elliott et de William (ou une réponse de Rayane) pour leurs bagues, et les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`.
+
+## 57. Production du jeudi 3 déc. 2026
+
+- **Compte** : 247 abonnés (+4 depuis le 2 déc.). Aucun nouveau plan sur le Drive (« 00 · À trier », « Bague vidéo pro ») depuis le 1er déc. Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Chiffres** :
+  - `F03_six_bagues` (reel normal, 29 nov.) : 187 vues, 78,4 % de saut, 6 s, 1 enregistrement, aucun partage. Il plafonne vers 190 vues : le montage éditorial de plusieurs bagues ne retient pas mieux que la bague seule.
+  - `F03b_six_bagues_laquelle` (reel d'essai, 29 nov. 21 h) : retiré par la règle des 72 h, toujours 0 vue après 3,5 jours. Deuxième reel d'essai jamais distribué (après S4). Hypothèse : il reprenait les plans de F03, publié 1 h 30 plus tôt, et Instagram l'a classé comme déjà partagé. **Leçon** : jamais un reel d'essai qui reprend les plans d'un reel publié le même jour.
+- **File** : les 3 versions de la bague rose sortent aujourd'hui (R01b à 15 h, R01c à 17 h 10, R01a à 19 h 30), vérifiées dans la file de Supermetrics à 10 h 22. Verdict des 72 h : dimanche 6 déc.
+- **Rien de monté pour le 4 déc.** : aucun plan neuf, et la bague rose sort déjà 3 fois aujourd'hui. Une 4e version le lendemain serait du contenu répétitif (§1, cause 3). La version `_APP` de R01 reste gardée jusqu'au verdict des 72 h.
+- **Veille** : pas faite. Les crédits Firecrawl sont épuisés jusqu'à environ 21 h 55 (heure de Toronto) ; la nuit du 2 au 3 déc. les a utilisés pour la recherche de partenaires.
+- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, ou l'accord d'Elliott et de William pour leurs bagues.
