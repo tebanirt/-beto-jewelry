@@ -14,6 +14,9 @@ const nextConfig: NextConfig = {
       // et sa version française est /bagues-de-fiancailles-sur-mesure-montreal.
       { source: "/montreal", destination: "/en/montreal", permanent: true },
       { source: "/en/bagues-de-fiancailles-sur-mesure-montreal", destination: "/en/montreal", permanent: true },
+      // Page des bagues abordables : chaque langue a sa propre adresse.
+      { source: "/affordable-engagement-rings", destination: "/en/affordable-engagement-rings", permanent: true },
+      { source: "/en/bagues-de-fiancailles-abordables", destination: "/en/affordable-engagement-rings", permanent: true },
       // Pas de préfixe /fr : le français est à la racine.
       { source: "/fr", destination: "/", permanent: true },
       { source: "/fr/:path*", destination: "/:path*", permanent: true },

@@ -217,6 +217,20 @@ export const PAGE_META: Record<string, { fr: Copy; en: Copy }> = {
         "Design a custom engagement ring in Montréal directly with independent goldsmith Rayane Tebani. 3D CAD in ~48h, rings from about $2,000 CAD, delivered in about two weeks. In person in Montréal or by video across Canada.",
     },
   },
+  "/bagues-de-fiancailles-abordables": {
+    fr: {
+      title: "Bague de Fiançailles Abordable à Montréal | Beto Jewelry",
+      description:
+        "Bagues de fiançailles sur mesure en diamant de laboratoire certifié IGI, à partir d'environ 2 000 $ avant taxes. Solitaire 2 carats en or 18K : environ 2 300 à 2 400 $. Rendu 3D en 48 h, consultation gratuite à Montréal.",
+      absolute: true,
+    },
+    en: {
+      title: "Affordable Engagement Rings Montreal | Beto Jewelry",
+      description:
+        "Custom IGI-certified lab-grown diamond engagement rings from about $2,000 before taxes. A 2-carat solitaire in 18K gold is about $2,300 to $2,400. 3D design in 48 hours, free consultation in Montreal.",
+      absolute: true,
+    },
+  },
   "/privacy": {
     fr: {
       title: "Politique de confidentialité",

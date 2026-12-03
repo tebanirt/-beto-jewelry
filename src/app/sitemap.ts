@@ -9,6 +9,8 @@ const routes = [
   "",
   // Page Montréal : /bagues-de-fiancailles-sur-mesure-montreal en français, /en/montreal en anglais.
   "/bagues-de-fiancailles-sur-mesure-montreal",
+  // Bagues abordables : /bagues-de-fiancailles-abordables en français, /en/affordable-engagement-rings en anglais.
+  "/bagues-de-fiancailles-abordables",
   "/process",
   "/engagement-rings",
   "/wedding-bands",
@@ -47,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority:
         route === ""
           ? 1
-          : route === "/bagues-de-fiancailles-sur-mesure-montreal"
+          : route === "/bagues-de-fiancailles-sur-mesure-montreal" || route === "/bagues-de-fiancailles-abordables"
             ? 0.9
             : route.startsWith("/privacy") || route.startsWith("/terms")
               ? 0.2

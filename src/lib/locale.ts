@@ -10,6 +10,9 @@ export const EN_PREFIX = "/en";
 const FR_MONTREAL = "/bagues-de-fiancailles-sur-mesure-montreal";
 const EN_MONTREAL = "/montreal";
 
+export const FR_AFFORDABLE = "/bagues-de-fiancailles-abordables";
+export const EN_AFFORDABLE = "/affordable-engagement-rings";
+
 /** Chemins qui ne sont jamais traduits (outils internes, API, fichiers). */
 const NEVER_LOCALIZED = /^\/(admin|api|_next|nouveau-client)(\/|$)/;
 
@@ -43,6 +46,9 @@ export function localizePath(path: string, lang: Lang): string {
   // La page Montréal a une adresse française à elle : /bagues-de-fiancailles-sur-mesure-montreal ↔ /en/montreal.
   if (base === FR_MONTREAL && lang === "en") return `${EN_PREFIX}${EN_MONTREAL}`;
   if (base === EN_MONTREAL) return lang === "fr" ? FR_MONTREAL : `${EN_PREFIX}${EN_MONTREAL}`;
+  // Même principe pour la page des bagues abordables.
+  if (base === FR_AFFORDABLE && lang === "en") return `${EN_PREFIX}${EN_AFFORDABLE}`;
+  if (base === EN_AFFORDABLE) return lang === "fr" ? FR_AFFORDABLE : `${EN_PREFIX}${EN_AFFORDABLE}`;
   if (lang === "fr") return base;
   if (base === "/") return EN_PREFIX;
   if (base.startsWith("/?") || base.startsWith("/#")) return `${EN_PREFIX}${base.slice(1)}`;
