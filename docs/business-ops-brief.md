@@ -301,7 +301,8 @@ Ne pas ajouter n8n ou un autre orchestrateur externe sans raison précise — l'
 - **Commission de Lauren (Rayane, 2 déc. 2026)** : 50 $ par client. Elle est comptée dans le coût de chaque vente quand on calcule la marge.
 - **Prix de Vatsal, fournisseur de diamants de laboratoire (Rayane, 2 déc. 2026, avant taxes)** :
   - tailles normales : **ovale 215 $/ct**, **marquise 230 $/ct** ;
-  - taille modifiée (ex. ovale sans nœud papillon) : environ 260 $/ct ;
+  - taille sur mesure (ex. ovale sans nœud papillon) : 260 à 285 $/ct, selon les achats faits (précisé par Rayane le 3 déc. 2026). Une ovale normale reste à 215 $/ct ;
+  - les prix donnés aux clients comptent déjà une ovale normale à environ 230 $/ct. Pour une pierre sur mesure, le coût en plus est donc seulement l'écart avec ce montant, et non le prix complet de la pierre (erreur du 3 déc. 2026 sur Danny) ;
   - émeraude : 185 $/ct (achat du 1er déc.).
   On s'en sert pour calculer la marge réelle de chaque vente. Ça ne change pas `pricing_config` : un changement des prix du site reste décidé par Rayane.
 - Aucune connexion au profil Facebook personnel de Lauren (pas d'API officielle pour les profils personnels, et jamais son mot de passe) : les prospects Marketplace entrent dans le CRM par une saisie rapide.
