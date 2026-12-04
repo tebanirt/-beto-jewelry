@@ -1256,3 +1256,20 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Rien de monté pour le 4 déc.** : aucun plan neuf, et la bague rose sort déjà 3 fois aujourd'hui. Une 4e version le lendemain serait du contenu répétitif (§1, cause 3). La version `_APP` de R01 reste gardée jusqu'au verdict des 72 h.
 - **Veille** : pas faite. Les crédits Firecrawl sont épuisés jusqu'à environ 21 h 55 (heure de Toronto) ; la nuit du 2 au 3 déc. les a utilisés pour la recherche de partenaires.
 - **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, ou l'accord d'Elliott et de William pour leurs bagues.
+
+## 58. Production du vendredi 4 déc. 2026
+
+- **Compte** : 248 abonnés (+1 depuis le 3 déc.). Aucun nouveau plan sur le Drive (« 00 · À trier », « Bague vidéo pro ») depuis le 1er déc. Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Chiffres** (relevés à 9 h 45) :
+  - `R01b_rose_ou_blanc` (reel d'essai, sorti à 15 h 20) : 31 vues, 28 comptes, 72,4 % de saut, 1 s regardée, aucun partage. Seule des 3 versions à être distribuée.
+  - `R01c_rose_envoie` (17 h 32) et `R01a_rose_oui` (19 h 33) : **0 vue**.
+  - `F03_six_bagues` (reel normal, 29 nov.) : 193 vues, 77,2 % de saut, 6 s, 1 enregistrement. Il plafonne.
+- **Leçon (règle resserrée dans `REGLES_CONTENU.md` §3)** : 3 reels d'essai sur 3 qui reprenaient les plans d'un reel publié le même jour sont restés à 0 vue (`F03b`, `R01c`, `R01a`). Les 3 versions d'un test sortent désormais une par jour, sur 3 jours, avec un plan d'ouverture différent. La consigne de la tâche quotidienne est mise à jour en conséquence.
+- **Aucun reel à 600 ni à 1 000 vues.** Verdict des 72 h des 3 versions R01 : dimanche 6 déc.
+- **Veille** (1 recherche, « custom engagement ring jeweler process », 1 crédit) :
+  - @junolabjewelry (219 k abonnés) : « 2200 usd for this 3 carat vintage style marquise diamond ring », 15 s, 10,4 M de vues, 171 400 partages, son original. Preuve de plus pour le **format B (prix d'abord)** : le prix et le carat dans la première phrase, sur une marquise.
+  - @tmcfinejewellers (255 k) : « What we mean when we say from our hands to yours… Would you say ‘yes’? », 15 s, 7,9 M de vues, 58 000 partages. C'est le plan **0a** (« des mains aux tiennes ») de `LISTE_A_FILMER.md`, déjà demandé.
+  - @princessbridediamonds (381 k) : les détails d'une bague personnalisée avec de petites pierres ajoutées par la cliente, 12 s, 5,0 M de vues, 71 200 partages. C'est notre ovale à la pierre verte cachée (C074 à C084) : il faut les faits de Rayane et l'accord du client. Ajouté à `LISTE_A_FILMER.md` (explication 5).
+  - @brooker_brothers (108 k) : « J'ai creusé le siège et serti la pierre si bas que la colette touche presque le doigt », 75 s, 3,5 M. Le geste technique expliqué à l'établi : idée pour le contenu du sertisseur (caméra au microscope, brief §8quinquies).
+- **Rien de monté ni de programmé** : aucun plan neuf, et toutes les images publiables ont déjà été publiées (la bague rose 4 fois). Avec la règle du jour, une nouvelle version de ces plans ne serait pas distribuée. Pas de version `_APP` : celle de R01 attend le verdict des 72 h, et R01b est faible (72,4 % de saut).
+- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre »), les faits sur l'ovale à la pierre verte, et l'accord d'Elliott et de William pour leurs bagues.

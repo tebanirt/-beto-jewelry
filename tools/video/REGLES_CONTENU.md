@@ -37,7 +37,9 @@ Règles absolues (un seul manquement suffit pour bloquer la publication) : les f
 ## 3. Volume
 
 - **3 reels d'essai par jour au maximum**, chacun noté 8/10 ou plus. S'il n'y en a qu'un de bon, on n'en publie qu'un. Rayane veut « essayer le plus de choses » : les reels d'essai sont faits pour ça, parce qu'ils ne touchent pas les abonnés. Mais on n'essaie que des choses de qualité.
-- Un concept nouveau sort en **3 versions qui ne changent que l'accroche** (texte et première image), sur 1 ou 2 jours. On garde l'accroche qui gagne.
+- Un concept nouveau sort en **3 versions qui ne changent que l'accroche** (texte et première image), **une seule version par jour, sur 3 jours** (resserré le 4 déc. 2026 ; avant : sur 1 ou 2 jours). On garde l'accroche qui gagne.
+  - **Preuve (4 déc. 2026)** : les 3 reels d'essai qui reprenaient les plans d'un reel publié le même jour n'ont jamais été distribués : `F03b` (0 vue à 3,5 jours), `R01c` et `R01a` (0 vue à 14 et 16 h), alors que la première version du même jour, `R01b`, a eu 31 vues. Instagram traite une deuxième version des mêmes plans, le même jour, comme du contenu déjà partagé.
+  - Jamais deux reels qui partagent des plans le même jour, qu'ils soient d'essai ou normaux. La version suivante change aussi la première image (un autre plan d'ouverture).
 - Les reels déjà programmés qui ne passent pas le contrôle restent publiés tels quels (on ne les retire pas de la file), mais on ne monte plus jamais rien sur ce modèle.
 
 ## 4. Musique
