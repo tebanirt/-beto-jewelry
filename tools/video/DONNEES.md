@@ -1273,3 +1273,18 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - @brooker_brothers (108 k) : « J'ai creusé le siège et serti la pierre si bas que la colette touche presque le doigt », 75 s, 3,5 M. Le geste technique expliqué à l'établi : idée pour le contenu du sertisseur (caméra au microscope, brief §8quinquies).
 - **Rien de monté ni de programmé** : aucun plan neuf, et toutes les images publiables ont déjà été publiées (la bague rose 4 fois). Avec la règle du jour, une nouvelle version de ces plans ne serait pas distribuée. Pas de version `_APP` : celle de R01 attend le verdict des 72 h, et R01b est faible (72,4 % de saut).
 - **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre »), les faits sur l'ovale à la pierre verte, et l'accord d'Elliott et de William pour leurs bagues.
+
+## 59. Production du samedi 5 déc. 2026
+
+- **Compte** : 251 abonnés (+3 depuis le 4 déc.). Aucun nouveau plan sur le Drive (« 00 · À trier », « Bague vidéo pro ») depuis le 3 déc. Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Chiffres** (relevés à 9 h 45) :
+  - `F03_six_bagues` (reel normal, 29 nov.) : 203 vues, 141 comptes, 75,5 % de saut, 7 s, 1 partage, 1 enregistrement. Il dépasse enfin 200 vues, mais lentement (+10 en un jour).
+  - `R01b_rose_ou_blanc` : toujours 31 vues, 72,4 % de saut, 1 s. `R01c_rose_envoie` et `R01a_rose_oui` : toujours 0 vue. Verdict des 72 h : dimanche 6 déc. (R01a : lundi 7 déc.).
+- **Aucun reel à 600 ni à 1 000 vues.** Aucun reel retiré aujourd'hui (aucun n'atteint ses 72 h).
+- **Veille** (1 recherche, « custom engagement ring jeweler before after », 1 crédit) :
+  - @that_1_jeweler (220 k abonnés) : « Let's build a wedding set », la fabrication d'une bague ovale et de son alliance assortie, racontée, 95 s, 1,1 M de vues, 11 900 partages. Un format long fonctionne quand il raconte une fabrication du début à la fin.
+  - @luthers_diamonds (25 k) : « Après notre dernière vidéo virale, une cliente a demandé cette bague en saphir bleu clair », 15 s, 186 k. La demande d'un client qui refait une pièce vue en vidéo : preuve pour le **format H (histoire de client)**, et une manière de relier deux reels.
+  - @victoriasdiamondvault (4 750 abonnés) : « J'adore voir le visage d'un client local quand il voit sa bague », 19 s, 7 000 vues. Petit compte, réaction de client : même format H.
+  - @lauren_mackenzie_jewelry (122 k) : avant / après d'un nettoyage de bague, 63 k. Idée gratuite pour plus tard : le nettoyage et le polissage à vie (inclus dans chaque vente) filmé en avant / après, sur la bague d'un client qui donne son accord.
+- **Rien de monté ni de programmé** : aucun plan neuf, et toutes les images publiables ont déjà été publiées. Pas de version `_APP` : celle de R01 attend le verdict des 72 h.
+- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, les faits sur l'ovale à la pierre verte, et l'accord d'Elliott et de William pour leurs bagues (un de ces accords donne un format H, le plus fort de la veille).
