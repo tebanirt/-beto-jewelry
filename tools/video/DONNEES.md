@@ -1288,3 +1288,28 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - @lauren_mackenzie_jewelry (122 k) : avant / après d'un nettoyage de bague, 63 k. Idée gratuite pour plus tard : le nettoyage et le polissage à vie (inclus dans chaque vente) filmé en avant / après, sur la bague d'un client qui donne son accord.
 - **Rien de monté ni de programmé** : aucun plan neuf, et toutes les images publiables ont déjà été publiées. Pas de version `_APP` : celle de R01 attend le verdict des 72 h.
 - **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, les faits sur l'ovale à la pierre verte, et l'accord d'Elliott et de William pour leurs bagues (un de ces accords donne un format H, le plus fort de la veille).
+
+## 60. Production et revue du dimanche 6 déc. 2026
+
+- **Compte** : 252 abonnés (+1 depuis le 5 déc.). Aucun nouveau plan sur le Drive (« 00 · À trier », « Bague vidéo pro ») depuis le 4 déc. Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Chiffres** (relevés à 9 h 45) : `F03_six_bagues` 209 vues, 147 comptes, 75,6 % de saut, 6 s, 1 partage, 1 enregistrement (+6 vues en un jour). `R01b` toujours 31 vues ; `R01c` et `R01a` toujours 0. Leurs 72 h tombent ce soir (R01b, R01c) et cette nuit (R01a) : verdict au passage de lundi.
+- **Aucun reel à 600 ni à 1 000 vues.**
+- **3 meilleurs et 3 pires reels des 2 dernières semaines** (22 nov. au 5 déc. ; une seule semaine aurait donné 2 reels distribués seulement) :
+  - Meilleurs : `F03_six_bagues` (209 vues, 75,6 % de saut, 6 s regardées, 1 partage) ; `W02_EN_mistakes`, Rayane en première image (127 vues, 65,2 %) ; `T06_avis_parfait`, Rayane en première image et un vrai avis Google (112 vues, 53,6 %).
+  - Pires (hors reels jamais distribués) : `S4` « Devine le prix » (2 vues) ; `S5_noel` « Noël : encore possible ? » (7 vues, 100 % de saut) ; `S1B` prix seul sur la marquise de Jobby (21 vues, 100 % de saut). Et les 4 reels jamais distribués : `F03b`, `R01c`, `R01a` (mêmes plans le même jour) et `S4_indice`.
+- **Une leçon par variable** :
+  - *Humain* : les 2 reels avec Rayane en première image ont le moins de saut (53,6 % et 65,2 %) ; les bagues seules font 70 à 100 %.
+  - *Accroche* : un prix seul ou un thème seul (Noël) sur une bague seule donne 100 % de saut. Déjà interdit.
+  - *Première image* : une pierre de couleur (rose) fait moins de saut (70 à 72 %) qu'une pierre blanche (79 à 98 %), mais reste sous la barre.
+  - *Durée* : F03 (plusieurs bagues, montage éditorial) retient le plus longtemps ceux qui restent (6 s), mais il perd 75,6 % des gens au début. Le début compte plus que la suite.
+  - *Son* : aucun de nos reels de bague n'a encore eu de son tendance ; tous ont eu une piste Mixkit. C'est la variable jamais testée du format A.
+  - *Originalité* : 4 reels sur 4 qui reprenaient des plans publiés le même jour : 0 vue (règle déjà resserrée le 4 déc.).
+- **Veille** (2 recherches, 2 crédits) :
+  - « engagement ring sparkle macro ring reveal » : les boucles de 5 à 12 s à des millions de vues montrent toutes la bague **portée**, avec un son original ou tendance, souvent sur de petits comptes : @slafontaine (5 253 abonnés), 6 s, 11,1 M ; @stellae218 (341), 5,7 s, 5,8 M ; @j.lacole (1 503), marquise, 8 s, 4,1 M ; @morganajewelry (43 460), 9 s, 21,9 M ; @princessbridediamonds, 12 s, 5,0 M ; @that_1_jeweler, ovale 2,92 ct racontée, 61 s, 11,0 M.
+  - « lab grown diamond myth jeweler explains » : @milestonesfinejewelry, une pierre vérifiée devant le client, 4,3 M ; @doolapeep628 (5 757), labo ou naturel, 3,2 M ; @tclabdianmond, un bloc de diamant de laboratoire, « devine combien de carats », 2,1 M ; @quietly.emily, « j'ai fait vérifier mon diamant de labo par mon joaillier », 973 k.
+- **Changement daté dans `REGLES_CONTENU.md`** :
+  - Le format A (bague seule sur fond noir, piste libre de droits) est **arrêté** par le seuil du §5 : N02 109, F03 209, R01b 31 vues, 3 de suite sous 300. Il revient seulement **porté** (la bague à l'annulaire d'une vraie main, accord écrit), 5 à 12 s, avec le son tendance ajouté dans l'app. L'exception « bague seule » du §2 disparaît.
+  - Nouveau format **L, « Vrai ou faux ? »** : Rayane passe un diamant de laboratoire au testeur (ou à la loupe), face caméra ; le vrai résultat de l'appareil à l'écran.
+  - `LISTE_A_FILMER.md` : plans 0c (la bague portée, 6 à 10 s, pour le son tendance) et 0d (« Vrai ou faux ? »).
+- **Conséquence** : sans plan neuf avec une main ou un visage, rien ne peut sortir. Les plans du plateau tournant restent utiles, mais seulement en 2e ou 3e plan.
+- **Rien de monté ni de programmé. Pas de version `_APP`.**
