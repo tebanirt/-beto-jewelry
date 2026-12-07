@@ -1313,3 +1313,21 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - `LISTE_A_FILMER.md` : plans 0c (la bague portée, 6 à 10 s, pour le son tendance) et 0d (« Vrai ou faux ? »).
 - **Conséquence** : sans plan neuf avec une main ou un visage, rien ne peut sortir. Les plans du plateau tournant restent utiles, mais seulement en 2e ou 3e plan.
 - **Rien de monté ni de programmé. Pas de version `_APP`.**
+
+## 61. Production du lundi 7 déc. 2026
+
+- **Compte** : 257 abonnés (+5 depuis le 6 déc.), sans nouveau reel depuis le 3 déc. L'origine de ces abonnés n'est pas mesurée ici (les pubs Meta de Noël tournent en même temps). Aucun nouveau plan sur le Drive (« 00 · À trier », « Bague vidéo pro ») depuis le 4 déc. Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Environnement** : le conteneur a été remplacé pendant la nuit. Le dossier de travail est vide (venv, musique, polices, versions de travail C074 à C084). Il faut le recréer au prochain montage (procédure dans le README) et retélécharger C074 à C084 depuis « Bague vidéo pro ».
+- **Règle des 72 h** (relevé à 9 h 45) : les 3 versions de R01 sont **retirées**.
+  - `R01b_rose_ou_blanc` : 31 vues, 28 comptes, 72,4 % de saut, 1 s regardée, aucun partage ni abonnement.
+  - `R01a_rose_oui` : 3 vues, 100 % de saut.
+  - `R01c_rose_envoie` : 0 vue, jamais distribué.
+  - Le format A sur fond noir était déjà arrêté le 6 déc. ; ce verdict le confirme.
+- **Aucun reel à 600 ni à 1 000 vues.**
+- **Veille** (1 recherche, « questions to ask jeweler before buying engagement ring », 1 crédit) :
+  - @castlefieldcollection (58 000 abonnés), « Les styles de bague de fiançailles à NE PAS acheter, par quelqu'un qui en dessine et en vend » : 63 s, 15,7 M de vues, 57 300 partages. Du même compte, « la liste pour une bague durable » : 166 s, 3,95 M, 35 800 partages.
+  - @prestigiojewelers (189 000 abonnés), « Arrête de payer trop cher dans les grandes chaînes », bijoutier sur mesure : 98 s, 3,46 M, 73 400 partages.
+  - @theplussizebride (1 163 abonnés), une opinion qui divise (« le carat devrait suivre la taille du doigt ») : 55 s, 7,36 M, 12 400 commentaires.
+  - Leçon : le **format E** (Rayane explique, face caméra) a les partages les plus élevés de toute notre veille quand c'est un conseil d'expert qui protège l'acheteur (« ce que je ne te conseillerais pas »). Ça rejoint la structure du reel de Thibault Besson-Magdelain que Rayane a trouvée bonne le 6 déc. (17 400 vues, 452 commentaires pour 181 j'aime grâce à « commente un mot » pour recevoir un guide en privé).
+  - `LISTE_A_FILMER.md` : plan 0e (« Ce que je ne te conseillerais pas », format E, avec « Commente GUIDE » à la fin). Les conseils viennent de Rayane seulement : aucun chiffre technique d'un autre joaillier (ex. « anneau d'au moins 1,8 mm ») n'est repris sans sa confirmation.
+- **Rien de monté ni de programmé** : aucun plan neuf avec une main ou un visage. **Pas de version `_APP`.**
