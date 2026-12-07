@@ -91,7 +91,6 @@ const jsonLd = {
   priceRange: "$$$",
   currenciesAccepted: "CAD",
   paymentAccepted: "Credit Card, Bank Transfer, Installments",
-  slogan: "Your real competition isn't Cartier — it's uncertainty.",
   knowsLanguage: ["en", "fr"],
   address: {
     "@type": "PostalAddress",
@@ -154,6 +153,8 @@ const jsonLd = {
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Heirloom redesign" } },
     ],
   },
+  // Relie le site à la fiche Google (même place_id que le lien d'avis du brief, §6).
+  hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJoWCKM2lkjKgRH7il8ZKEJho",
   sameAs: [
     "https://instagram.com/betojewelry",
     "https://facebook.com/betojewelry",
