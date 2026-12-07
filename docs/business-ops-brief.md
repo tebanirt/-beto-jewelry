@@ -207,6 +207,13 @@ Quand quelqu'un réserve via Calendly, Calendly envoie une notification « New E
 - Rétro hebdo et amélioration continue, dimanche soir (ajouté le 2 nov. 2026) : chiffres de la semaine vs semaine précédente et vs objectif, table ronde, et **propositions** d'amélioration des autres agents. Lecture seule : les agents proposent, Rayane accepte, puis on applique. Aucun agent ne modifie lui-même ses règles.
 - Routine d'audit du site (`AUDIT_LOG.md`) — agent "codage/qualité", avec l'exception de push technique décrite au §2.
 - Juge design hebdomadaire (propose seulement) et SEO hebdomadaire.
+- **Suivi du fournisseur de pierres, chaque heure de 7 h à 23 h** (Rayane, 6 déc. 2026 : « à chaque heure, tu vérifies sur le WhatsApp ce qui est texté, tu keep track… Il faut toujours que tu fasses des suivis »). La tâche « Suivi fournisseur de pierres (Vatsal) » fonctionne ainsi :
+  - Elle lit la conversation WhatsApp avec Vatsal (Divine Diamond Inc) dans Bird, ainsi que chaque certificat reçu.
+  - Elle relie chaque pierre à son client. **Logique de Rayane : la pierre est demandée le jour du dépôt ou de la consultation du client, avec la même forme et le même carat.**
+  - Elle tient la table privée Supabase `suivi_pierres` à jour : un statut par pierre, de « à demander » à « reçue ». Le dernier message lu est gardé dans `agent_state`.
+  - Elle prépare les relances : question sans réponse depuis 4 h, date promise dépassée, pierre en stock non récupérée depuis 2 jours, commande sans pierre suivie.
+  - Elle n'envoie jamais rien : Rayane envoie les textos depuis son téléphone. Elle ne touche pas à l'argent.
+  - Pour l'instant, elle tourne dans la conversation de Rayane, parce qu'une tâche créée par un agent ne peut pas emporter les connecteurs. Pour la rendre indépendante, il faut la recréer depuis la page des tâches programmées de claude.ai, avec les connecteurs Bird et Supabase.
 
 Fiabilité (décidé le 2 nov. 2026) : les agents doivent tourner en sessions indépendantes (une nouvelle session à chaque passage, avec les connecteurs Gmail, Google Calendar et Supabase attachés à la tâche), pas dans une seule conversation qui peut être fermée ou archivée. Leurs prompts doivent se suffire à eux-mêmes, parce qu'une session indépendante n'a pas forcément ce dépôt ni ce brief sous la main.
 
