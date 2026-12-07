@@ -213,6 +213,7 @@ Quand quelqu'un réserve via Calendly, Calendly envoie une notification « New E
   - Elle tient la table privée Supabase `suivi_pierres` à jour : un statut par pierre, de « à demander » à « reçue ». Le dernier message lu est gardé dans `agent_state`.
   - Elle prépare les relances : question sans réponse depuis 4 h, date promise dépassée, pierre en stock non récupérée depuis 2 jours, commande sans pierre suivie.
   - Elle n'envoie jamais rien : Rayane envoie les textos depuis son téléphone. Elle ne touche pas à l'argent.
+  - **Vatsal fournit seulement les diamants** (Rayane, 7 déc. 2026 : « les hidden gem jamais avec le diamond dealer, à part les diamants »). Une pierre de couleur ou une hidden gem (alexandrite, aigue-marine, tourmaline, saphir, etc.) n'est jamais demandée ni relancée chez Vatsal : elle est signalée à Rayane, à trouver chez un autre fournisseur.
   - Pour l'instant, elle tourne dans la conversation de Rayane, parce qu'une tâche créée par un agent ne peut pas emporter les connecteurs. Pour la rendre indépendante, il faut la recréer depuis la page des tâches programmées de claude.ai, avec les connecteurs Bird et Supabase.
 
 Fiabilité (décidé le 2 nov. 2026) : les agents doivent tourner en sessions indépendantes (une nouvelle session à chaque passage, avec les connecteurs Gmail, Google Calendar et Supabase attachés à la tâche), pas dans une seule conversation qui peut être fermée ou archivée. Leurs prompts doivent se suffire à eux-mêmes, parce qu'une session indépendante n'a pas forcément ce dépôt ni ce brief sous la main.
