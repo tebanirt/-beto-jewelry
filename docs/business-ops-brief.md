@@ -90,6 +90,22 @@ Luxe moderne, épuré, confiance avant tout. Pas un e-commerce catalogue — un 
 - **Pièce jointe trop lourde — décision automatique** (confirmé par Rayane le 27 oct. 2026) : au-delà d'environ 20 Ko de PDF, je ne peux pas attacher le fichier de façon fiable moi-même. Dans ce cas : (1) toujours garder la version pleine qualité confirmée par Rayane, jamais une version allégée de mon propre chef ; (2) préparer quand même le brouillon complet (bon destinataire écrit en clair dans `to`, texte final, sans note interne dans le corps) ; (3) dire clairement à Rayane « le fichier est trop lourd, tu dois l'attacher toi-même au brouillon » en nommant le ou les fichiers exacts. Rayane attache et envoie lui-même.
 - **Incident du 26 oct. 2026 — ne jamais répéter** : un reçu confirmé par Rayane (via fichier envoyé) a été recréé une deuxième fois (logo redimensionné pour la pièce jointe courriel) sans nouvelle confirmation, et le fichier joint au brouillon s'est corrompu pendant la copie du contenu encodé — le client a reçu un PDF illisible. Règle : **ne jamais régénérer une deuxième copie d'un document après la confirmation de Rayane.** Si une version différente (ex. logo plus léger) est nécessaire pour une pièce jointe, la lui montrer à nouveau avant tout envoi — jamais supposer qu'une version "équivalente" est fiable sans revérification.
 
+## 5bis. Commandes au fondeur (Casting Oremi), règle de Rayane, 7 déc. 2026
+
+Ses mots : « il faut que tu mettes toutes les étapes et tous les prix… quand c'est le temps de le payer, je pull up ça, je fais mes calculs et je le paye ».
+
+- Chaque courriel de commande au fondeur donne la fiche de la pièce (métal, poids du fichier, grandeur, pierres) **et** une section « Steps and prices (before taxes) » :
+  1. impression 3D ;
+  2. fonte : poids réel × prix de l'or du jour ;
+  3. finition : poids réel × tarif au gramme ;
+  4. sertissage de la pierre centrale ;
+  5. sertissage des petites pierres : nombre × tarif, pierres cachées comprises ;
+  6. gravure ou autre extra ;
+  7. puis le total sans l'or.
+- Les lignes au gramme se recalculent avec le poids réel après la fonte. Le courriel demande au fondeur d'inscrire sur le mémo le poids final, le prix de l'or au gramme et chaque ligne.
+- Les tarifs du fondeur sont dans la ligne privée `pricing_config` « fondeur_oremi », jamais dans ce dépôt public. Le prix de l'or change : Rayane le donne quand il reçoit le mémo, et la session calcule alors le montant exact à payer (avant taxes, TPS, TVQ, total) et le note dans la commande.
+- Le courriel reste un brouillon : Rayane attache le STL et l'envoie.
+
 ## 6. Automatisation Gmail/Calendar
 
 - Triage horaire (`betojewlz@gmail.com`) : classe en Claude/Clients, Claude/Infolettres, ou Claude/À vérifier.
