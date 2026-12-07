@@ -94,16 +94,12 @@ Luxe moderne, épuré, confiance avant tout. Pas un e-commerce catalogue — un 
 
 Ses mots : « il faut que tu mettes toutes les étapes et tous les prix… quand c'est le temps de le payer, je pull up ça, je fais mes calculs et je le paye ».
 
-- Chaque courriel de commande au fondeur donne la fiche de la pièce (métal, poids du fichier, grandeur, pierres) **et** une section « Steps and prices (before taxes) » :
-  1. impression 3D ;
-  2. fonte : poids réel × prix de l'or du jour ;
-  3. finition : poids réel × tarif au gramme ;
-  4. sertissage de la pierre centrale ;
-  5. sertissage des petites pierres : nombre × tarif, pierres cachées comprises ;
-  6. gravure ou autre extra ;
-  7. puis le total sans l'or.
-- Les lignes au gramme se recalculent avec le poids réel après la fonte. Le courriel demande au fondeur d'inscrire sur le mémo le poids final, le prix de l'or au gramme et chaque ligne.
-- Les tarifs du fondeur sont dans la ligne privée `pricing_config` « fondeur_oremi », jamais dans ce dépôt public. Le prix de l'or change : Rayane le donne quand il reçoit le mémo, et la session calcule alors le montant exact à payer (avant taxes, TPS, TVQ, total) et le note dans la commande.
+- Chaque courriel de commande au fondeur suit le gabarit approuvé par Rayane le 7 déc. 2026 (« that's how I like it ») :
+  - la fiche de la pièce : métal, poids du fichier, grandeur, pierre centrale, petites pierres, pierres cachées, gravure ;
+  - une section « Steps and prices (before taxes) » : 1. impression 3D ; 2. fonte : poids final × prix de l'or du jour (poids du fichier en rappel) ; 3. finition : poids final × tarif au gramme (calcul fait avec le poids du fichier) ; 4. sertissage de la pierre centrale ; 5. sertissage des petites pierres : nombre × tarif, pierres cachées comprises ;
+  - puis « Total without the gold », plus l'or.
+  - Rien d'autre : pas de ligne pour la gravure, pas de « plus taxes », pas de demande sur le mémo.
+- Le gabarit complet et les tarifs sont dans la ligne privée `pricing_config` « fondeur_oremi » (`config.emailTemplate`), jamais dans ce dépôt public. Le prix de l'or change : Rayane le donne quand il reçoit le mémo, et la session calcule alors le montant exact à payer (avant taxes, TPS, TVQ, total) et le note dans la commande.
 - Le courriel reste un brouillon : Rayane attache le STL et l'envoie.
 
 ## 6. Automatisation Gmail/Calendar
