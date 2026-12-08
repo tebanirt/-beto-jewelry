@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { useTranslation } from "@/hooks/useTranslation";
+import { useCalendlyUrl } from "@/lib/calendlyLink";
 
-const CALENDLY_URL = "https://calendly.com/betojewlz";
 const REDIRECT_SECONDS = 4;
 
 /**
@@ -15,14 +15,8 @@ const REDIRECT_SECONDS = 4;
  * autoRedirect: used on the consultation form, where the visitor already
  * said they want a consultation. Same-tab navigation, no target="_blank"
  * (new tabs get swallowed by ad-block/in-app browsers — see consultation page).
+ * The link carries the visit's source (src/lib/calendlyLink.ts).
  */
-export function buildCalendlyUrl(name?: string, email?: string) {
-  const params = new URLSearchParams();
-  if (name?.trim()) params.set("name", name.trim());
-  if (email?.trim()) params.set("email", email.trim());
-  const qs = params.toString();
-  return qs ? `${CALENDLY_URL}?${qs}` : CALENDLY_URL;
-}
 
 export default function CalendlyNextStep({
   name,
@@ -40,7 +34,7 @@ export default function CalendlyNextStep({
   onCtaClick?: () => void;
 }) {
   const c = useTranslation().bookingNextStep;
-  const url = buildCalendlyUrl(name, email);
+  const url = useCalendlyUrl(undefined, { name, email });
   const [seconds, setSeconds] = useState(REDIRECT_SECONDS);
   const [cancelled, setCancelled] = useState(false);
 

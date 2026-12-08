@@ -39,7 +39,8 @@ import {
   type PricedStone,
   type RingStyle,
 } from "@/lib/engagementPricing";
-import CalendlyNextStep, { buildCalendlyUrl } from "@/components/shared/CalendlyNextStep";
+import CalendlyNextStep from "@/components/shared/CalendlyNextStep";
+import { calendlyUrlForVisit } from "@/lib/calendlyLink";
 
 type Status = "idle" | "sending" | "success" | "error";
 type StoneId = "natural" | "lab" | "gemstone" | "birthstone";
@@ -1639,7 +1640,7 @@ export default function CustomDesignContent({ priceTable }: { priceTable: Engage
                       <h3 className="font-display text-xl font-light text-beto-black mb-1 text-balance">{cd.exploreTitle}</h3>
                       <p className="text-sm text-beto-gray leading-relaxed mb-5">{cd.exploreBody}</p>
                       <a
-                        href={buildCalendlyUrl(d.fullName, d.email)}
+                        href={calendlyUrlForVisit(undefined, { name: d.fullName, email: d.email })}
                         onClick={() => trackFunnel("cta_click", SUCCESS_STEP, { target: "calendly" })}
                         className={cn(
                           "inline-flex min-h-12 items-center justify-center px-8 border border-beto-black text-xs font-medium uppercase tracking-widest text-beto-black hover:bg-beto-black hover:text-white transition-colors duration-300",
