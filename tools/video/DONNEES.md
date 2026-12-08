@@ -1331,3 +1331,11 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - Leçon : le **format E** (Rayane explique, face caméra) a les partages les plus élevés de toute notre veille quand c'est un conseil d'expert qui protège l'acheteur (« ce que je ne te conseillerais pas »). Ça rejoint la structure du reel de Thibault Besson-Magdelain que Rayane a trouvée bonne le 6 déc. (17 400 vues, 452 commentaires pour 181 j'aime grâce à « commente un mot » pour recevoir un guide en privé).
   - `LISTE_A_FILMER.md` : plan 0e (« Ce que je ne te conseillerais pas », format E, avec « Commente GUIDE » à la fin). Les conseils viennent de Rayane seulement : aucun chiffre technique d'un autre joaillier (ex. « anneau d'au moins 1,8 mm ») n'est repris sans sa confirmation.
 - **Rien de monté ni de programmé** : aucun plan neuf avec une main ou un visage. **Pas de version `_APP`.**
+
+## 62. Vidéos explicatives et inventaire de la banque (8 déc. 2026)
+
+- **Demande de Rayane (7 déc.)** : des vidéos explicatives avec une voix off et de l'animation, 5 idées par jour, et 2 exemples à lui montrer avant toute publication (anneau européen, monture cathédrale).
+- **Moteur** : `explainer.py` (voix IA, sous-titres mot à mot, couche d'animation `explainer_motion.js`, musique baissée sous la voix, son à −14 LUFS). Scripts dans `explainers/`.
+- **Voix testées** (échantillons envoyés à Rayane) : Kokoro ff_siwis (Apache 2.0), Piper siwis (CC BY), Piper gilles (CC0), MLS 9 et 10 (CC BY), Chatterbox (MIT). La voix IA ne parle jamais au nom de Rayane : « avec Rayane ».
+- **Contrôle de la voix** : chaque phrase est relue par la transcription automatique. « le dessus reste rond » s'entendait « le dessus restaurant » : phrase réécrite (« en haut, il est arrondi »). Leçon : éviter les sons qui se collent (« reste rond »).
+- **Tâche « Production quotidienne des reels »** : ajout du point 3bis (5 idées d'explicatives par jour dans `IDEES_EXPLICATIVES.md`, aucune publication avant l'accord de Rayane sur les 2 exemples et la voix) et de la règle des vidéos de suivi client (jamais dans un contenu). Inventaire des plans : table Supabase `banque_plans`.
