@@ -208,7 +208,11 @@ def voice_lines(voice, lines, max_tries=3, tol=0.12):
     """Generate each line, check intelligibility; regenerate a bad line (stochastic engines) up to max_tries."""
     texts = [spoken(l["text"]) for l in lines]
     paths = tts_batch(voice, texts)
-    for attempt in range(max_tries):
+    stochastic = voice.startswith(("cb", "pocket"))
+    if voice.startswith("pocket"):
+        max_tries = max(max_tries, 6)  # a Pocket take costs about 2 s: draw more of them
+    best = {}  # line -> (error, path): the clearest take wins, not the last one drawn
+    for attempt in range(max_tries + 1):
         words = whisper_words(paths)
         bad = []
         for i, (t, w) in enumerate(zip(texts, words)):
@@ -216,23 +220,22 @@ def voice_lines(voice, lines, max_tries=3, tol=0.12):
             hyp = " ".join(x[0] for x in w).split()
             e = wer(refw, hyp)
             # numbers spelled out come back as digits: do not count them against the line
-            if e > tol and not re.search(r"\d", " ".join(hyp)):
+            unclear = (e > tol and not re.search(r"\d", " ".join(hyp))) or e > 0.35
+            if unclear:
                 bad.append(i)
-            elif e > 0.35:
-                bad.append(i)
-        if not bad or not voice.startswith(("cb", "pocket")):
-            if bad:
-                print("WARN unclear lines:", bad)
+            if i not in best or (unclear, e) < (best[i][2], best[i][0]):
+                best[i] = (e, paths[i], unclear)
+        if not bad or not stochastic or attempt == max_tries:
             break
         print(f"retry lines {bad} (attempt {attempt + 1})")
         for i in bad:
-            for ext in (".wav", ".words.json", ".trim.wav"):
-                q = paths[i][:-4] + ext
-                if os.path.exists(q):
-                    os.remove(q)
-            # new seed: tweak the cache key so a fresh take is drawn
-            texts_i = texts[i]
-            paths[i] = tts_batch(voice, [texts_i + " " * (attempt + 1)])[0]
+            # new take: each extra trailing space is a new cache key; earlier takes stay cached,
+            # so a rebuild finds the same takes and keeps the same best one
+            paths[i] = tts_batch(voice, [texts[i] + " " * (attempt + 1)])[0]
+    paths = [best[i][1] for i in range(len(texts))]
+    still = [i for i in range(len(texts)) if best[i][2]]
+    if still:
+        print("WARN unclear lines:", still)
     trimmed = [trim_wav(p) for p in paths]
     return trimmed, whisper_words(trimmed)
 
