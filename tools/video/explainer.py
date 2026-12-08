@@ -68,7 +68,7 @@ def voice_key(voice, text):
 
 
 def tts_batch(voice, texts):
-    """voice: 'cb:<ref wav name or default>[:exag:cfg]' | 'kokoro:<voice>[:speed]' | 'piper:<model>[:speaker]'.
+    """voice: 'cb:<ref wav name or default>[:exag:cfg]' | 'kokoro:<voice>[:speed]' | 'piper:<model>[:speaker]' | 'pocket:<voice>' (default estelle).
     Returns list of wav paths (24k/22k mono), generated in one process per engine."""
     outs, todo = [], []
     for t in texts:
@@ -113,6 +113,20 @@ def tts_batch(voice, texts):
             f"    a=[np.asarray(au) for _,_,au in pl(t,voice={v!r},speed={sp})]\n"
             "    sf.write(p,np.concatenate(a),24000); print('ok',p,flush=True)\n")
         py = f"{TTS}/kvenv/bin/python"
+    elif eng == "pocket":
+        # Pocket TTS (Kyutai, code MIT); built-in French voices come from CML-TTS (CC BY 4.0): credit them
+        v = arg or "estelle"
+        code = (
+            "import json,torch,soundfile as sf\n"
+            "from pocket_tts import TTSModel\n"
+            "torch.set_num_threads(int(__import__('os').environ.get('TTS_THREADS','4')))\n"
+            "m=TTSModel.load_model(language='french')\n"
+            f"st=m.get_state_for_audio_prompt({v!r})\n"
+            f"jobs=json.load(open({jobs!r}))\n"
+            "for t,p in jobs:\n"
+            "    a=m.generate_audio(st,t)\n"
+            "    sf.write(p,a.detach().cpu().numpy().reshape(-1),m.sample_rate); print('ok',p,flush=True)\n")
+        py = f"{TTS}/pocketvenv/bin/python"
     elif eng == "piper":
         parts = arg.split(":")
         model = f"{TTS}/piper/{parts[0]}.onnx"; spk = parts[1] if len(parts) > 1 else None
