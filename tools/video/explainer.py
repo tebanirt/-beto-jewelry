@@ -220,7 +220,7 @@ def voice_lines(voice, lines, max_tries=3, tol=0.12):
                 bad.append(i)
             elif e > 0.35:
                 bad.append(i)
-        if not bad or not voice.startswith("cb"):
+        if not bad or not voice.startswith(("cb", "pocket")):
             if bad:
                 print("WARN unclear lines:", bad)
             break
