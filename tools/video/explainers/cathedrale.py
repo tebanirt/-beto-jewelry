@@ -16,7 +16,7 @@ SCRIPT = dict(
         dict(text="Ton arrière-grand-mère avait plus de *style* que ton chanteur préféré.",
              shots=[dict(clip="img:Interior_of_a_Gothic_Church_(SM_574).png", fx=["kenburns"])],
              els=[dict(type="kicker", text="LA MONTURE CATHÉDRALE", y=250, size=34, ls=8)]),
-        dict(text="Et cette monture-là vient d'encore plus loin : des cathédrales *gothiques*.",
+        dict(text="Regarde la monture *cathédrale* : son nom vient tout droit des cathédrales gothiques.",
              shots=[dict(clip="img:Chester_Cathedral_Nave.jpg", fx=["kenburns_out"])],
              els=[dict(type="arches", at="@monture", dur=1.8, arches=[[300, 1150, 480, 760]])]),
         dict(text="Du {12e=douzième} au {16e=seizième} siècle, l'Europe construit des *arches* qui montent vers le ciel.",
