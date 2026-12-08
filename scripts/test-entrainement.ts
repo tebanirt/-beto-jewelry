@@ -8,10 +8,12 @@
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import path from "node:path";
-import { AVEC_BANC, PROGRAMME, TOUS_LES_EXERCICES } from "../src/lib/entrainement/programme";
+import { AVEC_BANC, CRANS_HALTERE, PROGRAMME, TOUS_LES_EXERCICES } from "../src/lib/entrainement/programme";
 import {
   basculerExercice,
   changerModeBanc,
+  cranSuivant,
+  cransVoisins,
   dernierPoids,
   exercicesDeLaSeance,
   fusionnerJours,
@@ -21,6 +23,7 @@ import {
   marquerEnvoyes,
   noterPoids,
   nouveauJour,
+  poidsMax,
   progression,
   seanceDuJour,
   validerJour,
@@ -176,6 +179,29 @@ test("lecture des poids tapés", () => {
   assert.equal(lirePoids("600"), undefined);
   assert.equal(lirePoids("32,"), undefined);
 });
+test("haltères IMFIT : 15 crans, max 52,5 lb, refus au-delà", () => {
+  assert.equal(CRANS_HALTERE.length, 15);
+  assert.equal(poidsMax(CRANS_HALTERE), 52.5);
+  assert.equal(lirePoids("52,5", 52.5), 52.5);
+  assert.equal(lirePoids("55", 52.5), undefined);
+  assert.equal(lirePoids("55"), 55); // le serveur, lui, garde la limite large
+});
+
+test("cran suivant : +2,5 lb jusqu'à 25, puis +5, rien après 52,5", () => {
+  assert.equal(cranSuivant(5, CRANS_HALTERE), 7.5);
+  assert.equal(cranSuivant(22.5, CRANS_HALTERE), 25);
+  assert.equal(cranSuivant(25, CRANS_HALTERE), 30);
+  assert.equal(cranSuivant(45, CRANS_HALTERE), 50);
+  assert.equal(cranSuivant(50, CRANS_HALTERE), 52.5);
+  assert.equal(cranSuivant(52.5, CRANS_HALTERE), null);
+});
+
+test("poids absent du cadran : les deux crans voisins", () => {
+  assert.equal(cransVoisins(35, CRANS_HALTERE), null);
+  assert.deepEqual(cransVoisins(27.5, CRANS_HALTERE), { dessous: 25, dessus: 30 });
+  assert.deepEqual(cransVoisins(3, CRANS_HALTERE), { dessous: null, dessus: 5 });
+});
+
 test("noter puis effacer un poids", () => {
   let r = nouveauJour("2026-12-07", "push", false, maintenant);
   r = noterPoids(r, "floor-press", 35, maintenant);

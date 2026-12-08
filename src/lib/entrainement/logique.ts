@@ -111,13 +111,33 @@ export function changerModeBanc(rec: JourEnregistre, modeBanc: boolean, maintena
 
 /* ---------- Poids ---------- */
 
-/** « 32,5 », « 32.5 », « 35 lb » → 32.5 ; vide → null ; autre chose → undefined (invalide). */
-export function lirePoids(texte: string): number | null | undefined {
+/**
+ * « 22,5 », « 22.5 », « 25 lb » → 22.5 ; vide → null ; autre chose → undefined (invalide).
+ * `max` : le serveur accepte jusqu'à 500 lb ; la page passe le plus lourd cran des haltères.
+ */
+export function lirePoids(texte: string, max: number = POIDS_MAX_LB): number | null | undefined {
   const propre = texte.trim().toLowerCase().replace(/\s*(lb|lbs)$/, "").replace(",", ".");
   if (propre === "") return null;
   if (!/^\d+(\.\d+)?$/.test(propre)) return undefined;
   const n = Math.round(Number(propre) * 10) / 10;
-  return n > 0 && n <= POIDS_MAX_LB ? n : undefined;
+  return n > 0 && n <= max ? n : undefined;
+}
+
+/** Le plus lourd cran des haltères. */
+export function poidsMax(crans: readonly number[]): number {
+  return crans[crans.length - 1];
+}
+
+/** Le cran juste au-dessus de ce poids, ou null si c'est déjà le maximum. */
+export function cranSuivant(poids: number, crans: readonly number[]): number | null {
+  return crans.find((c) => c > poids) ?? null;
+}
+
+/** Les deux crans qui encadrent un poids absent du cadran (ex. 27,5 → 25 et 30). */
+export function cransVoisins(poids: number, crans: readonly number[]): { dessous: number | null; dessus: number | null } | null {
+  if (crans.includes(poids)) return null;
+  const dessous = [...crans].reverse().find((c) => c < poids) ?? null;
+  return { dessous, dessus: cranSuivant(poids, crans) };
 }
 
 export function formatPoids(n: number): string {

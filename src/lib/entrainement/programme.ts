@@ -501,5 +501,15 @@ export const TOUS_LES_EXERCICES: Exercice[] = [
 /** Suivi du nom du premier exercice de la séance. */
 export const ECHAUFFEMENT = "5 min de cardio léger, puis 1 série légère du premier exercice";
 
+/* ---------- Matériel ---------- */
+
+/**
+ * Les deux haltères ajustables IMFIT de Rayane (photo du 8 déc. 2026) :
+ * 15 crans par haltère, de 5 à 25 lb par 2,5 lb, puis par 5 lb jusqu'à 50, et 52,5.
+ * S'il achète d'autres haltères, changer cette liste : le cran suivant,
+ * le maximum et la vérification des poids suivent.
+ */
+export const CRANS_HALTERE: readonly number[] = [5, 7.5, 10, 12.5, 15, 17.5, 20, 22.5, 25, 30, 35, 40, 45, 50, 52.5];
+
 export const REGLE_PROGRESSION =
-  "Quand tu atteins le haut de la fourchette de reps sur toutes les séries, monte de 2,5 ou 5 lb à la séance suivante.";
+  "Quand tu atteins le haut de la fourchette de reps sur toutes les séries, passe au cran suivant de tes haltères à la séance d'après : +2,5 lb jusqu'à 25 lb, puis +5 lb. Au maximum (52,5 lb), ajoute 1 ou 2 reps ou ralentis la descente à 3 s. Les poids se notent par haltère.";

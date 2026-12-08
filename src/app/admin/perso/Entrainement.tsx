@@ -3,10 +3,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { Check, X } from "lucide-react";
-import { ECHAUFFEMENT, PROGRAMME, REGLE_PROGRESSION, type Exercice, type ImageExercice } from "@/lib/entrainement/programme";
+import { CRANS_HALTERE, ECHAUFFEMENT, PROGRAMME, REGLE_PROGRESSION, type Exercice, type ImageExercice } from "@/lib/entrainement/programme";
 import {
   basculerExercice,
   changerModeBanc,
+  cranSuivant,
+  cransVoisins,
   dernierPoids,
   exercicesDeLaSeance,
   formatJour,
@@ -19,6 +21,7 @@ import {
   nomExercice,
   noterPoids,
   nouveauJour,
+  poidsMax,
   prochaineSeance,
   progression,
   sansDrapeau,
@@ -35,6 +38,8 @@ import {
  */
 
 const API = "/api/admin/perso/entrainement";
+/** Le plus lourd cran des haltères (52,5 lb) : au-delà, le poids est refusé. */
+const MAX_HALTERE = poidsMax(CRANS_HALTERE);
 const CLE = "beto-perso-entrainement";
 
 type Memoire = { version: 1; modeBanc: boolean; jours: Record<string, JourLocal> };
@@ -253,7 +258,7 @@ function Seance() {
 
   function saisirPoids(id: string, texte: string) {
     setBrouillons((b) => ({ ...b, [id]: texte }));
-    const poids = lirePoids(texte);
+    const poids = lirePoids(texte, MAX_HALTERE);
     if (poids === undefined) return;
     if (poids === null && rec?.poids[id] === undefined) return;
     modifierJour((r, quand) => noterPoids(r, id, poids, quand));
@@ -261,7 +266,7 @@ function Seance() {
 
   function finirPoids(id: string) {
     setBrouillons((b) => {
-      if (b[id] === undefined || lirePoids(b[id]) === undefined) return b;
+      if (b[id] === undefined || lirePoids(b[id], MAX_HALTERE) === undefined) return b;
       const reste = { ...b };
       delete reste[id];
       return reste;
@@ -464,7 +469,13 @@ function LigneExercice({
 }) {
   const idCase = `fait-${e.id}`;
   const idPoids = `poids-${e.id}`;
-  const invalide = poidsTexte !== "" && lirePoids(poidsTexte) === undefined;
+  const [enSaisie, setEnSaisie] = useState(false);
+  const lu = lirePoids(poidsTexte, MAX_HALTERE);
+  const invalide = poidsTexte !== "" && lu === undefined;
+  const tropLourd = invalide && lirePoids(poidsTexte) !== undefined;
+  // Un poids absent du cadran (ex. 27,5) est gardé, mais signalé une fois la saisie finie.
+  const horsCadran = !enSaisie && typeof lu === "number" ? cransVoisins(lu, CRANS_HALTERE) : null;
+  const suivant = dernier ? cranSuivant(dernier.poids, CRANS_HALTERE) : null;
 
   return (
     <li className={`border p-3 sm:p-4 flex gap-3 transition-colors ${fait ? "bg-beto-offwhite border-beto-gold/60" : "bg-beto-white border-beto-gray-subtle"}`}>
@@ -502,7 +513,7 @@ function LigneExercice({
           <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
             <span className="flex items-center gap-1.5">
               <label htmlFor={idPoids} className="sr-only">
-                Poids utilisé pour {e.nom}, en livres
+                Poids d&apos;un haltère pour {e.nom}, en livres
               </label>
               <input
                 id={idPoids}
@@ -513,7 +524,11 @@ function LigneExercice({
                 placeholder="—"
                 value={poidsTexte}
                 onChange={(ev) => onPoids(ev.target.value)}
-                onBlur={onFinPoids}
+                onFocus={() => setEnSaisie(true)}
+                onBlur={() => {
+                  setEnSaisie(false);
+                  onFinPoids();
+                }}
                 aria-invalid={invalide || undefined}
                 aria-describedby={`${idPoids}-aide`}
                 className={`w-20 px-2.5 py-2 border bg-beto-white text-base tabular-nums text-beto-black placeholder:text-beto-gray-light focus:outline-none focus:border-beto-gold ${
@@ -526,13 +541,31 @@ function LigneExercice({
             </span>
             <p id={`${idPoids}-aide`} className="text-xs text-beto-gray-light">
               {invalide ? (
-                <span className="text-red-700">Un nombre en lb, ex. 32,5</span>
+                <span className="text-red-700">
+                  {tropLourd
+                    ? `Maximum ${formatPoids(MAX_HALTERE)}\u00a0lb : le plus lourd cran de tes haltères`
+                    : "Un nombre en lb, ex. 22,5"}
+                </span>
+              ) : horsCadran ? (
+                <span className="text-beto-gold-dark">
+                  Pas un cran de tes haltères :{" "}
+                  {[horsCadran.dessous, horsCadran.dessus]
+                    .filter((c): c is number => c !== null)
+                    .map((c) => `${formatPoids(c)}\u00a0lb`)
+                    .join(" ou ")}
+                  &nbsp;?
+                </span>
               ) : dernier ? (
                 <>
                   Dernière fois : <span className="font-medium text-beto-black">{formatPoids(dernier.poids)}{"\u00a0"}lb</span> · {formatJour(dernier.jour, true)}
+                  <span className="block">
+                    {suivant !== null
+                      ? `Cran suivant : ${formatPoids(suivant)}\u00a0lb`
+                      : "Déjà le max de tes haltères : ajoute des reps"}
+                  </span>
                 </>
               ) : (
-                "Première fois : note ton poids"
+                "Première fois : note le poids d’un haltère"
               )}
             </p>
           </div>
