@@ -18,7 +18,7 @@ SCRIPT = dict(
              els=[dict(type="kicker", text="LA MONTURE CATHÉDRALE", y=250, size=34, ls=8)]),
         dict(text="Et cette monture-là vient d'encore plus loin : des cathédrales *gothiques*.",
              shots=[dict(clip="img:Chester_Cathedral_Nave.jpg", fx=["kenburns_out"])],
-             els=[dict(type="arches", at="@gothiques", arches=[[540, 1100, 520, 700]])]),
+             els=[dict(type="arches", at="@monture", dur=1.8, arches=[[300, 1150, 480, 760]])]),
         dict(text="Du {12e=douzième} au {16e=seizième} siècle, l'Europe construit des *arches* qui montent vers le ciel.",
              shots=[dict(clip="img:Albi-cathedral-painted-vaults-side-view.jpg", fx=["kenburns"], w=1),
                     dict(clip="img:Albi-cathedral-gothic-vault-geometry.jpg", fx=["kenburns_out"], w=1)],
