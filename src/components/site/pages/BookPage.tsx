@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { DEPOSIT_PAYMENT_URL } from "@/lib/constants";
 import { EMAIL_DISPLAY, LINKS } from "@/lib/site-content";
+import { useCalendlyUrl } from "@/lib/calendlyLink";
 import { trackMetaLead } from "@/lib/metaPixel";
 import { submitLeadForm } from "@/lib/submitForm";
 import Rich from "../Rich";
@@ -26,7 +27,7 @@ export default function BookPage() {
     if (wanted && (PLACES as string[]).includes(wanted)) queueMicrotask(() => setPlace(wanted as Place));
   }, []);
 
-  const calendlyUrl = place === "video" ? LINKS.calendlyVideo : LINKS.calendlyInPerson;
+  const calendlyUrl = useCalendlyUrl(place === "video" ? LINKS.calendlyVideo : LINKS.calendlyInPerson);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();

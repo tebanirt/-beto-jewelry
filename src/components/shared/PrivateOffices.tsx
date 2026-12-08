@@ -3,7 +3,7 @@
 import { MapPin } from "lucide-react";
 import AnimatedSection from "@/components/ui/AnimatedSection";
 import { useTranslation } from "@/hooks/useTranslation";
-import { buildCalendlyUrl } from "@/components/shared/CalendlyNextStep";
+import { useCalendlyUrl } from "@/lib/calendlyLink";
 
 /**
  * The two private offices where in-person consultations happen (never the
@@ -28,6 +28,7 @@ const OFFICES = [
 
 export default function PrivateOffices({ className = "" }: { className?: string }) {
   const o = useTranslation().privateOffices;
+  const bookUrl = useCalendlyUrl();
 
   return (
     <section className={`py-20 lg:py-28 bg-beto-offwhite ${className}`}>
@@ -66,7 +67,7 @@ export default function PrivateOffices({ className = "" }: { className?: string 
                   <p className="text-sm text-beto-gray leading-relaxed mb-8 flex-1">{copy.idealFor}</p>
 
                   <a
-                    href={buildCalendlyUrl()}
+                    href={bookUrl}
                     className="block text-center text-sm font-medium uppercase tracking-widest px-4 py-4 bg-beto-black text-white hover:bg-beto-gold hover:text-beto-black transition-colors duration-300"
                   >
                     {o.cta}
