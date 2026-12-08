@@ -52,7 +52,7 @@ window.M = {
       e.node=el('img',\`position:absolute;left:\${(W-(e.w||260))/2}px;top:\${e.y||250}px;width:\${e.w||260}px;z-index:30;filter:drop-shadow(0 4px 20px rgba(0,0,0,.6));\`);
       e.node.src=S.logo;
     } else if(e.type==='tag'){
-      e.node=el('div',\`position:absolute;\${e.right?'right':'left'}:60px;top:\${e.y||290}px;z-index:\${z};font-family:Jost;font-weight:500;font-size:26px;letter-spacing:5px;color:\${CREAM};background:rgba(14,13,12,.5);padding:8px 16px;border:1px solid rgba(245,239,228,.5);text-transform:uppercase\`, e.text);
+      e.node=el('div',\`position:absolute;\${e.right?'right':'left'}:60px;top:\${e.y||290}px;z-index:\${z};font-family:Jost;font-weight:500;font-size:\${e.size||26}px;letter-spacing:5px;color:\${CREAM};background:rgba(14,13,12,.5);padding:8px 16px;border:1px solid rgba(245,239,228,.5);text-transform:uppercase\`, e.text);
     } else if(e.type==='chip'){
       e.node=el('div',\`position:absolute;left:0;right:0;top:\${e.y}px;text-align:center;z-index:\${z}\`,
         \`<span style="display:inline-block;font-family:Jost;font-weight:600;font-size:\${e.size||44}px;letter-spacing:3px;color:\${INK};background:\${GOLD};padding:14px 30px;text-transform:uppercase">\${e.text}</span>\`);
@@ -67,6 +67,10 @@ window.M = {
   render(t){
     ctx.clearRect(0,0,W,H);
     let vis=false;
+    // an endcard with capTo lifts the captions above it while it is on screen (keeps both readable, out of the app's bottom UI)
+    const cy0=S.capY||1110; let lift=0, liftTo=cy0;
+    for(const e of S.elements){ if(e.type==='endcard'&&e.capTo!=null){const a=M.frameAlpha(e,t); if(a>lift){lift=a; liftTo=e.capTo;}} }
+    M.capLayer.style.top=(cy0+(liftTo-cy0)*lift)+'px';
     for(const e of S.elements){
       const a=M.frameAlpha(e,t);
       if(e.node){
