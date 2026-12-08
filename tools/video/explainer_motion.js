@@ -149,9 +149,11 @@ window.M = {
     if(cur.length){ vis=true;
       for(const c of cur){
         const on=t>=c.t0, act=t>=c.t0 && t<c.t1+0.05;
-        const col = (c.hl && on) ? GOLD : (on? CREAM : 'rgba(245,239,228,.0)');
-        const sc = act ? 1.06 : 1;
-        html+=\`<span style="display:inline-block;margin:0 9px;transform:scale(\${sc});color:\${col};transition:none">\${c.w}</span>\`;
+        const col = (c.hl && on) ? GOLD : CREAM;
+        // the pop is smaller on long words: a 6 % scale on "arrière-grand-mère" ate the whole gap to the word before it
+        const sc = act ? 1 + 0.06*Math.min(1, 6/Math.max(1, c.w.length)) : 1;
+        // words not yet spoken keep their place but are hidden (a transparent colour still drew the dark text-shadow)
+        html+=\`<span style="display:inline-block;margin:0 9px;transform:scale(\${sc});color:\${col};visibility:\${on?'visible':'hidden'};transition:none">\${c.w}</span>\`;
       }
     }
     M.capLayer.innerHTML = html ? \`<div style="font-family:\${S.capFont||'Jost'};font-weight:\${S.capWeight||700};font-size:\${S.capSize||64}px;line-height:1.18;\${S.capUpper?'text-transform:uppercase;':''}letter-spacing:\${S.capLs??0}px;text-shadow:0 3px 3px rgba(0,0,0,.65),0 0 28px rgba(0,0,0,.55);">\${html}</div>\` : '';
