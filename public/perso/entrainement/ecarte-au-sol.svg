@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 427" role="img" aria-labelledby="t d">
+  <title id="t">Écarté au sol</title>
+  <desc id="d">Couché sur le dos, vu depuis les pieds : les bras partent au-dessus de la poitrine et s'ouvrent jusqu'à ce que les coudes touchent le sol.</desc>
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C9A86A"/>
+    </marker>
+  </defs>
+  <rect width="640" height="427" fill="#E7E1D7"/>
+  <rect x="40" y="350" width="560" height="10" rx="3" fill="#DED8CD"/>
+  <line x1="40" y1="350" x2="600" y2="350" stroke="#ABA59B" stroke-width="2"/>
+  <!-- position ouverte (fin du mouvement) -->
+  <g fill="none" stroke="#ABA59B" stroke-opacity="0.7" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="262,314 180,332 112,312"/>
+    <polyline points="378,314 460,332 528,312"/>
+  </g>
+  <g fill="#ABA59B" fill-opacity="0.7">
+    <circle cx="98" cy="304" r="19"/>
+    <circle cx="542" cy="304" r="19"/>
+  </g>
+  <!-- trajectoire -->
+  <g fill="none" stroke="#C9A86A" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10">
+    <path d="M110 276 A 210 210 0 0 1 280 118" marker-start="url(#fl)" marker-end="url(#fl)"/>
+    <path d="M530 276 A 210 210 0 0 0 360 118" marker-start="url(#fl)" marker-end="url(#fl)"/>
+  </g>
+  <!-- corps couché, vu depuis les pieds -->
+  <circle cx="320" cy="274" r="25" fill="#1B1A17"/>
+  <rect x="248" y="298" width="144" height="52" rx="24" fill="#1B1A17"/>
+  <!-- bras au-dessus de la poitrine (départ) -->
+  <g fill="none" stroke="#1B1A17" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="264,312 274,226 300,158"/>
+    <polyline points="376,312 366,226 340,158"/>
+  </g>
+  <g fill="#1B1A17">
+    <circle cx="299" cy="140" r="19"/>
+    <circle cx="341" cy="140" r="19"/>
+  </g>
+  <g fill="#E7E1D7">
+    <circle cx="299" cy="140" r="5"/>
+    <circle cx="341" cy="140" r="5"/>
+  </g>
+</svg>

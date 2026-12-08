@@ -50,3 +50,21 @@ alter table clients add column if not exists last_contact_at timestamptz;     --
 alter table clients add column if not exists followup_count int not null default 0; -- relances préparées dans l'étape actuelle
 alter table clients add column if not exists followups_paused boolean not null default false; -- arrêter les relances pour ce client
 update clients set status = 'consultation_reservee' where status = 'consultation';
+
+-- 2026-12-08 — Section perso « Entraînement du soir » (/admin/perso, Rayane seulement).
+-- Une ligne par soir d'entraînement : exercices cochés et poids notés (en lb).
+-- Le site lit et écrit avec la clé serveur ; aucun accès pour anon ni authenticated.
+-- Tant que cette table n'existe pas, la page garde tout sur le téléphone (localStorage).
+create table if not exists public.entrainements (
+  jour date primary key,                       -- jour d'entraînement (America/Toronto, change à 4 h)
+  seance text not null check (seance in ('push', 'pull', 'legs')),
+  mode_banc boolean not null default false,    -- réglage « J'ai un banc » ce soir-là
+  faits text[] not null default '{}',          -- identifiants des exercices cochés
+  poids jsonb not null default '{}'::jsonb,    -- { "floor-press": 35, ... } en lb
+  termine_at timestamptz,                      -- moment où tout a été coché
+  updated_at timestamptz not null default now()
+);
+comment on table public.entrainements is 'Entraînement du soir de Rayane (section perso du CRM). Lecture et écriture par le serveur seulement.';
+alter table public.entrainements enable row level security;
+revoke all on public.entrainements from anon, authenticated;
+grant select, insert, update, delete on public.entrainements to service_role;

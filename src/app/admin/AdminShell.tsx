@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { cookies } from "next/headers";
+import { ADMIN_SESSION_COOKIE, readSessionToken } from "@/lib/adminAuth";
 import { LogoutButton } from "./clients/ClientRowControls";
 
 /**
@@ -13,11 +15,22 @@ const SECTIONS = [
   { key: "funnel", href: "/admin/funnel", label: "Formulaire" },
   { key: "lauren", href: "/admin/lauren", label: "Espace Lauren" },
   { key: "team", href: "/admin/team", label: "Équipe" },
+  // Section personnelle de Rayane (entraînement du soir) : le lien n'apparaît qu'à lui.
+  { key: "perso", href: "/admin/perso", label: "Perso", proprietaire: true },
 ] as const;
 
 export type AdminSection = (typeof SECTIONS)[number]["key"];
 
-export default function AdminShell({
+/** Rôle lu dans le jeton de session, seulement pour choisir les liens affichés (chaque page vérifie elle-même l'accès). */
+async function roleAffiche() {
+  try {
+    return readSessionToken((await cookies()).get(ADMIN_SESSION_COOKIE)?.value)?.role ?? null;
+  } catch {
+    return null;
+  }
+}
+
+export default async function AdminShell({
   active,
   eyebrow,
   title,
@@ -32,6 +45,8 @@ export default function AdminShell({
   actions?: React.ReactNode;
   children: React.ReactNode;
 }) {
+  const role = await roleAffiche();
+  const sections = SECTIONS.filter((s) => !("proprietaire" in s) || role === "owner");
   return (
     <section className="min-h-screen bg-beto-offwhite text-beto-black">
       <header className="bg-beto-white border-b border-beto-gray-subtle">
@@ -43,7 +58,7 @@ export default function AdminShell({
             <span className="text-label text-beto-gold">CRM</span>
           </Link>
           <nav aria-label="Sections du CRM" className="flex flex-wrap items-center gap-1 -mx-2">
-            {SECTIONS.map((s) => {
+            {sections.map((s) => {
               const on = s.key === active;
               return (
                 <Link
