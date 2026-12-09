@@ -159,3 +159,79 @@ Recherche faite le 8 déc. 2026. Les pages de gia.edu, 4cs.gia.edu et canada.ca 
 - **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1631850.
 - **Durée** : 40 s. **Style** : documentaire : portraits d'époque avec un lent zoom ; dates 1796 → 1953 → 2013 en Bodoni ; les mots « TOI » et « MOI » glissent l'un vers l'autre.
 - **À ne pas faire** : la photo de la vraie bague de Joséphine ou de celle de Jackie Kennedy (photos de maisons de vente et d'agences, protégées) ; appeler « saphirs » les pierres bleues de F1625121 ; dire que Napoléon a inventé ce style (la monture de 2013 était décrite comme du XVIIIe siècle).
+
+## 10 déc. 2026
+
+Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues en entier, les faits viennent des extraits). Plans vérifiés le 9 déc. dans `banque_plans` (exclu = faux, hors séance de consultation sauf la fin). Rappel : aucun numéro de certificat lisible à l'écran.
+
+### 1. La première bague en diamant avait une lettre
+- **Accroche** : « La première bague de fiançailles en diamant connue date de 1477. Et elle formait une lettre. »
+- **Angle** : d'où vient la bague en diamant : Maximilien et Marie de Bourgogne, ce qui est sûr et ce qui est raconté.
+- **Points** :
+  1. En 1477, l'archiduc Maximilien d'Autriche se fiance à Marie de Bourgogne et lui offre une bague sertie de diamants. C'est la plus ancienne bague de fiançailles en diamant dont on a une trace écrite. Sources : [GIA, Engagement Rings Through the Ages](https://www.gia.edu/gia-news-research-engagement-rings-through-ages), [Sotheby's, E is for Engagement Ring](https://www.sothebys.com/en/articles/the-a-z-of-jewelry-e-is-for-engagement-ring).
+  2. Selon le GIA, un conseiller lui écrit de faire faire une bague avec un diamant pour les fiançailles. Sources : [GIA, Engagement Rings Through the Ages](https://www.gia.edu/gia-news-research-engagement-rings-through-ages), [National Geographic](https://www.nationalgeographic.com/premium/article/diamond-engagement-rings-history-debeers-marketing).
+  3. On raconte que les diamants dessinaient un « M », pour Marie. Le dessin exact de la bague n'est pas prouvé : le dire comme une histoire. Source : [Skyjems, Archduke Maximilian 1477](https://skyjems.ca/pages/encyclopedia-diamond-engagement-archduke-maximilian-1477).
+  4. Les fiançailles servaient aussi une alliance entre la Bourgogne et les Habsbourg : la bague était un geste d'amour et de pouvoir. Source : [Skyjems, Archduke Maximilian 1477](https://skyjems.ca/pages/encyclopedia-diamond-engagement-archduke-maximilian-1477).
+  5. Selon Sotheby's, c'est le point de départ de la tradition de la bague de fiançailles en diamant. Source : [Sotheby's, E is for Engagement Ring](https://www.sothebys.com/en/articles/the-a-z-of-jewelry-e-is-for-engagement-ring).
+  6. Plus de 500 ans plus tard, chaque bague de Beto est dessinée pour une seule personne (FAITS.md).
+- **Plans** : N1110865 (accroche : ajustement d'une monture à griffes à l'établi), N1104119 (sciage d'un anneau en or jaune à l'établi), N1087307 (ovale dans le gant, fond bleu), C064 (les 4 bagues ensemble), N1085654 (solitaire dans l'écrin).
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1631850.
+- **Durée** : 35 s. **Style** : documentaire : « 1477 » en Bodoni géant ; un « M » se forme lettre à lettre en texte (jamais dessiné en diamants : ce serait une maquette).
+- **À ne pas faire** : dire que Maximilien a « inventé » la bague de fiançailles ; montrer le portrait de Niklas Reiser comme une preuve (il est souvent mal interprété, selon Skyjems) ; dessiner la bague.
+
+### 2. La veine de l'amour n'existe pas
+- **Accroche** : « On t'a dit qu'une veine relie l'annulaire au cœur ? Elle n'existe pas. »
+- **Angle** : pourquoi l'annulaire gauche : le mythe de la « vena amoris », d'où il vient vraiment, et pourquoi on garde la tradition.
+- **Points** :
+  1. On raconte qu'une veine, la « vena amoris » (veine de l'amour), irait directement de l'annulaire gauche au cœur. Source : [Wikipédia, Vena amoris](https://en.wikipedia.org/wiki/Vena_amoris).
+  2. Beaucoup de sites l'attribuent aux Égyptiens ou aux Romains, sans source solide. L'expression apparaît par écrit dans un traité anglais sur le mariage d'Henry Swinburne, en 1686. Source : [Wikipédia, Vena amoris](https://en.wikipedia.org/wiki/Vena_amoris).
+  3. En anatomie, aucun doigt n'a de veine spéciale vers le cœur : leurs veines se ressemblent toutes. Source : [Wikipédia, Vena amoris](https://en.wikipedia.org/wiki/Vena_amoris).
+  4. La tradition de l'annulaire gauche est restée, surtout par habitude. Dans certains pays, on porte la bague à la main droite. Sources : [The Knot, quelle main ?](https://www.theknot.com/content/ring-finger-what-hand-wedding-engagement-ring), [GIA, Origin of Wedding Rings](https://4cs.gia.edu/blog/origin-of-wedding-rings/).
+  5. La vraie question à se poser : la grandeur. Chez Beto, la mise à grandeur est offerte une fois après la réception (brief §5 : ponctuelle, jamais « à vie »).
+- **Plans** : C041 (marquise de Benny, tour complet au plateau tournant), N1089094 (bague tenue dans le gant, 16,9 s), C066 (les 4 bagues), N1086069 (écrin). **À filmer** : une bague passée à l'annulaire gauche d'une vraie main (accord écrit), jamais l'auriculaire ; c'est aussi le plan 0c de `LISTE_A_FILMER.md`.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1619438.
+- **Durée** : 30 s. **Style** : éditorial : le mot « MYTHE » tamponné sur « vena amoris », puis la date 1686 en grand.
+- **À ne pas faire** : un schéma de main ou de veines (maquette interdite) ; un plan de la séance de consultation avant la fin ; dire « les Romains croyaient… » comme un fait.
+
+### 3. La marquise a la forme d'une bouche ?
+- **Accroche** : « On raconte que cette forme de diamant copie la bouche d'une marquise. »
+- **Angle** : la taille marquise : la légende de Louis XV et de Madame de Pompadour, et ce que l'histoire peut vraiment prouver.
+- **Points** :
+  1. On raconte que Louis XV a demandé un diamant taillé comme les lèvres de Madame de Pompadour, sa favorite. Sources : [Lang Antiques, Marquise Cut](https://langantiques.com/university/Marquise_Cut), [International Gem Society, histoire de la marquise](https://www.gemsociety.org/article/history-marquise-diamonds/).
+  2. Elle devient marquise de Pompadour en 1745 : la taille porterait son titre. Source : [International Gem Society, histoire de la marquise](https://www.gemsociety.org/article/history-marquise-diamonds/).
+  3. Les archives de l'époque ne confirment pas cette commande, et des pierres en ovale pointu existaient déjà au XVIIe siècle. Source : [Skyjems, Marquise Cut](https://skyjems.ca/pages/encyclopedia-marquise-cut).
+  4. Son autre nom, « navette », veut dire petit bateau, pour sa forme de coque. Sources : [Skyjems, Navette](https://skyjems.ca/pages/encyclopedia-navette), [Sotheby's, guide de la marquise](https://www.sothebys.com/en/articles/a-luxury-buyers-guide-to-marquise-diamonds).
+  5. Sa forme allongée fait paraître la pierre plus grande pour son poids et allonge le doigt. Source : [Sotheby's, guide de la marquise](https://www.sothebys.com/en/articles/a-luxury-buyers-guide-to-marquise-diamonds). Les pointes sont fragiles : on les protège par des griffes (LISTE_A_FILMER.md, script 1, à faire dire par Rayane).
+- **Plans** : C042 (marquise de Benny, 2 ct, diamant de laboratoire E VVS2, or blanc 14k, de face), C044 (son anneau), N1110865 (griffes à l'établi). Pas de C074 à C084 tant que Rayane n'a pas confirmé leurs faits.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1620314.
+- **Durée** : 35 s. **Style** : documentaire : « 1745 » et « Versailles » en Bodoni ; le mot « LÉGENDE ? » reste en coin de l'écran pendant toute l'histoire.
+- **À ne pas faire** : un portrait de Pompadour sans vérifier qu'il est du domaine public (licence dans `stock/wm/CREDITS.tsv`) ; dire la légende comme un fait.
+
+### 4. Ton diamant porte un numéro secret
+- **Accroche** : « Ton diamant de laboratoire a un numéro gravé dessus. Tu ne peux pas le voir à l'œil. »
+- **Angle** : l'inscription au laser sur le rondiste : ce qu'elle dit, comment la vérifier, et pourquoi le certificat compte plus que la gravure.
+- **Points** :
+  1. Beaucoup de diamants certifiés portent une inscription au laser sur le rondiste (le contour de la pierre), visible seulement à la loupe. Sources : [GIA, FAQ inscription au laser](https://www.gia.edu/gia-faq-analysis-grading-laser-inscription), [Whiteflash, Laser Inscription](https://www.whiteflash.com/diamond-education/diamond-laser-inscription/).
+  2. Sur un diamant de laboratoire certifié par l'IGI, l'inscription commence par « LG », puis le numéro du rapport. Sources : [Whiteflash, Laser Inscription](https://www.whiteflash.com/diamond-education/diamond-laser-inscription/), [IGI, exemple de rapport](https://pdf.igi.org/ID727545212.pdf).
+  3. Le rapport IGI dit aussi comment la pierre a été créée (par exemple, par croissance CVD). Source : [IGI, exemple de rapport](https://pdf.igi.org/ID727545212.pdf).
+  4. Une inscription seule n'est pas une garantie : le GIA a signalé de fausses inscriptions. On compare la pierre et son rapport, et on vérifie le numéro auprès du laboratoire. Sources : [GIA, fausses inscriptions](https://www.gia.edu/gia-news-press/gia-lab-prevents-attempted-fraud), [Whiteflash, Laser Inscription](https://www.whiteflash.com/diamond-education/diamond-laser-inscription/).
+  5. Chez Beto : certificat IGI pour toute pierre de 1 carat et plus (FAITS.md).
+- **Plans** : C040 (écrins et pochette du gemmologue ; l'écran montre le prénom d'un client : jamais en gros plan), N1086224 (solitaire rond dans l'écrin), N1087307 (ovale dans le gant). **À filmer** : la pierre à la loupe ou au microscope, l'inscription floue ou hors foyer (jamais un numéro lisible).
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1631850.
+- **Durée** : 30 s. **Style** : éditorial : « LG ••••••••• » en texte, les chiffres masqués ; zoom lent vers le contour de la pierre.
+- **À ne pas faire** : montrer un vrai numéro de rapport ou un certificat de client ; le logo de l'IGI ou du GIA ; dire qu'une pierre sans inscription est fausse.
+
+### 5. Un diamant en quelques semaines
+- **Accroche** : « Ce diamant a poussé dans une machine. Et c'est quand même un vrai diamant. »
+- **Angle** : comment naît un diamant de laboratoire : les deux méthodes (HPHT et CVD), en mots simples, sans opposer au naturel.
+- **Points** :
+  1. Un diamant de laboratoire est du carbone pur, de dureté 10, avec essentiellement les mêmes propriétés que le naturel (FAITS.md).
+  2. Première méthode, la HPHT (haute pression, haute température) : on recrée les conditions où se forme un diamant naturel. Selon le GIA, la croissance prend d'une heure à quelques semaines, selon la taille et la qualité voulues. Source : [GIA, HPHT and CVD](https://www.gia.edu/hpht-and-cvd-diamond-growth-processes).
+  3. Deuxième méthode, la CVD (dépôt chimique en phase vapeur) : de petites plaques de diamant, les germes, sont placées dans une chambre remplie d'un gaz qui contient du carbone, chauffée vers 900 à 1 200 °C. Le diamant grandit couche par couche. Source : [GIA, HPHT and CVD](https://www.gia.edu/hpht-and-cvd-diamond-growth-processes).
+  4. Selon le GIA, la plupart des diamants de laboratoire qu'il voit aujourd'hui viennent de la CVD. Source : [GIA, mise à jour de l'été 2024](https://www.gia.edu/gia-news-research/summer-2024-gia-update-on-laboratory-grown-diamonds).
+  5. Les laboratoires reconnaissent la méthode de croissance, et le rapport IGI l'indique. Sources : [GIA, identifier un diamant de laboratoire](https://gia.edu/identifying-lab-grown-diamonds), [IGI, exemple de rapport](https://pdf.igi.org/ID727545212.pdf).
+  6. Chez Beto : diamants de laboratoire couleur E, pureté VVS2, certificat IGI dès 1 carat (FAITS.md).
+- **Plans** : N1087307 (accroche : la pierre qui brille dans le gant), N1086069 (écrin), N1080839 (CAD, 8,8 s), C064 (les 4 bagues), N1113049 (polissage).
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1619438.
+- **Durée** : 40 s. **Style** : éditorial : deux colonnes « HPHT » et « CVD » en texte ; « 900 à 1 200 °C » qui monte comme un compteur.
+- **À ne pas faire** : dessiner un réacteur, une pierre ou des couches (schéma interdit) ; une image d'usine qui n'est pas à nous ; dire « meilleur » ou « moins bon » que le naturel ; donner un nombre de semaines pour la CVD (pas de source).

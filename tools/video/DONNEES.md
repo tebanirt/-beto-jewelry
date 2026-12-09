@@ -1355,3 +1355,20 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - @nextdoorjeweler (268 k), « quelle forme est faite pour toi ? », 107 s : 641 k. @dougthejeweler (21 k), « je note vos bagues », 88 à 102 s : 530 à 730 k.
   - Leçon : pour les explicatives, la voix de Rayane est l'option la plus forte, en plus d'éviter l'étiquette IA. Les formats longs (70 à 290 s) marchent quand c'est un expert qui parle ; nos explicatives de 36 à 45 s restent dans la bonne zone pour une voix IA.
 - **Rien de monté ni de programmé** : aucun plan neuf avec une main ou un visage, et les explicatives attendent le choix de Rayane. **Pas de version `_APP`.**
+
+## 64. Production du mercredi 9 déc. 2026
+
+- **Compte** : 267 abonnés (+5 depuis le 8 déc.), sans nouveau reel depuis le 3 déc. (les pubs Meta de Noël tournent en même temps). Projet vitrine de Danny : `a_demander`, rien à monter.
+- **Banque** : aucun nouveau plan dans « 00 · À trier » ni dans « Bague vidéo pro ». Un seul nouveau fichier sur le Drive, `IMG_6202.mov` (racine, 8 déc.) : c'est la vidéo de suivi envoyée à une cliente par courriel le 8 déc. Ajoutée à `banque_plans` comme `X_IMG6202`, **exclue** (règle du 8 déc. : jamais dans un contenu). C072 et C073 (« Bague vidéo pro », 22 nov.) restent à décrire.
+- **Chiffres** : seuls les 3 reels R01 sont dans la fenêtre de 7 jours, inchangés (31, 3 et 0 vues), déjà retirés le 7 déc. Aucun reel à 600 ni à 1 000 vues. Aucune règle des 72 h à appliquer.
+- **Veille** (1 recherche, « carat size comparison on hand engagement ring », 1 crédit) : 8 vidéos à plus de 500 000 vues, toutes avec la bague portée.
+  - @addistaubus (50 326 abonnés), « Friendly fire », 13 s : 27,6 M de vues, 40 700 enregistrements.
+  - @theplussizebride (1 175 abonnés), « le carat devrait suivre la taille du doigt », 55 s : 7,4 M (déjà vue le 7 déc.).
+  - @aleni.diamond.cus (22 991), « POV: You wanted a 5CT ring… », 12 s : 3,4 M, 29 200 partages (format C).
+  - @created.rings (92 661), « le Kat Band », un anneau qui porte le prénom de sa designer, 7 s : 2,2 M.
+  - @withrenee (2 972), « 1, 3, or 5? », 11 s : 1,7 M, 15 600 partages (format D).
+  - @lajoyajewelry (11 833), « Help 😅 », 7 s : 945 k ; @lucenjuri (704), « chaque année d'attente, un carat de plus », 13 s : 623 k (format G).
+  - Leçon : les comparaisons de carats et les mèmes courts (7 à 13 s) sur une bague **portée** dépassent le demi-million de vues même sur des comptes de moins de 3 000 abonnés. Ça confirme les plans 0c et 3 de `LISTE_A_FILMER.md`. Preuves ajoutées au §6 de `REGLES_CONTENU.md` (formats D et G).
+- **Explicatives** : 5 idées pour le 10 déc. dans `IDEES_EXPLICATIVES.md` (la bague de 1477, la veine de l'amour, la légende de la marquise, l'inscription au laser « LG », HPHT et CVD). Toujours rien de publié : Rayane n'a pas encore validé les 2 exemples ni choisi la voix.
+- **Question à Rayane** (dans `LISTE_A_FILMER.md`) : les mains gantées à l'établi et l'homme au portable du dossier « 12 · B-roll Benny (Observa) — centre-ville » sont-ils les siens ? Si oui, environ 40 plans jamais publiés (qualité 4 et 5 pour une quinzaine) passent la règle de la personne en première image.
+- **Rien de monté ni de programmé** : aucun plan neuf dont la première image montre, de façon sûre, Rayane ou une bague portée. **Pas de version `_APP`.**

@@ -90,6 +90,8 @@ Source du format K (veille du 1er déc., TikTok, 3 derniers mois, « jeweler han
 
 Preuves ajoutées aux formats G et B (veille du 2 déc., TikTok, 3 derniers mois, « engagement ring under 2000 lab diamond ») : @lajoyajewelry (11 750 abonnés) répète des mèmes de 7 à 9 s sur le diamant de laboratoire, avec son tendance, de 199 k à 4,0 M de vues (format G) ; @diamondwisevirginia (19 590 abonnés), « Just one paycheck! This 1.75ct radiant… only $2000 including tax! », 7 s, 560 k (format B : le prix cadré par rapport au budget, avec son tendance, jamais un prix seul sur une bague seule).
 
+Preuves ajoutées aux formats D et G (veille du 9 déc., TikTok, 3 derniers mois, « carat size comparison on hand engagement ring », 1 crédit) : @withrenee (2 972 abonnés), « 1, 3, or 5? », les pierres sur la main, 11 s, 1,7 M de vues et 15 600 partages (format D) ; @lucenjuri (704 abonnés), « Nouvelle règle : chaque année qu'il te fait attendre, un carat de plus », 13 s, 623 k (format G, un mème sur la bague portée) ; @lajoyajewelry, « Help 😅 », 7 s, 945 k (format G). Aussi : @created.rings (92 661 abonnés) donne un prénom à un modèle d'anneau (« le Kat Band », du nom de la designer qui l'a dessiné pour son propre mariage), 7 s, 2,2 M : ça rejoint « nommer notre façon de faire » (§10, point 3). Toutes ces vidéos montrent la bague **portée**.
+
 **Ce qui est interdit** : les reels de prix seuls sur une bague seule, sans son tendance (série C_, 4 à 124 vues) ; les montages de 20 à 30 s sans voix ; la comparaison avec le site d'une autre marque (une marque à l'écran est interdite).
 
 ## 7. Étude des vidéos à plus d'un million de vues (TikTok, juin à nov. 2026)

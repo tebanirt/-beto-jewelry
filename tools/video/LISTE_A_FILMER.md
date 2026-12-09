@@ -54,6 +54,8 @@ Règles : iPhone vertical, 4K, 24 i/s (le montage se fait alors avec `REEL_FPS=2
 
 ## Priorité 1 — cette semaine (c'est ce qui manque le plus)
 
+> **Mise à jour du 9 déc.** : rien n'a pu sortir depuis le 3 déc., faute d'un plan neuf avec une personne en première image. Les 2 plans qui débloquent le plus : **0c** (la bague portée, 6 à 10 s) et **3** (les carats sur l'annulaire). Veille du 9 déc. : @withrenee (2 972 abonnés), « 1, 3, or 5? », 11 s, 1,7 M de vues et 15 600 partages ; @lucenjuri (704 abonnés), « chaque année d'attente, un carat de plus », 13 s, 623 k. **Une question à Rayane qui débloque environ 40 plans déjà tournés** (dossier « 12 · B-roll Benny (Observa) — centre-ville ») : les mains gantées à l'établi (scie, lime, ponçage, griffes, polissage) sont-elles les tiennes, et l'homme au portable (N1082038, N1082758), c'est toi ? Si oui, ils comptent comme « tes mains au travail » ou « ton visage » en première image.
+
 | # | À filmer | Durée | Pourquoi |
 |---|---|---|---|
 | 0f | **Ta voix sur les 2 explicatives** (8 déc., si tu choisis ta voix plutôt qu'une voix IA) : un mémo vocal par vidéo, au calme, le téléphone à 20 cm. Tu lis le texte de l'anneau européen, puis celui de la cathédrale (ils sont sous chaque vidéo de la page « Choix de la voix »). Dis-les avec tes mots, ça n'a pas besoin d'être parfait : je cale les images et les sous-titres sur ta voix. | 2 min en tout | Veille du 8 déc. : les explicatives les plus vues sont racontées par le joaillier lui-même (@brooker_brothers, 4,2 M ; @michaelsjewelers_nj, 1,2 M ; @nextdoorjeweler, 641 k). Une voix IA réaliste doit porter l'étiquette « Infos IA » sur Instagram (depuis le 2 déc.), ta voix non. |
