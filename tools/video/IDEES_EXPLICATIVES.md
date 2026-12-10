@@ -95,7 +95,7 @@ Recherche faite le 8 déc. 2026. Les pages de gia.edu, 4cs.gia.edu et canada.ca 
   4. L'échelle compte 23 lettres en 5 groupes. De D à F : incolore. De G à J : presque incolore. Jusqu'à Z : jaune, brun ou gris pâle. Source : [GIA, 4Cs Color](https://www.gia.edu/gia-about/4Cs-Color).
   5. La pierre est notée à l'envers, sous une lumière contrôlée, à côté de pierres de comparaison. Sources : [GIA, guide de D à Z](https://4cs.gia.edu/en-us/blog/a-guide-to-diamond-color-d-to-z), [IGI, rapports](https://www.igi.org/reports/jewelry-reports/).
   6. Diamants de laboratoire : depuis le 1er octobre 2025, le GIA les décrit avec des mots (« Premium », « Standard ») plutôt qu'avec une lettre. L'IGI garde l'échelle de D à Z. Chez Beto : couleur E, pureté VVS2, certificat IGI dès 1 carat (FAITS.md). Sources : [GIA, communiqué du 26 août 2025](https://www.gia.edu/gia-news-press/updated-laboratory-grown-diamond-services-to-launch-october-1), [IGI, rapports](https://www.igi.org/reports/jewelry-reports/).
-- **Plans** : N1087307 (accroche : ovale dans le gant, la pierre brille), F1620766 et F1621163 (coffret de diamants, en transition : moins de 2 s), C040 (écrins et pochette du gemmologue, pour le certificat), N1086224 (solitaire rond dans l'écrin).
+- **Plans** : N1085654 (accroche : solitaire dans l’écrin), F1620766 et F1621163 (coffret de diamants, en transition : moins de 2 s), C040 (écrins et pochette du gemmologue, pour le certificat), N1086224 (solitaire rond dans l'écrin).
 - **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 35 s. **Style** : éditorial (Bodoni) : les lettres A, AA, AAA tombent, puis un grand « D » ; la rangée D → Z défile ; pastille « E · VVS2 · IGI » à la fin.
 - **À ne pas faire** : le logo du GIA ou de l'IGI à l'écran ; écrire « E » sur une pierre dont la fiche n'est pas confirmée ; comparer la valeur d'une lettre entre naturel et laboratoire.
@@ -175,7 +175,7 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   4. Les fiançailles servaient aussi une alliance entre la Bourgogne et les Habsbourg : la bague était un geste d'amour et de pouvoir. Source : [Skyjems, Archduke Maximilian 1477](https://skyjems.ca/pages/encyclopedia-diamond-engagement-archduke-maximilian-1477).
   5. Selon Sotheby's, c'est le point de départ de la tradition de la bague de fiançailles en diamant. Source : [Sotheby's, E is for Engagement Ring](https://www.sothebys.com/en/articles/the-a-z-of-jewelry-e-is-for-engagement-ring).
   6. Plus de 500 ans plus tard, chaque bague de Beto est dessinée pour une seule personne (FAITS.md).
-- **Plans** : N1110865 (accroche : ajustement d'une monture à griffes à l'établi), N1104119 (sciage d'un anneau en or jaune à l'établi), N1087307 (ovale dans le gant, fond bleu), C064 (les 4 bagues ensemble), N1085654 (solitaire dans l'écrin).
+- **Plans** : N1110865 (accroche : ajustement d'une monture à griffes à l'établi), N1104119 (sciage d'un anneau en or jaune à l'établi), C064 (les 4 bagues ensemble), N1085654 (solitaire dans l'écrin).
 - **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 35 s. **Style** : documentaire : « 1477 » en Bodoni géant ; un « M » se forme lettre à lettre en texte (jamais dessiné en diamants : ce serait une maquette).
 - **À ne pas faire** : dire que Maximilien a « inventé » la bague de fiançailles ; montrer le portrait de Niklas Reiser comme une preuve (il est souvent mal interprété, selon Skyjems) ; dessiner la bague.
@@ -189,7 +189,7 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   3. En anatomie, aucun doigt n'a de veine spéciale vers le cœur : leurs veines se ressemblent toutes. Source : [Wikipédia, Vena amoris](https://en.wikipedia.org/wiki/Vena_amoris).
   4. La tradition de l'annulaire gauche est restée, surtout par habitude. Dans certains pays, on porte la bague à la main droite. Sources : [The Knot, quelle main ?](https://www.theknot.com/content/ring-finger-what-hand-wedding-engagement-ring), [GIA, Origin of Wedding Rings](https://4cs.gia.edu/blog/origin-of-wedding-rings/).
   5. La vraie question à se poser : la grandeur. Chez Beto, la mise à grandeur est offerte une fois après la réception (brief §5 : ponctuelle, jamais « à vie »).
-- **Plans** : C041 (marquise de Benny, tour complet au plateau tournant), N1089094 (bague tenue dans le gant, 16,9 s), C066 (les 4 bagues), N1086069 (écrin). **À filmer** : une bague passée à l'annulaire gauche d'une vraie main (accord écrit), jamais l'auriculaire ; c'est aussi le plan 0c de `LISTE_A_FILMER.md`.
+- **Plans** : C041 (marquise de Benny, tour complet au plateau tournant), C066 (les 4 bagues), N1086069 (écrin). **À filmer** : une bague passée à l'annulaire gauche d'une vraie main (accord écrit), jamais l'auriculaire ; c'est aussi le plan 0c de `LISTE_A_FILMER.md`.
 - **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 30 s. **Style** : éditorial : le mot « MYTHE » tamponné sur « vena amoris », puis la date 1686 en grand.
 - **À ne pas faire** : un schéma de main ou de veines (maquette interdite) ; un plan de la séance de consultation avant la fin ; dire « les Romains croyaient… » comme un fait.
@@ -217,7 +217,7 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   3. Le rapport IGI dit aussi comment la pierre a été créée (par exemple, par croissance CVD). Source : [IGI, exemple de rapport](https://pdf.igi.org/ID727545212.pdf).
   4. Une inscription seule n'est pas une garantie : le GIA a signalé de fausses inscriptions. On compare la pierre et son rapport, et on vérifie le numéro auprès du laboratoire. Sources : [GIA, fausses inscriptions](https://www.gia.edu/gia-news-press/gia-lab-prevents-attempted-fraud), [Whiteflash, Laser Inscription](https://www.whiteflash.com/diamond-education/diamond-laser-inscription/).
   5. Chez Beto : certificat IGI pour toute pierre de 1 carat et plus (FAITS.md).
-- **Plans** : C040 (écrins et pochette du gemmologue ; l'écran montre le prénom d'un client : jamais en gros plan), N1086224 (solitaire rond dans l'écrin), N1087307 (ovale dans le gant). **À filmer** : la pierre à la loupe ou au microscope, l'inscription floue ou hors foyer (jamais un numéro lisible).
+- **Plans** : C040 (écrins et pochette du gemmologue ; l'écran montre le prénom d'un client : jamais en gros plan), N1086224 (solitaire rond dans l'écrin), F1625121 (deux coffrets de diamants). **À filmer** : la pierre à la loupe ou au microscope, l'inscription floue ou hors foyer (jamais un numéro lisible).
 - **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 30 s. **Style** : éditorial : « LG ••••••••• » en texte, les chiffres masqués ; zoom lent vers le contour de la pierre.
 - **À ne pas faire** : montrer un vrai numéro de rapport ou un certificat de client ; le logo de l'IGI ou du GIA ; dire qu'une pierre sans inscription est fausse.
@@ -232,7 +232,45 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   4. Selon le GIA, la plupart des diamants de laboratoire qu'il voit aujourd'hui viennent de la CVD. Source : [GIA, mise à jour de l'été 2024](https://www.gia.edu/gia-news-research/summer-2024-gia-update-on-laboratory-grown-diamonds).
   5. Les laboratoires reconnaissent la méthode de croissance, et le rapport IGI l'indique. Sources : [GIA, identifier un diamant de laboratoire](https://gia.edu/identifying-lab-grown-diamonds), [IGI, exemple de rapport](https://pdf.igi.org/ID727545212.pdf).
   6. Chez Beto : diamants de laboratoire couleur E, pureté VVS2, certificat IGI dès 1 carat (FAITS.md).
-- **Plans** : N1087307 (accroche : la pierre qui brille dans le gant), N1086069 (écrin), N1080839 (CAD, 8,8 s), C064 (les 4 bagues), N1113049 (polissage).
+- **Plans** : F1626012 (accroche : la pierre dans la pince, 3,5 premières secondes seulement), N1086069 (écrin), N1080839 (CAD, 8,8 s), C064 (les 4 bagues), N1113049 (polissage).
 - **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 40 s. **Style** : éditorial : deux colonnes « HPHT » et « CVD » en texte ; « 900 à 1 200 °C » qui monte comme un compteur.
 - **À ne pas faire** : dessiner un réacteur, une pierre ou des couches (schéma interdit) ; une image d'usine qui n'est pas à nous ; dire « meilleur » ou « moins bon » que le naturel ; donner un nombre de semaines pour la CVD (pas de source).
+
+## 10 déc. 2026 (suite : 10 idées par jour)
+
+Rayane, 10 déc. 2026 : « J'aimerais 10 idées et vidéos par jour, tester et grow le plus possible ». Les idées 1 à 5 sont plus haut. Les plans des gants noirs (N1087307, N1087984, N1089094) ont été retirés des idées : ils sont dans `footage_rules.BANNED`.
+
+### 6. La bague la plus célèbre du monde était dans un catalogue (Estelle, moyen, adaptation)
+- **D'après** : TikTok ES, 2,7 M vues, 10 k partages (la bague de Lady Di refaite).
+- **Accroche** : « La bague de fiançailles la plus célèbre du monde ? Elle était dans un catalogue. »
+- **Points** : en 1981, Lady Diana choisit une bague : un saphir ovale entouré de diamants, en or blanc 18 carats (selon le joaillier qui l'a faite) ; le saphir viendrait du Sri Lanka (BBC, 2011) ; on raconte qu'elle était offerte à tous, en catalogue, et que ça a surpris à la cour ; aujourd'hui, c'est la bague de Kate Middleton (BBC, 2011). Fin : « Ta bague, elle, ne sera dans aucun catalogue. »
+- **Sources** : [BBC, Royal ring sapphire « came from Sri Lanka »](https://www.bbc.com/news/world-south-asia-13214228) ; [People, Princess Diana's engagement ring](https://people.com/all-about-princess-diana-engagement-ring-11782086). **Avant de monter** : trouver une source solide pour « catalogue » (sinon le dire « on raconte que »), et ne jamais nommer le joaillier à l'écran.
+- **Plans** : C072 (bague rose, de face), N1085654 (écrin), F1625121 (coffrets de diamants). Aucune photo de la princesse ni de sa bague.
+- **Durée** : 40 s. **Style** : documentaire, « 1981 » en Bodoni géant.
+
+### 7. Nettoie ta bague comme un bijoutier (Estelle, court)
+- **Accroche** : « Ta bague brille moins ? Ce n'est pas la pierre. C'est ta crème à mains. »
+- **Points** : selon le GIA, faire tremper dans de l'eau tiède avec un peu de savon doux, brosser avec une brosse à dents souple et propre, rincer, sécher avec un linge doux qui ne peluche pas ; une brosse trop dure ou un produit fort peut abîmer une monture fragile ; chez Beto, nettoyage et polissage à vie (FAITS.md). Partage : « Envoie ça à quelqu'un qui n'a jamais nettoyé sa bague. »
+- **Source** : [GIA, Secrets to Keeping Your Diamond Sparkling](https://www.gia.edu/gia-news-research-secrets-keep-diamond-sparkling).
+- **Plans** : N1113049 (polissage à l'atelier), F1656960 (solitaire rond qui brille), N1086224. **À filmer** : la bague dans un bol d'eau, brosse à dents (plan facile chez soi).
+- **Durée** : 25 s. **Style** : liste en 3 étapes, gros chiffres.
+
+### 8. Commandez avant le 11 décembre (reel sans voix, texte approuvé)
+- **D'après** : TikTok EN, 13,5 M vues (« il la faut dans deux semaines »).
+- **Texte** : la pub de Noël approuvée, mot pour mot (brief §6). Jamais une date de livraison.
+- **Monté** : `reels_adapt.py` `A05_sapin`.
+
+### 9. 14 carats ou 18 carats, en une phrase (Estelle, court)
+- **Accroche** : « 14 carats, 18 carats… Le chiffre te dit combien d'or il y a vraiment. »
+- **Points** : l'or pur, c'est 24 carats ; 14 carats = 14 parts d'or sur 24, environ 58 % ; 18 carats = 18 sur 24, 75 % ; le reste est un alliage qui rend l'or plus dur et lui donne sa couleur (jaune, blanc ou rose) ; Rayane travaille en 14 k et 18 k (FAITS.md, brief §6). Aucune opinion sur « le meilleur ».
+- **Source** : [Wikipédia, Carat (pureté)](https://fr.wikipedia.org/wiki/Carat_(pureté)).
+- **Plans** : N1104119 (sciage d'un anneau en or jaune), N1080839 (CAD), C072. **Style** : « 14/24 » et « 18/24 » en Bodoni, qui se remplissent comme une jauge en texte (pas de schéma).
+- **Durée** : 25 s.
+
+### 10. Pourquoi le platine prend une semaine de plus (Estelle, court)
+- **Accroche** : « Une bague en platine prend une semaine de plus. La raison : 1 768 degrés. »
+- **Points** : le platine fond vers 1 768 °C, l'or pur vers 1 064 °C ; il faut donc plus de chaleur et un travail différent à la fonte ; chez Beto : environ 2 semaines en or, 3 en platine, après l'approbation du design (FAITS.md). Jamais une date de livraison.
+- **Sources** : [Wikipédia, Platine](https://fr.wikipedia.org/wiki/Platine) ; [Wikipédia, Or](https://fr.wikipedia.org/wiki/Or).
+- **Plans** : N1104119 (atelier), N1113049 (polissage), N1086069 (écrin). **À filmer** : une fonte (sans client reconnaissable ; pas une vidéo de suivi client).
+- **Durée** : 25 s. **Style** : compteur « 1 064 °C » qui monte à « 1 768 °C ».
