@@ -17,6 +17,24 @@ Ses mots : « je te donne le go pour faire des vidéos comme Estelle, comme les 
 - **Auto-amélioration** : chaque jour, une leçon tirée d'une source de qualité (livre, cours gratuit, guide officiel, vidéo à plus de 500 000 vues dans la niche) est écrite dans la table `lecons` (domaine `video`), avec la source. Chaque dimanche, au moins une règle de ce fichier est ajoutée, resserrée ou retirée, avec la preuve chiffrée. Sources de départ dans `BANQUE_FORMATS.md`, §3.
 - **Abonnés** : on ne les achète jamais (contraire aux conditions d'Instagram, ça fait chuter la portée, et c'est un service payant). On les gagne avec le contenu.
 
+## 0bis. Adapter en français les vidéos virales d'ailleurs (Rayane, 10 déc. 2026)
+
+Ses mots : « trouver les vidéos les plus populaires en anglais ou en espagnol, dans le même domaine que moi… les traduire en français, bien sûr en changeant quelques aspects… en le rendant personnel à moi… les hooks qui marchent, les trucs controversés… reproduire les vidéos au mieux que tu peux ».
+
+- **Chaque jour, au moins 1 adaptation** parmi les 5 essais. La veille du jour cherche en anglais **et** en espagnol (ScrapeCreators, `tiktok/search-videos`, `most-liked`, 6 derniers mois ; requêtes du genre « engagement ring jeweler », « lab grown diamond », « anillo de compromiso joyero »). On garde les vidéos de bijoutiers à plus de 500 000 vues, en notant les partages (le meilleur signal) et la durée.
+- **Lire avant d'adapter** : la transcription des 2 meilleures (Influencers.club, `content/details`, `transcript`, 20 crédits chacune : seulement pour celles qu'on adapte). Noter dans `BANQUE_FORMATS.md` : l'accroche mot pour mot, la structure, la durée, les vues et les partages.
+- **Ce qu'on garde** : l'accroche (traduite et dite à la québécoise), la structure (liste, retournement, boucle ouverte, appel au partage), l'angle, même polémique.
+- **Ce qu'on change toujours** :
+  - les mots : réécrits en français, jamais une traduction mot pour mot ;
+  - les images : seulement nos plans (`banque_plans`) ;
+  - le son : notre musique libre de droits, ou la voix d'Estelle ;
+  - les chiffres : vérifiés et sourcés à nouveau (un chiffre américain est retiré ou remplacé par un fait sourcé) ;
+  - la fin : elle ramène à Beto (sur mesure, Rayane, consultation gratuite).
+- **Jamais** : leurs images, leur audio, leur logo, leur nom de marque à l'écran, ni une « réaction » à leur vidéo. Instagram baisse la portée du contenu non original, et ce serait une atteinte au droit d'auteur. Un fait tiré de leur vidéo n'est jamais repris sans le revérifier.
+- **Polémique permise** : une opinion franche sur les habitudes du marché (ex. la règle des « deux mois de salaire » vient d'une pub), sur la base de faits sourcés. **Jamais** : attaquer une marque ou un concurrent nommé, juger le naturel contre le laboratoire, ni dénigrer un client.
+- **Chaque adaptation nomme sa source** dans son script (plateforme, langue, date, vues, partages) et dans `social_reels.notes`, pour comparer nos chiffres aux siens.
+- Premières adaptations (10 déc. 2026) : `explainers/six_bagues.py` (« Combien de bagues ton chum doit t'acheter ? », d'après 674 k vues et 42 k partages en anglais) et `reels_adapt.py` `A01_indice` (« Je veux pas mettre de pression… », d'après 789 k et 822 k vues en anglais et en espagnol).
+
 ## 1. Diagnostic (16 nov. au 26 nov. 2026)
 
 - **Les chiffres** : 60 reels d'essai publiés en 16 jours. Le meilleur a fait 165 vues ; la moitié des reels font moins de 29 vues. En tout : 2 partages et aucun abonnement venu d'un reel. Dans les 3 premières secondes, 60 à 98 % des gens passent leur chemin. Le temps moyen regardé est de 1 à 5 s, pour des reels de 9 à 31 s.

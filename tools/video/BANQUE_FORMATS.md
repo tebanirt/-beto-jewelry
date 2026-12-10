@@ -26,6 +26,8 @@ Verdicts : **gagnant** (à refaire en variantes), **prometteur** (mieux que la m
 | **Explicative en voix Estelle, moyen** (anneau européen, cathédrale, couleur D) | 32 à 40 s | — | en test (10 déc.) | Voix choisie par Rayane. Publiée par Rayane, étiquette IA. |
 | **Explicative en voix Estelle, court** (six griffes) | ~30 s | — | en test (10 déc.) | |
 | **Explicative en voix Estelle, long** (la bague en cinq dates) | ~65 s | — | en test (10 déc.) | Format « mini-documentaire » ; « garde cette vidéo » pour les enregistrements. |
+| **Adaptation d'une vidéo virale, voix Estelle, long** (« Combien de bagues ton chum doit t'acheter ? ») | ~60 s | — | en test (10 déc.) | D'après 674 k vues et 42 k partages (EN). Liste + retournement + appel au partage. |
+| **Adaptation « L'indice »**, texte seul, sans voix (« Je veux pas mettre de pression… ») | ~20 s | — | en test (10 déc.) | D'après 789 k vues (EN) et 822 k vues (ES). Fait pour être envoyé au chum : vise les partages. Publiable par l'outil. |
 
 ## 3. Sources pour s'améliorer (une leçon par jour dans `lecons`, domaine `video`)
 
@@ -33,3 +35,25 @@ Verdicts : **gagnant** (à refaire en variantes), **prometteur** (mieux que la m
 - **Cours gratuits** : HubSpot Academy, « Social Media Marketing » (10 leçons, environ 5 h) et la leçon « Short-Form Video Strategies » (30 min) ; Meta Blueprint (cours gratuits, examens payants : on ne passe pas d'examen). Sources : [academy.hubspot.com](https://academy.hubspot.com/lessons/Short_Form_Video_Strategies), [hackceleration.com](https://hackceleration.com/training/free/social-media-marketing).
 - **Livres** (ce qu'on en retient, sans les acheter : résumés et extraits publics) : *Breakthrough Advertising* (Schwartz : niveaux de conscience, déjà appliqué, §10 des règles) ; *Contagious* (Jonah Berger : ce qui fait partager, STEPPS : monnaie sociale, déclencheurs, émotion, visibilité, utilité, histoire) ; *Made to Stick* (Heath : idée simple, inattendue, concrète, crédible, émotionnelle, racontée).
 - **Vidéos de la niche** : la veille quotidienne (ScrapeCreators via Firecrawl, 1 recherche par jour), seulement les vidéos à plus de 500 000 vues des 3 derniers mois.
+
+## 4. Vidéos virales à adapter (veille en anglais et en espagnol, `REGLES_CONTENU.md` §0bis)
+
+Veille du 10 déc. 2026 (TikTok, 6 derniers mois, les plus aimées). Vues et partages au 10 déc. Les comptes sont des bijoutiers ; on ne nomme pas leur marque à l'écran.
+
+| Langue | Vues | Partages | Durée | Accroche ou idée | Adaptation pour Beto | Statut |
+|---|---|---|---|---|---|---|
+| EN | 13,5 M | 12 k | 76 s | « Mon frère m'a demandé une bague pour ses futurs beaux-parents… il la faut dans deux semaines » : un défi, l'atelier étape par étape, « suis-moi pour voir la prochaine » | « Une bague en deux semaines pour Noël » : l'atelier (fonte, sciage, limage, polissage) avec une vraie échéance. Idéal avec la voix de Rayane | idée (plans d'atelier déjà en banque) |
+| EN | 10,4 M | 172 k | 15 s | Prix + modèle en une phrase (« 3 carats, marquise, style vintage ») | Notre format « prix avec fiche », avec la fourchette approuvée (solitaire 2 ct, 2 300 à 2 400 $) sur une bague identique | à filmer (bague 2 ct identique) |
+| EN | 7,9 M | 58 k | 15 s | « De nos mains aux tiennes » | Plan 0a de `LISTE_A_FILMER.md` | à filmer |
+| EN | 7,5 M | 4 k | 76 s | Histoire : un gros diamant posé dans la bague de la grand-mère | Format H, seulement avec l'accord écrit d'un client | attend un client |
+| EN | 3,5 M | 73 k | 98 s | « Arrête de trop payer ta bague au centre commercial » | « Pourquoi on n'a pas de vitrine » : pas de stock, rien de fabriqué avant ton approbation. Aucun concurrent nommé, aucun chiffre sur les autres | idée |
+| EN | 2,8 M | 49 k | 24 s | « Le test ultime » | À regarder avant d'adapter | à lire |
+| EN | 2,5 M | 5 k | 15 s | Nettoyer sa bague « pour plus d'éclat » | Astuce de nettoyage (source GIA), et le nettoyage à vie chez Beto | idée |
+| EN | 789 k | 64 k | 12 s | « Envoie ça à quelqu'un qui a besoin de l'indice » | `A01_indice` | monté le 10 déc. |
+| EN | 674 k | 42 k | 69 s | « Combien de bagues ? Toi : une. Les bijoutiers : six. Une a été inventée pour écouler des diamants russes » | `explainers/six_bagues.py` | monté le 10 déc. |
+| EN | 760 k | 1 k | 75 s | « Hot take » d'une conseillère en bagues | À lire (transcription) avant d'adapter | à lire |
+| ES | 2,7 M | 10 k | 56 s | « La bague de Lady Di… » refaite en or jaune | « La bague la plus célèbre du monde venait d'un catalogue » : histoire sourcée, puis « ta bague n'est dans aucun catalogue » | idée (Estelle, moyen) |
+| ES | 822 k | 23 k | 9 s | « Je veux pas mettre de pression, mais le temps file… si cette vidéo t'est apparue, tu sais quoi faire » | `A01_indice` | monté le 10 déc. |
+| ES | 820 k | 4 k | 6 min | « La bague, c'est une décision à deux, pas de toute la famille » | Opinion franche, courte (20 s), texte ou Estelle | idée |
+| ES | 731 k | 25 k | 46 s | Une marque qui ne permet qu'une seule bague de fiançailles par vie | À vérifier ; jamais la marque à l'écran | à vérifier |
+| ES | 712 k | 6 k | 29 s | « Règle d'or : si elle a déjà choisi la couleur d'or, n'improvise pas » | « 3 règles avant d'acheter sa bague en cachette » | idée |

@@ -48,9 +48,10 @@ Règles de contenu et autorisations : voir `docs/business-ops-brief.md` §10.
 export BETO_WORK_DIR=/tmp/beto-video
 mkdir -p $BETO_WORK_DIR/{footage,broll,fonts_pkg}
 (cd $BETO_WORK_DIR/fonts_pkg && npm pack @fontsource/bodoni-moda @fontsource/jost --silent \
-  && for t in *.tgz; do tar xzf $t && mv package ${t%.tgz}; done)
+  && for t in *.tgz; do tar xzf $t && mv package ${t%.tgz}; done \
+  && for p in bodoni-moda jost; do ln -sfn $(ls -d fontsource-$p-*[0-9] | head -1) fontsource-$p-5.3.0; done)  # layers2.js reads 5.3.0
 # TikTok Sans (OFL, Google Fonts) for the native-Instagram captions (reels_native.py)
-mkdir -p $BETO_WORK_DIR/fonts_pkg/tiktoksans && (cd $BETO_WORK_DIR/fonts_pkg/tiktoksans && UA='Mozilla/5.0 Chrome/120' \
+mkdir -p $BETO_WORK_DIR/fonts_pkg/tiktoksans && (cd $BETO_WORK_DIR/fonts_pkg/tiktoksans && UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' \
   && curl -sA "$UA" 'https://fonts.googleapis.com/css2?family=TikTok+Sans:wght@600' > tt.css \
   && python3 -c "import re;c=open('tt.css').read();[print(n,re.search(r'url\((.*?)\)',b).group(1)) for n,b in re.findall(r'/\* (latin(?:-ext)?) \*/\s*@font-face \{(.*?)\}',c,re.S)]" \
   | while read n u; do curl -so tiktoksans-$n.woff2 $u; done)

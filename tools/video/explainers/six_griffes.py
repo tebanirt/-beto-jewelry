@@ -20,8 +20,7 @@ SCRIPT = dict(
     lines=[
         dict(text="Pourquoi tant de bagues ont *six* griffes ?",
              shots=[dict(clip=C72, start=0.0, zoom=2.0, cx=1080, cy=1980, speed=0.8)],
-             els=[dict(type="kicker", text="LES SIX GRIFFES", y=250, size=34, ls=8),
-                  dict(type="title", at="@six", text="6", y=420, size=240, italic=True, color="#d8b46a", push=True)]),
+             els=[dict(type="kicker", text="LES SIX GRIFFES", y=250, size=34, ls=8)]),
         dict(text="En {1886=mille huit cent quatre-vingt-six}, Tiffany présente un solitaire à six griffes qui *lève* le diamant au-dessus de l'anneau.",
              shots=[dict(clip=C73, start=0.5, zoom=1.25, cx=1080, cy=1690, speed=0.8)],
              els=[{"type": "year", "from": 1860, "to": 1886, "y": 420, "size": 150}]),
