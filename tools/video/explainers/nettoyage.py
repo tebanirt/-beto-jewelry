@@ -27,7 +27,7 @@ SCRIPT = dict(
              els=[dict(type="chip", at="@savon", text="1. EAU + SAVON DOUX", y=330, size=36),
                   dict(type="chip", at="@brosse", text="2. BROSSE SOUPLE", y=410, size=36)]),
         dict(text="Jamais d'eau de Javel ni de produit qui *gratte* : ça abîme le métal.",
-             shots=[dict(clip="u:N1107433.mov", start=1.0, zoom=1.2, speed=0.8)],
+             shots=[dict(clip="u:N1111529.mov", start=1.0, zoom=1.2, speed=0.8)],
              els=[dict(type="chip", at="@Jamais", text="3. JAMAIS DE JAVEL", y=330, size=36)]),
         dict(text="Chez Beto Jewelry, le nettoyage et le polissage sont inclus, *à vie*.",
              shots=[dict(clip="u:N1113049.mov", start=2.0, zoom=1.2, speed=0.8)],

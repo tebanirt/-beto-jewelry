@@ -41,7 +41,7 @@ def W21_inclus():
     shots = [
         dict(shot=u("N1110865", 0.3, zoom=1.25, fx=["punch"]), beats=4, tr="cut"),     # prongs adjusted
         dict(shot=u("N1085654", 0.3, zoom=1.3, fx=["kenburns", "glow"]), beats=4, tr="cut"),  # box, side light
-        dict(shot=u("N1107433", 0.5, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),    # sanding inside the band
+        dict(shot=u("N1105846", 1.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),    # sawing a set band on the bench pin (N1107433 banned: band on a glove finger)
         dict(shot=u("N1114220", 0.0, zoom=1.2, fx=["punch"]), beats=4, tr="cut"),       # polishing motor
         dict(shot=u("N1109773", 2.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),    # band in the foreground
         dict(shot=u("C073", 4.0, zoom=1.45, cx=1080, cy=1750, fx=["kenburns"]), beats=4, tr="cut"),  # finished ring
@@ -106,7 +106,7 @@ def W21_valentin():
         dict(shot=u("N1085654", 0.0, zoom=1.35, fx=["punch"]), beats=4, tr="cut"),     # box, side light
         dict(shot=u("N1110865", 1.5, zoom=1.25, fx=["kenburns"]), beats=4, tr="cut"),  # prongs
         dict(shot=u("C073", 14.0, zoom=1.5, cx=1080, cy=1800, fx=["kenburns", "glow"]), beats=4, tr="cut"),
-        dict(shot=u("N1107433", 2.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),   # sanding
+        dict(shot=u("N1111077", 0.3, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),   # file through the ring (N1107433 banned)
         dict(shot=u("N1086224", 0.5, zoom=1.35, fx=["kenburns"]), beats=4, tr="cut"),
     ]
     texts = [

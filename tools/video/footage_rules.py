@@ -30,6 +30,8 @@ BANNED = {
     "img:783455ee-image.jpg", "img:ba0c6f27-image.jpg", "img:31bb3b32-image.jpg", "img:002c71b8-image.jpg",
     # iPhone clips: ring at the tip of a black-glove finger
     "u:N1087307.mov", "u:N1087984.mov", "u:N1089094.mov",
+    # added 10 Dec 2026 (zoomed frame check): the band is slid onto a black-glove finger while sanding
+    "u:N1107433.mov", "u:N1107900.mov", "u:N1108248.mov", "u:N1109994.mov",
 }
 
 # Clips that are fine only at the start (seconds of source).
