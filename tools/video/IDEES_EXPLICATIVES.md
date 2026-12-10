@@ -7,7 +7,7 @@ Règles :
 - Une affirmation d'une marque (ex. Tiffany qui se dit « la première ») se dit « selon Tiffany ».
 - Jamais de jugement entre diamant naturel et diamant de laboratoire.
 - La voix est une voix de synthèse. Elle ne parle jamais au nom de Rayane : « avec Rayane », jamais « avec moi ».
-- Fin fixe : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur un plan de consultation (F1631850, F1619438 ou F1620314).
+- Fin fixe : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague). Jamais F1631850 ni la suite de F1620314 et F1619438 : la réglette de pierres est sur les doigts de la cliente (`footage_rules.py`).
 - Plans : codes de la table Supabase `banque_plans` (exclu = faux, les moins publiés d'abord).
 - Moteur : `tools/video/explainer.py`, un script par vidéo dans `tools/video/explainers/`.
 - **Voix choisie le 10 déc. 2026 : Estelle** (`--voice pocket:estelle`). Les 2 exemples (anneau européen, cathédrale) sont validés par Rayane. Les explicatives en voix Estelle sont publiées par Rayane dans l'app, avec l'étiquette IA d'Instagram (`REGLES_CONTENU.md` §0).
@@ -96,7 +96,7 @@ Recherche faite le 8 déc. 2026. Les pages de gia.edu, 4cs.gia.edu et canada.ca 
   5. La pierre est notée à l'envers, sous une lumière contrôlée, à côté de pierres de comparaison. Sources : [GIA, guide de D à Z](https://4cs.gia.edu/en-us/blog/a-guide-to-diamond-color-d-to-z), [IGI, rapports](https://www.igi.org/reports/jewelry-reports/).
   6. Diamants de laboratoire : depuis le 1er octobre 2025, le GIA les décrit avec des mots (« Premium », « Standard ») plutôt qu'avec une lettre. L'IGI garde l'échelle de D à Z. Chez Beto : couleur E, pureté VVS2, certificat IGI dès 1 carat (FAITS.md). Sources : [GIA, communiqué du 26 août 2025](https://www.gia.edu/gia-news-press/updated-laboratory-grown-diamond-services-to-launch-october-1), [IGI, rapports](https://www.igi.org/reports/jewelry-reports/).
 - **Plans** : N1087307 (accroche : ovale dans le gant, la pierre brille), F1620766 et F1621163 (coffret de diamants, en transition : moins de 2 s), C040 (écrins et pochette du gemmologue, pour le certificat), N1086224 (solitaire rond dans l'écrin).
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1631850.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 35 s. **Style** : éditorial (Bodoni) : les lettres A, AA, AAA tombent, puis un grand « D » ; la rangée D → Z défile ; pastille « E · VVS2 · IGI » à la fin.
 - **À ne pas faire** : le logo du GIA ou de l'IGI à l'écran ; écrire « E » sur une pierre dont la fiche n'est pas confirmée ; comparer la valeur d'une lettre entre naturel et laboratoire.
 
@@ -142,7 +142,7 @@ Recherche faite le 8 déc. 2026. Les pages de gia.edu, 4cs.gia.edu et canada.ca 
   6. Le Bureau de la concurrence inspecte des bijoux pour vérifier que la qualité annoncée est la vraie (par exemple en 2016). Source : [Bureau de la concurrence, inspections de 2016](https://www.canada.ca/fr/bureau-concurrence/nouvelles/2016/04/le-bureau-de-la-concurrence-mcne-des-inspections-sur-des-bijoux-en-metaux-precieux.html).
   - **À faire confirmer par Rayane** avant d'en parler à l'écran : qu'il travaille en 14K ou 18K (brief §6), que ses bagues sont poinçonnées (brief §5), et que son poinçon est accompagné d'une marque de commerce enregistrée ou demandée, comme le demande la loi.
 - **Plans** : N1104119 (accroche : sciage d'un anneau en or jaune), N1106820 (limage, fond pour texte), N1104619 (bague retournée sur la cheville : l'intérieur de l'anneau), F1617830 ou F1618094 (réglette de tailles de diamants, pour le carat des pierres ; vérifier le doigt, jamais l'auriculaire), C056 (Jobby : or jaune 14k). **À filmer** : un très gros plan d'un poinçon à l'intérieur d'un anneau de Beto.
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1620314 (déjà dans 5 reels : le recadrer).
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 40 s. **Style** : documentaire : « 18/24 = 75 % » et « 14/24 ≈ 58 % » en texte animé (Bodoni) ; pastille « Loi canadienne » sur le plan de l'intérieur de l'anneau.
 - **À ne pas faire** : une barre ou un graphique de 24 parts (ce serait un schéma) ; montrer un poinçon d'une autre marque.
 
@@ -157,7 +157,7 @@ Recherche faite le 8 déc. 2026. Les pages de gia.edu, 4cs.gia.edu et canada.ca 
   5. En 1953, John F. Kennedy offre à Jacqueline Bouvier une toi et moi : un diamant et une émeraude. Source : [Sotheby's, Toi et Moi](https://www.sothebys.com/en/articles/two-stones-symbolizing-love-since-1796-the-toi-et-moi-ring).
   6. Le style revient chez les joailliers d'aujourd'hui, souvent avec deux formes ou deux couleurs. Chez Beto, les diamants de laboratoire existent en rose, jaune, bleu, champagne et vert (FAITS.md). Source : [The Jewellery Editor, Toi et Moi](https://www.thejewelleryeditor.com/jewellery/article/true-romance-toi-et-moi-rings). **À faire confirmer par Rayane** avant le montage : qu'il fait des toi et moi sur mesure, et quelle pièce montrer.
 - **Plans** : F1625121 (accroche : deux petites boîtes de pierres sur tapis noir), F1620766 (coffret de diamants, en transition), F1632578 (Rayane tient la main d'une cliente qui porte une bague ovale ; vérifier le doigt), portraits peints de Napoléon et de Joséphine du domaine public (licence notée dans `stock/wm/CREDITS.tsv`). **À filmer** : deux pierres de couleur côte à côte au plateau tournant.
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1631850.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 40 s. **Style** : documentaire : portraits d'époque avec un lent zoom ; dates 1796 → 1953 → 2013 en Bodoni ; les mots « TOI » et « MOI » glissent l'un vers l'autre.
 - **À ne pas faire** : la photo de la vraie bague de Joséphine ou de celle de Jackie Kennedy (photos de maisons de vente et d'agences, protégées) ; appeler « saphirs » les pierres bleues de F1625121 ; dire que Napoléon a inventé ce style (la monture de 2013 était décrite comme du XVIIIe siècle).
 
@@ -176,7 +176,7 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   5. Selon Sotheby's, c'est le point de départ de la tradition de la bague de fiançailles en diamant. Source : [Sotheby's, E is for Engagement Ring](https://www.sothebys.com/en/articles/the-a-z-of-jewelry-e-is-for-engagement-ring).
   6. Plus de 500 ans plus tard, chaque bague de Beto est dessinée pour une seule personne (FAITS.md).
 - **Plans** : N1110865 (accroche : ajustement d'une monture à griffes à l'établi), N1104119 (sciage d'un anneau en or jaune à l'établi), N1087307 (ovale dans le gant, fond bleu), C064 (les 4 bagues ensemble), N1085654 (solitaire dans l'écrin).
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1631850.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 35 s. **Style** : documentaire : « 1477 » en Bodoni géant ; un « M » se forme lettre à lettre en texte (jamais dessiné en diamants : ce serait une maquette).
 - **À ne pas faire** : dire que Maximilien a « inventé » la bague de fiançailles ; montrer le portrait de Niklas Reiser comme une preuve (il est souvent mal interprété, selon Skyjems) ; dessiner la bague.
 
@@ -190,7 +190,7 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   4. La tradition de l'annulaire gauche est restée, surtout par habitude. Dans certains pays, on porte la bague à la main droite. Sources : [The Knot, quelle main ?](https://www.theknot.com/content/ring-finger-what-hand-wedding-engagement-ring), [GIA, Origin of Wedding Rings](https://4cs.gia.edu/blog/origin-of-wedding-rings/).
   5. La vraie question à se poser : la grandeur. Chez Beto, la mise à grandeur est offerte une fois après la réception (brief §5 : ponctuelle, jamais « à vie »).
 - **Plans** : C041 (marquise de Benny, tour complet au plateau tournant), N1089094 (bague tenue dans le gant, 16,9 s), C066 (les 4 bagues), N1086069 (écrin). **À filmer** : une bague passée à l'annulaire gauche d'une vraie main (accord écrit), jamais l'auriculaire ; c'est aussi le plan 0c de `LISTE_A_FILMER.md`.
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1619438.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 30 s. **Style** : éditorial : le mot « MYTHE » tamponné sur « vena amoris », puis la date 1686 en grand.
 - **À ne pas faire** : un schéma de main ou de veines (maquette interdite) ; un plan de la séance de consultation avant la fin ; dire « les Romains croyaient… » comme un fait.
 
@@ -204,7 +204,7 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   4. Son autre nom, « navette », veut dire petit bateau, pour sa forme de coque. Sources : [Skyjems, Navette](https://skyjems.ca/pages/encyclopedia-navette), [Sotheby's, guide de la marquise](https://www.sothebys.com/en/articles/a-luxury-buyers-guide-to-marquise-diamonds).
   5. Sa forme allongée fait paraître la pierre plus grande pour son poids et allonge le doigt. Source : [Sotheby's, guide de la marquise](https://www.sothebys.com/en/articles/a-luxury-buyers-guide-to-marquise-diamonds). Les pointes sont fragiles : on les protège par des griffes (LISTE_A_FILMER.md, script 1, à faire dire par Rayane).
 - **Plans** : C042 (marquise de Benny, 2 ct, diamant de laboratoire E VVS2, or blanc 14k, de face), C044 (son anneau), N1110865 (griffes à l'établi). Pas de C074 à C084 tant que Rayane n'a pas confirmé leurs faits.
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1620314.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 35 s. **Style** : documentaire : « 1745 » et « Versailles » en Bodoni ; le mot « LÉGENDE ? » reste en coin de l'écran pendant toute l'histoire.
 - **À ne pas faire** : un portrait de Pompadour sans vérifier qu'il est du domaine public (licence dans `stock/wm/CREDITS.tsv`) ; dire la légende comme un fait.
 
@@ -218,7 +218,7 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   4. Une inscription seule n'est pas une garantie : le GIA a signalé de fausses inscriptions. On compare la pierre et son rapport, et on vérifie le numéro auprès du laboratoire. Sources : [GIA, fausses inscriptions](https://www.gia.edu/gia-news-press/gia-lab-prevents-attempted-fraud), [Whiteflash, Laser Inscription](https://www.whiteflash.com/diamond-education/diamond-laser-inscription/).
   5. Chez Beto : certificat IGI pour toute pierre de 1 carat et plus (FAITS.md).
 - **Plans** : C040 (écrins et pochette du gemmologue ; l'écran montre le prénom d'un client : jamais en gros plan), N1086224 (solitaire rond dans l'écrin), N1087307 (ovale dans le gant). **À filmer** : la pierre à la loupe ou au microscope, l'inscription floue ou hors foyer (jamais un numéro lisible).
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1631850.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 30 s. **Style** : éditorial : « LG ••••••••• » en texte, les chiffres masqués ; zoom lent vers le contour de la pierre.
 - **À ne pas faire** : montrer un vrai numéro de rapport ou un certificat de client ; le logo de l'IGI ou du GIA ; dire qu'une pierre sans inscription est fausse.
 
@@ -233,6 +233,6 @@ Recherche faite le 9 déc. 2026 (recherche web ; les pages n'ont pas été lues 
   5. Les laboratoires reconnaissent la méthode de croissance, et le rapport IGI l'indique. Sources : [GIA, identifier un diamant de laboratoire](https://gia.edu/identifying-lab-grown-diamonds), [IGI, exemple de rapport](https://pdf.igi.org/ID727545212.pdf).
   6. Chez Beto : diamants de laboratoire couleur E, pureté VVS2, certificat IGI dès 1 carat (FAITS.md).
 - **Plans** : N1087307 (accroche : la pierre qui brille dans le gant), N1086069 (écrin), N1080839 (CAD, 8,8 s), C064 (les 4 bagues), N1113049 (polissage).
-- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur F1619438.
+- **Fin** : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur la fin standard (F1620314 au ralenti, 1,1 premières secondes seulement ; F1632098, Rayane prend une bague pavée ; puis une bague).
 - **Durée** : 40 s. **Style** : éditorial : deux colonnes « HPHT » et « CVD » en texte ; « 900 à 1 200 °C » qui monte comme un compteur.
 - **À ne pas faire** : dessiner un réacteur, une pierre ou des couches (schéma interdit) ; une image d'usine qui n'est pas à nous ; dire « meilleur » ou « moins bon » que le naturel ; donner un nombre de semaines pour la CVD (pas de source).

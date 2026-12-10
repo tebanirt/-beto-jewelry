@@ -45,7 +45,7 @@ Demande de Rayane (8 déc. 2026) : « un inventaire complet des b-rolls qu'on a,
 | `bague_gants_bleu` : bague tenue dans le gant noir, fond bleu | 5 | N1087307 (ovale), N1089094 (pierre carrée pavée, 16,9 s) |
 | `etabli_scie`, `etabli_lime`, `etabli_poncage`, `etabli_griffes` : l'établi | 25 | N1104119 (scie), N1108791 (ponçage), N1110865 (griffes) |
 | `polissage` : moteur de polissage | 2 | N1113049 |
-| `consultation_bureau`, `consultation_mains`, `cad_consultation` : la consultation | 19 | F1620314 et F1631850 (Rayane, visage net : fins de vidéo), F1619438, F1626602 |
+| `consultation_bureau`, `consultation_mains`, `cad_consultation` : la consultation | 19 | F1620314 (Rayane, visage net : 1,1 premières secondes seulement), F1632098 (Rayane prend une bague pavée). Exclus : F1631850, F1631226, F1631638 et la plupart des plans « mains » (réglette ou baguier sur les doigts de la cliente), F1626602 et F1627599 (autre marque) ; voir `footage_rules.py` |
 | `essai_bague` : bague passée au doigt | 10 | F1632578 (vérifier le doigt) |
 | `plateau_diamants`, `plateau_bagues`, `ecrin_lumineux`, `poignee_main`, `bureau_table`, `bureau` | 15 | F1656960 (déjà dans 9 reels : à varier), F1630385 (poignée de main), C038 à C040 (bureau) |
 | `montage_pub` : montages d'Observa | 8 | Référence seulement |

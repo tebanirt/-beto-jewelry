@@ -19,6 +19,7 @@ import hashlib, json, os, re, subprocess, sys, unicodedata, difflib, wave, shuti
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import reelkit as rk  # noqa: E402
+import footage_rules as fr  # noqa: E402
 
 TTS = os.environ.get("BETO_TTS_DIR", "/tmp/tts")          # kvenv (kokoro + faster-whisper), cvenv (chatterbox), pvenv + piper/ voices
 MUSIC = os.environ.get("BETO_MUSIC_DIR", f"{rk.WORK}/music")
@@ -363,9 +364,10 @@ def build(script, voice=None, out_dir=None, preview=False):
             dd = span * s.get("w", 1) / wsum
             if k == len(shots) - 1:
                 dd = b - acc
-            fr = round((acc + dd) * FPS) - round(acc * FPS)
-            sp = rk.S(s["clip"], s.get("start", 0), fr / FPS, zoom=s.get("zoom"), cx=s.get("cx"), cy=s.get("cy"),
-                      speed=s.get("speed", 1.0), fx=s.get("fx", ()), fit=s.get("fit", False), yoff=s.get("yoff", 60),
+            fr.check(s["clip"], s.get("start", 0), dd, s.get("speed", 1.0) * (0.5 if s.get("slowmo") else 1.0), where=f"{name} line {li} shot {k}")
+            nfr = round((acc + dd) * FPS) - round(acc * FPS)
+            sp = rk.S(s["clip"], s.get("start", 0), nfr / FPS, zoom=s.get("zoom"), cx=s.get("cx"), cy=s.get("cy"),
+                      speed=s.get("speed", 1.0), slowmo=s.get("slowmo", False), fx=s.get("fx", ()), fit=s.get("fit", False), yoff=s.get("yoff", 60),
                       fitbg=s.get("fitbg"), fitw=s.get("fitw"), reveal=s.get("reveal"))
             if dd < 1.95 and not s.get("short_ok"):
                 print(f"WARN shot under 2 s: line {li} shot {k} {dd:.2f}s")

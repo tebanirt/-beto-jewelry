@@ -119,7 +119,8 @@ $BETO_PY reels_pro.py P02_couleurs_velocity   # montage pro (numpy + scipy) -> $
 Avant toute publication, vérifier chaque reel :
 - le texte est dans la zone sûre (ni dans le haut 14 %, ni dans le bas 35 %) ;
 - aucun reflet de Rayane dans la vitre ;
-- aucun écran qui montre le site ou le produit d'une autre marque (les plans b1626602 et b1627599 montrent une page Brilliant Earth : interdits dans `pro.BANNED`) ;
+- aucun écran qui montre le site ou le produit d'une autre marque (les plans b1626602 et b1627599 montrent une page Brilliant Earth : interdits dans `footage_rules.BANNED`) ;
+- les plans interdits (`footage_rules.BANNED`) et les plans bons seulement au début (`footage_rules.MAXEND`) sont refusés par les deux moteurs, `pro.build` et `explainer.py` ; tout nouveau plan de la consultation se vérifie image par image avant d'y être ajouté ;
 - aucune image vide ou figée ;
 - la loudness est autour de −14 LUFS.
 
