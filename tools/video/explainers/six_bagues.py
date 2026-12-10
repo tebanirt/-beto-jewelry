@@ -42,7 +42,7 @@ SCRIPT = dict(
                     dict(clip="u:N1113049.mov", start=1.0, zoom=1.15, w=1),
                     dict(clip="u:N1086864.mov", start=0.0, zoom=1.3, speed=0.7, w=1)],
              els=[dict(type="chip", at="@naissance", text="4 · NAISSANCE", y=330, size=38),
-                  dict(type="chip", at="@éternité", text="5 · ÉTERNITÉ", y=400, size=38),
+                  dict(type="chip", at="@d'éternité", text="5 · ÉTERNITÉ", y=400, size=38),
                   dict(type="chip", at="@pierres", text="6 · TROIS PIERRES", y=470, size=38)]),
         dict(text="Ton portefeuille vient de quitter la *conversation*.",
              shots=[dict(clip="u:N1104119.mov", start=1.0, zoom=1.15, speed=0.9)]),
