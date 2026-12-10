@@ -804,7 +804,7 @@ Demandes de Rayane (21 nov.) : relances de Noël approuvées ; « une pub qui po
 - 32 brouillons créés le 21 nov. par la file `gmail_draft_queue`, objet « {Prénom}, votre bague pour Noël ? », avec STOP. 20 remplacent un ancien brouillon de relance. Une note dans chaque fiche du CRM.
 - Rayane a envoyé celui de Tommy Deschênes le 21 nov. à 8 h 56.
 - Pas de courriel : Nes (argent 925), Étienne (contacté le 19 nov., demande pour le printemps), Luc Bouchard (adresse invalide : texto).
-- Par texto, préparés pour Rayane : Paul, Elvis, Sergo, Nadia, Zachary Casault, William, Luc.
+- Par texto, préparés pour Rayane : Paul, Elvis, Sergo, Nadia, Zachary Casault, W., Luc.
 - Suite prévue : mer. 2 déc. « Noël : il reste 9 jours pour commander », puis mer. 9 déc. « Dernier appel pour Noël, {Prénom} ».
 
 **B-roll « Frames » de Benny** (Observa Media) : introuvable avec les accès de betojewlz@gmail.com le 21 nov. (ni Drive partagé, ni projet Drive, ni courriel). Seul l'ancien dossier « Frame » du 8 nov. (41 plans, déjà utilisés) est visible. Il faut le lien, ou un partage à betojewlz@gmail.com.
@@ -965,9 +965,9 @@ Rayane : « quelques vidéos… qui tournaient sur le plateau où les transition
 - Fin du partenariat avec Benny (Rayane, 22 nov.) : ses deux banques de plans restent utilisables ; les nouvelles pubs seront tournées par Rayane (scripts plus bas).
 - Recherche : brief de recherche du 22 nov., résumé dans la réponse à Rayane.
 
-## 39. La bague rose de Léo dans les pubs (23 nov. 2026)
+## 39. La bague rose d’un client dans les pubs (23 nov. 2026)
 
-Rayane, 22 nov. au soir : « une nouvelle bague, tête florale… pierre Fancy Vivid Pink lab… vendue à Léo pour 2 800… en 14 carats jaune… on peut les ajouter aux vidéos. Ça va faire un beau contraste avec les diamants blancs. »
+Rayane, 22 nov. au soir : « une nouvelle bague, tête florale… pierre Fancy Vivid Pink lab… vendue à un client… en 14 carats jaune… on peut les ajouter aux vidéos. Ça va faire un beau contraste avec les diamants blancs. »
 
 - **Fiche (CRM, commande du 4 nov.)** : solitaire cathédrale, tête florale, diamant de laboratoire rond de 3 carats, rose vif (Vivid Pink), or jaune 14k, 2 800 $. Vente faite avant la société (Marketplace).
 - **Plans reçus** (Drive « Bague vidéo pro ») : C072 (tour de face, 12 s) et C073 (de dos, le panier floral, 7 s). ProRes, 24 i/s, Rec.709. Deux autres plans restent à venir. Masters `ROSE72W` et `ROSE73W` (`ringlock.py`, zoom 1,4, `RING_Y` 0,565).
@@ -1120,8 +1120,8 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - S1A_devine_le_prix (`18020941379993127`) : 2 vues.
   - S4_indice (`18352402576252803`) : toujours 0 vue ; à retirer ce soir à 22 h 25 UTC (72 h).
   - Aucun reel à 600 vues ni à 1 000 vues.
-- **Supabase** : les écritures demandent une autorisation qui reste sans réponse (3 essais interrompus le 28 nov.). Ces changements sont à appliquer dans `social_reels` dès que possible : `status = 'retired'` et la leçon ci-dessus pour M02_noel, T5_feu, B3_griffes_serties et S1A_devine_le_prix ; `ig_media_id`, `published_at` (2026-11-28 00:33 UTC), chiffres et leçon pour X01_formes. Les notes « vidéo-cadeau » d'Elliott et d'Ismail ont bien été écrites dans `clients` le 27 nov.
-- **Rien de monté ni de programmé** : les seuls plans neufs (C074 à C084) sont les bagues d'Elliott (ovale) et d'Ismail (marquise 3 ct), qui attendent l'accord des clients, et la marquise de C083/C084, dont les faits manquent. Toujours programmés : le carrousel des formes (aujourd'hui 17 h 10), N02_rose_natif (aujourd'hui 19 h 30), le carrousel des carats (demain 19 h 30).
+- **Supabase** : les écritures demandent une autorisation qui reste sans réponse (3 essais interrompus le 28 nov.). Ces changements sont à appliquer dans `social_reels` dès que possible : `status = 'retired'` et la leçon ci-dessus pour M02_noel, T5_feu, B3_griffes_serties et S1A_devine_le_prix ; `ig_media_id`, `published_at` (2026-11-28 00:33 UTC), chiffres et leçon pour X01_formes. Les notes « vidéo-cadeau » d’E. et d’I. ont bien été écrites dans `clients` le 27 nov.
+- **Rien de monté ni de programmé** : les seuls plans neufs (C074 à C084) sont les bagues d’E. (ovale) et d’I. (marquise 3 ct), qui attendent l'accord des clients, et la marquise de C083/C084, dont les faits manquent. Toujours programmés : le carrousel des formes (aujourd'hui 17 h 10), N02_rose_natif (aujourd'hui 19 h 30), le carrousel des carats (demain 19 h 30).
 - **Veille** (TikTok, « lab grown diamond myth jeweler », les plus aimées des 3 derniers mois) :
   - @highland_labdiamond (959 abonnés) : diamant de laboratoire rose de 1,47 ct, boucle de 10 s, 852 k vues et **26 000 partages**. Un petit compte, une pierre de couleur, un format A court.
   - @zenaragemsofficial (2 000 abonnés) : « toutes les pierres ne suivent pas la forme classique », 23 s, 1,09 M de vues et **82 000 partages**.
@@ -1164,7 +1164,7 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - « jeweler engagement ring mistakes » : la série « je note vos bagues » de comptes de 10 000 à 20 000 abonnés (@dougthejeweler : 400 000 à 731 000 vues par épisode ; @jonnyritz : 22e partie ; @michaelsjewelers_nj : 1,17 M) → nouveau **format I** dans `REGLES_CONTENU.md` §6. @askgaugetv : « Tu as dit une bague. Les joailliers en voient six », 580 000 vues et 38 000 partages.
   - « christmas proposal engagement ring jeweler » : des boucles produit de 5 à 12 s, avec une question de note ou un POV, passent les 750 000 vues sur de tout petits comptes. @akkcento (3 836 abonnés) : « Tu donnes combien à cet ensemble alliance + bague ? », 5 s, 757 000 vues, 34 000 partages. @queensunjewelry2 (242 abonnés) : « Si mon chum me demandait avec cette bague… je dirais OUI », 11 s, 779 000 vues. @diamaura : marquise 3,2 ct, 9 s, 2,7 M de vues et 90 000 enregistrements.
   - **Prochain test du format A**, une seule variable : le texte. Une version avec une question de note (« Tu lui donnes combien sur 10 ? »), contre la même boucle avec le titre seul. À faire sur la prochaine pierre de couleur filmée.
-- **Rien de monté ni de programmé** : aucun plan neuf. Les bagues d'Elliott et d'Ismail attendent l'accord des clients. Toujours programmé : C02_carrousel_carats (ce soir 19 h 30).
+- **Rien de monté ni de programmé** : aucun plan neuf. Les bagues d’E. et d’I. attendent l'accord des clients. Toujours programmé : C02_carrousel_carats (ce soir 19 h 30).
 
 ## 52. Montage éditorial fluide des 6 bagues, publié le 29 nov. 2026
 
@@ -1176,7 +1176,7 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
     - Mesure des saccades de la v1 : transitions de 5 images, rampes de vitesse en une image, bandes qui apparaissent d'un coup, zooms de zoompan par pas entiers.
     - Ce que fait le nouveau moteur : 60 i/s par interpolation MCI, zooms au sous-pixel, transitions de 0,4 à 0,55 s adoucies, flou de mouvement, accélérations en cloche.
     - Contrôle : 1 638 images, aucune image figée, aucun saut.
-- **Les 6 bagues** : solitaire rose de Léo (ROSE72W/73W), duo marquise et jonc pavé (DUO68W), ovale d'Elliott (C074 à C076), marquise 3 ct d'Ismail (C079 à C082), navette (C083/C084), florale de Jobby (JOBBY56W, plateau tournant : les prises à la main tremblent, mesure de 1 à 2 px d'oscillation).
+- **Les 6 bagues** : solitaire rose d’un client (ROSE72W/73W), duo marquise et jonc pavé (DUO68W), ovale d’un client (C074 à C076), marquise 3 ct d’un client (C079 à C082), navette (C083/C084), florale de Jobby (JOBBY56W, plateau tournant : les prises à la main tremblent, mesure de 1 à 2 px d'oscillation).
 - **Musique** :
   - Coupes au tempo de « Angel Of My Dreams » (JADE, 128 BPM, environ 328 000 reels en nov. 2026), à ajouter dans l'app sur la version `_APP`.
   - Rayane a préféré la version avec la piste Mixkit « Emperor » (477), recalée à 128 BPM : c'est celle qui est publiée.
@@ -1185,7 +1185,7 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - `F03_six_bagues` : reel normal, partagé au fil, dim. 29 nov. à 19 h 30 (`scheduled_id` 43777).
   - `F03b_six_bagues_laquelle` : reel d'essai, accroche « Laquelle tu choisis ? Réponds de 1 à 6. », 21 h (`scheduled_id` 43789). C'est un fichier différent : jamais le même fichier publié deux fois.
   - Le carrousel des carats (C02) est décalé de 19 h 30 à 22 h 15.
-- **Écarts aux règles, décidés par Rayane** : aucune personne en première image (`REGLES_CONTENU.md` §2) ; bagues d'Elliott et d'Ismail publiées à sa demande, après le rappel sur l'accord des clients.
+- **Écarts aux règles, décidés par Rayane** : aucune personne en première image (`REGLES_CONTENU.md` §2) ; bagues d’E. et d’I. publiées à sa demande, après le rappel sur l'accord des clients.
 
 ## 53. Production du lundi 30 nov. 2026
 
@@ -1212,7 +1212,7 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - `F03b_six_bagues_laquelle` (reel d'essai) : toujours **0 vue après 40 h**, comme S4_indice. Deux reels d'essai programmés à 21 h et jamais distribués : à vérifier dans l'app (Reels d'essai).
 - **Règle des 72 h** : X01_formes retiré (21 vues, 85,7 % de saut). Aucun reel à 600 ni à 1 000 vues.
 - **Veille** (1 recherche, « jeweler hands engagement ring reveal », 1 crédit) : @thebijoulab, réponse à « ma bague ne ressemblait pas à la vidéo », 14 s, 2,0 M → nouveau **format K « Sans filtre »** (`REGLES_CONTENU.md` §6, plan 0b de `LISTE_A_FILMER.md`). @aleni.diamond.cus, POV « 5CT ring… », 12 s, 3,25 M (format C).
-- **Rien de monté ni de programmé** : aucun plan neuf avec une personne en première image. Les plans C074 à C084 sont les bagues d'Elliott, d'Ismail et probablement de William (soumission BJ-2026-1115-2, marquise 3,5 ct, anneau de marquises et de ronds) : accord des clients ou demande surprise en attente.
+- **Rien de monté ni de programmé** : aucun plan neuf avec une personne en première image. Les plans C074 à C084 sont les bagues d’E., d’I. et probablement de W. (soumission BJ-2026-1115-2, marquise 3,5 ct, anneau de marquises et de ronds) : accord des clients ou demande surprise en attente.
 - **Prêt pour plus tard** : les vidéos de 6 s et les photos de qualité studio faites pour Marketplace le 1er déc. (`studio_clip.py`, `studio_still.py`) peuvent servir de boucles produit (format A) dès que les clients acceptent.
 
 ## 55. Production du mercredi 2 déc. 2026
@@ -1227,7 +1227,7 @@ Demande de Rayane : « à chaque 2 heures… des comptes rendus des pubs… rega
   - @lajoyajewelry (11 750 abonnés) : une série de mèmes de 7 à 9 s sur le diamant de laboratoire, avec son tendance : 4,0 M (« Make it make sense »), 942 k, 573 k, 489 k, 199 k. Un petit compte qui répète un seul format court → preuve pour le **format G (mème de joaillier)**.
   - @diamondwisevirginia (19 590 abonnés) : « Just one paycheck! This 1.75ct radiant… only $2000 including tax! », 7 s, 560 k → preuve pour le **format B (prix d'abord)**, cadré comme une comparaison qui parle au budget (« une seule paie »), avec son tendance. Nos reels de prix seuls ont échoué sans son tendance et sans cadrage.
   - Déjà connus : @massoyanjewelers (histoire de Sabrina, 7,1 M, format H), @prestigiojewelers (« arrête de payer trop cher », 1,9 M, 36 900 partages).
-- **Lien avec les ventes** : deux leads de la pub « Solitaire rond 3 ct rose » (Mélissa : 2 000 à 3 000 $ ; Pablo : moins de 2 000 $) ont un budget sous le prix de la bague montrée (2 800 $). Le contenu qui parle du budget (« ce qu'on fait sous 2 000 $ ») a une demande réelle, mais tout prix sous 2 000 $ reste à Rayane.
+- **Lien avec les ventes** : deux leads de la pub « Solitaire rond 3 ct rose » (M. : 2 000 à 3 000 $ ; P. : moins de 2 000 $) ont un budget sous le prix de la bague montrée (2 800 $). Le contenu qui parle du budget (« ce qu'on fait sous 2 000 $ ») a une demande réelle, mais tout prix sous 2 000 $ reste à Rayane.
 - **Rien de monté ni de programmé** : aucun plan neuf avec une personne en première image ; la bague rose (seule bague publiable) a déjà eu sa première image publiée (N02). Pas de version _APP aujourd'hui.
 
 ## 56. Reprise des publications (soir du 2 déc. 2026)
@@ -1244,7 +1244,7 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - Pas de 21 h : les deux derniers reels d'essai de 21 h n'ont jamais été distribués.
 - **Note** : 8/10 chacun (format A, boucle propre, texte lisible ; point faible : pas de personne). Hypothèse : moins de 65 % de saut, contre 70,7 % pour N02.
 - **Versions _APP** (sans musique) gardées pour Rayane : elles ne sortent en reel normal que si une des 3 versions passe la barre des 72 h, et jamais le même jour qu'elles.
-- **Ce qui débloquerait plus de volume** : l'accord d'Elliott et de William (ou une réponse de Rayane) pour leurs bagues, et les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`.
+- **Ce qui débloquerait plus de volume** : l'accord d’E. et de W. (ou une réponse de Rayane) pour leurs bagues, et les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`.
 
 ## 57. Production du jeudi 3 déc. 2026
 
@@ -1255,7 +1255,7 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **File** : les 3 versions de la bague rose sortent aujourd'hui (R01b à 15 h, R01c à 17 h 10, R01a à 19 h 30), vérifiées dans la file de Supermetrics à 10 h 22. Verdict des 72 h : dimanche 6 déc.
 - **Rien de monté pour le 4 déc.** : aucun plan neuf, et la bague rose sort déjà 3 fois aujourd'hui. Une 4e version le lendemain serait du contenu répétitif (§1, cause 3). La version `_APP` de R01 reste gardée jusqu'au verdict des 72 h.
 - **Veille** : pas faite. Les crédits Firecrawl sont épuisés jusqu'à environ 21 h 55 (heure de Toronto) ; la nuit du 2 au 3 déc. les a utilisés pour la recherche de partenaires.
-- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, ou l'accord d'Elliott et de William pour leurs bagues.
+- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, ou l'accord d’E. et de W. pour leurs bagues.
 
 ## 58. Production du vendredi 4 déc. 2026
 
@@ -1272,7 +1272,7 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - @princessbridediamonds (381 k) : les détails d'une bague personnalisée avec de petites pierres ajoutées par la cliente, 12 s, 5,0 M de vues, 71 200 partages. C'est notre ovale à la pierre verte cachée (C074 à C084) : il faut les faits de Rayane et l'accord du client. Ajouté à `LISTE_A_FILMER.md` (explication 5).
   - @brooker_brothers (108 k) : « J'ai creusé le siège et serti la pierre si bas que la colette touche presque le doigt », 75 s, 3,5 M. Le geste technique expliqué à l'établi : idée pour le contenu du sertisseur (caméra au microscope, brief §8quinquies).
 - **Rien de monté ni de programmé** : aucun plan neuf, et toutes les images publiables ont déjà été publiées (la bague rose 4 fois). Avec la règle du jour, une nouvelle version de ces plans ne serait pas distribuée. Pas de version `_APP` : celle de R01 attend le verdict des 72 h, et R01b est faible (72,4 % de saut).
-- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre »), les faits sur l'ovale à la pierre verte, et l'accord d'Elliott et de William pour leurs bagues.
+- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre »), les faits sur l'ovale à la pierre verte, et l'accord d’E. et de W. pour leurs bagues.
 
 ## 59. Production du samedi 5 déc. 2026
 
@@ -1287,7 +1287,7 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - @victoriasdiamondvault (4 750 abonnés) : « J'adore voir le visage d'un client local quand il voit sa bague », 19 s, 7 000 vues. Petit compte, réaction de client : même format H.
   - @lauren_mackenzie_jewelry (122 k) : avant / après d'un nettoyage de bague, 63 k. Idée gratuite pour plus tard : le nettoyage et le polissage à vie (inclus dans chaque vente) filmé en avant / après, sur la bague d'un client qui donne son accord.
 - **Rien de monté ni de programmé** : aucun plan neuf, et toutes les images publiables ont déjà été publiées. Pas de version `_APP` : celle de R01 attend le verdict des 72 h.
-- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, les faits sur l'ovale à la pierre verte, et l'accord d'Elliott et de William pour leurs bagues (un de ces accords donne un format H, le plus fort de la veille).
+- **Ce qui débloquerait la production** : les plans 0a (« des mains aux tiennes ») et 0b (« sans filtre ») de `LISTE_A_FILMER.md`, les faits sur l'ovale à la pierre verte, et l'accord d’E. et de W. pour leurs bagues (un de ces accords donne un format H, le plus fort de la veille).
 
 ## 60. Production et revue du dimanche 6 déc. 2026
 
