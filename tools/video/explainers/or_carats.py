@@ -21,14 +21,17 @@ SCRIPT = dict(
              els=[dict(type="kicker", text="14K OU 18K ?", y=250, size=34, ls=8)]),
         dict(text="L'or pur, c'est {24=vingt-quatre} carats. Mais il est trop *mou* pour une bague portée tous les jours.",
              shots=[dict(clip="u:N1104619.mov", start=0.0, zoom=1.2, speed=0.8)],
-             els=[dict(type="title", at="@pur", text="24 / 24", y=420, size=150, italic=True, color=GOLD, push=True)]),
+             els=[dict(type="scrim", stops=[[0, "rgba(0,0,0,.72)"], [0.38, "rgba(0,0,0,.5)"], [0.62, "rgba(0,0,0,0)"]]),  # darken the top so the gold title reads
+                  dict(type="title", at="@pur", text="24 / 24", y=420, size=150, italic=True, color=GOLD, push=True)]),
         dict(text="{14=Quatorze} carats, c'est {14=quatorze} parts d'or sur {24=vingt-quatre} : environ {58=cinquante-huit} pour *cent*.",
              shots=[dict(clip="u:N1106388.mov", start=1.0, zoom=1.15, speed=0.8)],
-             els=[dict(type="title", text="14 / 24", y=420, size=150, italic=True, color=GOLD, push=True),
+             els=[dict(type="scrim", stops=[[0, "rgba(0,0,0,.72)"], [0.38, "rgba(0,0,0,.5)"], [0.62, "rgba(0,0,0,0)"]]),  # darken the top so the gold title reads
+                  dict(type="title", text="14 / 24", y=420, size=150, italic=True, color=GOLD, push=True),
                   dict(type="chip", at="@environ", text="≈ 58 % D'OR", y=620, size=38)]),
         dict(text="{18=Dix-huit} carats, c'est {18=dix-huit} sur {24=vingt-quatre} : *trois quarts* d'or.",
              shots=[dict(clip="u:N1109773.mov", start=2.5, zoom=1.15, speed=0.8)],
-             els=[dict(type="title", text="18 / 24", y=420, size=150, italic=True, color=GOLD, push=True),
+             els=[dict(type="scrim", stops=[[0, "rgba(0,0,0,.72)"], [0.38, "rgba(0,0,0,.5)"], [0.62, "rgba(0,0,0,0)"]]),  # darken the top so the gold title reads
+                  dict(type="title", text="18 / 24", y=420, size=150, italic=True, color=GOLD, push=True),
                   dict(type="chip", at="@trois", text="75 % D'OR", y=620, size=38)]),
         dict(text="Le reste, c'est un alliage : il rend l'or plus solide, et il lui donne sa *couleur*. Jaune, blanc ou rose.",
              shots=[dict(clip="u:N1083415.mov", start=0.5, zoom=1.1, speed=0.8, w=1), dict(clip="u:N1080490.mov", start=0.0, zoom=1.15, speed=0.8, w=1)],

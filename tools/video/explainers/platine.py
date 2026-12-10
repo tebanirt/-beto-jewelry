@@ -25,7 +25,8 @@ SCRIPT = dict(
                   dict(type="title", text="1 768 °C", y=420, size=150, italic=True, color=GOLD, push=True)]),
         dict(text="L'or pur, lui, fond vers {1064=mille soixante-quatre} degrés.",
              shots=[dict(clip="u:N1105228.mov", start=0.0, zoom=1.15, speed=0.8)],
-             els=[dict(type="title", text="1 064 °C", y=420, size=150, italic=True, color=GOLD, push=True)]),
+             els=[dict(type="scrim", stops=[[0, "rgba(0,0,0,.72)"], [0.38, "rgba(0,0,0,.5)"], [0.62, "rgba(0,0,0,0)"]]),  # darken the top so the gold title reads
+                  dict(type="title", text="1 064 °C", y=420, size=150, italic=True, color=GOLD, push=True)]),
         dict(text="Le platine est aussi plus *dense* : à taille égale, une bague en platine pèse plus lourd qu'une bague en or.",
              shots=[dict(clip="u:N1079341.mov", start=0.0, zoom=1.15, speed=0.8, w=1), dict(clip="u:N1080295.mov", start=0.0, zoom=1.1, speed=0.8, w=1)]),
         dict(text="Sa fonte demande plus de chaleur, et un équipement *adapté*.",
@@ -36,7 +37,8 @@ SCRIPT = dict(
                   dict(type="chip", at="@trois", text="PLATINE : ~3 SEMAINES", y=410, size=36)]),
         dict(text="Pour la Saint-Valentin en platine, commande avant le {24=vingt-quatre} *janvier*.",
              shots=[dict(clip="u:N1081795.mov", start=0.0, zoom=1.15, speed=0.8)],
-             els=[dict(type="title", at="@avant", text="24 janvier", y=420, size=130, italic=True, color=GOLD, push=True)]),
+             els=[dict(type="scrim", stops=[[0, "rgba(0,0,0,.72)"], [0.38, "rgba(0,0,0,.5)"], [0.62, "rgba(0,0,0,0)"]]),  # darken the top so the gold title reads
+                  dict(type="title", text="24 janvier", y=420, size=130, italic=True, color=GOLD, push=True)]),
         dict(text="Envoie ça à quelqu'un qui hésite entre l'or et le platine. Consultation gratuite avec Rayane, lien en bio.",
              shots=[dict(clip="b1632098", start=0.8, speed=0.7, w=1), dict(clip="u:N1086069.mov", start=0.5, zoom=1.3, speed=0.8, w=1.2)],
              els=[dict(type="scrim", at="@Consultation", stops=[[0, "rgba(0,0,0,0)"], [0.35, "rgba(0,0,0,.12)"], [0.55, "rgba(0,0,0,.5)"], [1, "rgba(0,0,0,.72)"]]),

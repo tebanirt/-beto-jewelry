@@ -104,8 +104,9 @@ def W21_valentin():
     order by 31 January in gold, 24 January in platinum). Never a delivery date, never « guaranteed »."""
     shots = [
         dict(shot=u("N1085654", 0.0, zoom=1.35, fx=["punch"]), beats=4, tr="cut"),     # box, side light
-        dict(shot=u("N1110865", 1.5, zoom=1.25, fx=["kenburns"]), beats=4, tr="cut"),  # prongs
         dict(shot=u("C073", 14.0, zoom=1.5, cx=1080, cy=1800, fx=["kenburns", "glow"]), beats=4, tr="cut"),
+        # CAD under « En platine » : never a finished ring there, or it reads as « this ring is platinum »
+        dict(shot=u("N1081795", 0.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),
         dict(shot=u("N1111077", 0.3, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),   # file through the ring (N1107433 banned)
         dict(shot=u("N1086224", 0.5, zoom=1.35, fx=["kenburns"]), beats=4, tr="cut"),
     ]
