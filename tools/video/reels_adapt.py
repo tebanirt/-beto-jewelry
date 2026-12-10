@@ -65,7 +65,7 @@ def A03_deux():
     de dos, no de toda la familia »). Short opinion, share-bait. No fact, no price."""
     shots = [
         dict(shot=u("N1113049", 1.0, zoom=1.2, fx=["punch"]), beats=3, tr="cut"),
-        dict(shot=u("C073", 2.0, zoom=1.5, cx=1080, cy=1500, fx=["kenburns"]), beats=3, tr="cut"),
+        dict(shot=u("C073", 2.0, zoom=1.5, cx=1080, cy=1850, fx=["kenburns"]), beats=3, tr="cut"),   # ring above the captions
         dict(shot=b(1625121, 0.0, fx=["kenburns"]), beats=3, tr="cut"),
         dict(shot=u("N1085899", 0.0, zoom=1.3, fx=["punch"]), beats=3, tr="cut"),
         dict(shot=u("N1104119", 2.0, zoom=1.15, fx=["kenburns"]), beats=4, tr="cut"),
@@ -87,7 +87,7 @@ def A04_vitrine():
     Facts: FAITS.md (private offices, 3D design in 48 h, ready 2 weeks after approval, 3 in platinum)."""
     shots = [
         dict(shot=b(1625121, 0.2, fx=["punch"]), beats=3, tr="cut"),
-        dict(shot=b(1626012, 0.3, fx=["kenburns", "glow"]), beats=3, tr="cut"),
+        dict(shot=b(1626012, 0.2, slowmo=True, fx=["kenburns", "glow"]), beats=3, tr="cut"),   # < 3.5 s of source (MAXEND)
         dict(shot=u("N1080839", 1.0, zoom=1.15, fx=["kenburns"]), beats=4, tr="cut"),
         dict(shot=b(1632098, 0.8, fx=["kenburns"]), beats=3, tr="cut"),
         dict(shot=u("N1108791", 2.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),
