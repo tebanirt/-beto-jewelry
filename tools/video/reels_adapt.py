@@ -31,8 +31,8 @@ def A01_indice():
         dict(html=pill(["Je veux pas mettre", "de pression…"], top=300), at=0, until=3.2),
         dict(html=cap("mais si cette vidéo<br>est apparue sur <span class='y'>ton fil</span>…", top=1470), at=3.2, until=7.3),
         dict(html=cap("c'est un <span class='y'>signe</span>.", top=1470), at=7.3, until=9.5),
-        dict(html=cap("Envoie-la à la personne<br>qui doit <span class='y'>comprendre le message</span>.", top=1470), at=9.5, until=14.5),
-        dict(html=cap("Bague sur mesure à Montréal.<br>Consultation gratuite : lien en bio.", top=1470), at=14.5, until=19.8),
+        dict(html=cap("Envoie-la à la personne<br>qui doit <span class='y'>comprendre</span><br><span class='y'>le message</span>.", top=1440), at=9.5, until=14.5),
+        dict(html=cap("Sur mesure à Montréal.<br>Consultation gratuite :<br>lien en bio.", top=1440), at=14.5, until=19.8),
     ]
     return dict(name="A01_indice", music="432", shots=shots, texts=texts, end=dict(beats=0, overlay=True, layers={}))
 
