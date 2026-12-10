@@ -20,6 +20,7 @@ Google Drive du compte betojewlz@gmail.com, dossier **« Beto — Banque vidéo 
 | 09 · Montréal | `1Z-VuQzDOgbluvTQAGa0LZ8xGPmZGPJ7P` | Extérieurs filmés par Rayane |
 | 10 · Photos fond neutre | `1WpOrLjjCgL6X1K6Mseerc4P5xc6zQt8L` | Photos pour le site et les carrousels |
 | 11 · Musique Epidemic Sound | `15Kwr43pOktr49rwRXeX4WjoXvs-kmwe1` | Pistes téléchargées par Rayane (forfait Business) ; l'agent les copie dans `music/epidemic/` avec leur tempo |
+| 15 · Rendus professionnels (design 3D) | `1Yr75RuwN40H3MX-6C7fGxpJYDTLMRtmo` | Rendus MatrixGold/KeyShot des designs clients, un sous-dossier par design, catalogue « 00 · Catalogue des rendus » (voir plus bas) |
 | 99 · Déjà utilisé | `1SCs1ccnESFUCFRixpYAR81Kq5llQ0E2_` | Après usage dans un reel (on peut réutiliser un plan, jamais le même montage) |
 
 L'ancien dossier « Frame » (`1w-XwO_5-ELvI2BD7lWnYFFrcDo9zTJsX`, 41 clips de la consultation) reste où il est.
@@ -55,3 +56,19 @@ Le Drive de betojewlz@gmail.com a dépassé son espace : la création d'un Googl
 
 **Au 20 nov. 2026** : « 00 · À trier » contient aussi `Beto-Jewelry_Recu-depot_Ryan.pdf`, un reçu de dépôt client. Ce n'est pas une vidéo : il reste là, signalé à Rayane, pour qu'il le range dans la comptabilité. Les plans de bagues arrivent dans le dossier partagé « Bague vidéo pro » (`1ewW4YxZnK3wXCjxVP_xVHQDkezG_-3Aw`), où ils restent, puisque Rayane y dépose ses fichiers. Ils sont notés ci-dessus. C066, C068 et C069 sont arrivés le 20 nov. au soir. C060 manque encore.
 
+
+## Rendus professionnels (section 15, créée le 10 déc. 2026)
+
+Demande de Rayane (10 déc. 2026) : regrouper les « beaux rendus » qu'il envoie à Lauren sur WhatsApp, et s'en servir dans les vidéos pour montrer le processus (« voici ce qu'on vous montre après 24 à 48 h pour confirmer le design »), le halo caché, les pierres cachées.
+
+- **Où** : « 15 · Rendus professionnels (design 3D) », un sous-dossier par design, nommé `AAAA-MM-JJ · Prénom du client — design`. Fichiers : `AAAA-MM-JJ_15_coupe-métal_design_vue.jpg`.
+- **Catalogue** : la feuille « 00 · Catalogue des rendus », dans le dossier. Elle donne le client, le statut, la date de remise, la source du rendu, quand publier et les mises en garde (gravures, initiales). Les noms des clients restent dans Drive, jamais dans ce dépôt public.
+- **Premier lot** (10 déc. 2026) : 81 rendus, 17 designs, envoyés à Lauren du 13 nov. au 10 déc. Écartés : les certificats IGI (numéro lisible), les photos d'inspiration et les doublons. WhatsApp efface les messages après 30 jours : ce qui était plus ancien n'était plus récupérable.
+- **Qualité** : ce sont des copies WhatsApp (environ 1 000 px). Pour un reel net, Rayane dépose l'export original (KeyShot ou MatrixGold, au moins 2 000 px) dans le sous-dossier du design.
+- **Règles de publication** :
+  - Rien avant la remise, ni avant la demande en mariage quand c'est une surprise (§10, projets vitrines).
+  - La bague entière avec son histoire : seulement avec l'accord écrit du client. Sinon, des détails seulement (une macro du halo caché, d'une pierre cachée).
+  - Jamais une gravure personnelle (date, initiales) sans accord.
+  - À l'écran, un rendu est toujours identifié « Design 3D », jamais présenté comme une photo de la vraie bague (`docs/design-brief.md` §6). Rayane doit encore confirmer si certains rendus ont été retouchés par une IA : le catalogue les signale.
+- **Usage prévu en vidéo** : le format « Ton design 3D en 48 h » : la promesse, puis le rendu (dessus, profil, trois-quarts), une macro du halo caché ou de la pierre cachée avec une phrase qui l'explique, puis la vraie bague au plateau tournant (« Design 3D », puis « La bague »), et l'appel à la consultation gratuite.
+- **Nouveaux rendus** : chaque rendu envoyé au client est aussi déposé dans ce dossier, ou dans « 00 · À trier » ; l'agent vidéo le classe et met le catalogue à jour.
