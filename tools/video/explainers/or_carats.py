@@ -1,0 +1,44 @@
+# Explainer court (~28 s) : 14 carats ou 18 carats, le chiffre en une phrase.
+# Faits : l'or pur = 24 carats ; 14 carats = 14 parts d'or sur 24 (environ 58 %) ; 18 carats = 18 sur 24 (75 %) ;
+# l'or pur est trop mou pour une bague portée tous les jours ; le reste est un alliage qui le rend plus solide et
+# lui donne sa couleur (jaune, blanc, rose). Sources : Wikipédia « Carat (pureté) » ; GIA, « Gold » (gia.edu).
+# Chez Beto : 14k et 18k (brief §6). Aucune opinion sur « le meilleur ».
+# Plans jamais publiés (banque_plans, 10 déc. 2026) : établi (sciage, lime, ponçage) et CAD. Aucune bague sur un doigt.
+# Voix : Pocket TTS « estelle » (Kyutai ; voix CML-TTS, CC BY 4.0 : crédit dans la description).
+
+GOLD = "#d8b46a"
+
+SCRIPT = dict(
+    name="X_or_carats_v1",
+    voice="pocket:estelle",
+    music="228", music_vol=0.24,
+    gap=0.2, tail=2.6,
+    cap_words=3, cap_chars=18,
+    style=dict(capY=1240, capFont="Bodoni", capWeight=600, capSize=64),
+    lines=[
+        dict(text="{14=Quatorze} carats, {18=dix-huit} carats… Le chiffre te dit combien d'*or* il y a vraiment.",
+             shots=[dict(clip="u:N1104227.mov", start=0.0, zoom=1.2, speed=0.8)],
+             els=[dict(type="kicker", text="14K OU 18K ?", y=250, size=34, ls=8)]),
+        dict(text="L'or pur, c'est {24=vingt-quatre} carats. Mais il est trop *mou* pour une bague portée tous les jours.",
+             shots=[dict(clip="u:N1104619.mov", start=0.0, zoom=1.2, speed=0.8)],
+             els=[dict(type="title", at="@pur", text="24 / 24", y=420, size=150, italic=True, color=GOLD, push=True)]),
+        dict(text="{14=Quatorze} carats, c'est {14=quatorze} parts d'or sur {24=vingt-quatre} : environ {58=cinquante-huit} pour *cent*.",
+             shots=[dict(clip="u:N1104967.mov", start=0.0, zoom=1.15, speed=0.8)],
+             els=[dict(type="title", text="14 / 24", y=420, size=150, italic=True, color=GOLD, push=True),
+                  dict(type="chip", at="@environ", text="≈ 58 % D'OR", y=620, size=38)]),
+        dict(text="{18=Dix-huit} carats, c'est {18=dix-huit} sur {24=vingt-quatre} : *trois quarts* d'or.",
+             shots=[dict(clip="u:N1107900.mov", start=0.0, zoom=1.15, speed=0.8)],
+             els=[dict(type="title", text="18 / 24", y=420, size=150, italic=True, color=GOLD, push=True),
+                  dict(type="chip", at="@trois", text="75 % D'OR", y=620, size=38)]),
+        dict(text="Le reste, c'est un alliage : il rend l'or plus solide, et il lui donne sa *couleur*. Jaune, blanc ou rose.",
+             shots=[dict(clip="u:N1083415.mov", start=0.5, zoom=1.1, speed=0.8, w=1), dict(clip="u:N1080490.mov", start=0.0, zoom=1.15, speed=0.8, w=1)],
+             els=[dict(type="chip", at="@Jaune", text="JAUNE · BLANC · ROSE", y=330, size=36)]),
+        dict(text="Chez {Beto=Béto} Jewelry, ta bague est faite en {14=quatorze} ou en {18=dix-huit} carats : on choisit ensemble, avec Rayane.",
+             shots=[dict(clip="u:N1111430.mov", start=1.0, zoom=1.15, speed=0.8)]),
+        dict(text="Enregistre-la pour ne plus mélanger les deux. Et pour ta bague sur mesure : consultation gratuite avec Rayane, lien en bio.",
+             shots=[dict(clip="b1632098", start=0.8, speed=0.7, w=1), dict(clip="u:N1086069.mov", start=0.5, zoom=1.3, speed=0.8, w=1.2)],
+             els=[dict(type="scrim", at="@consultation", stops=[[0, "rgba(0,0,0,0)"], [0.35, "rgba(0,0,0,.12)"], [0.55, "rgba(0,0,0,.5)"], [1, "rgba(0,0,0,.72)"]]),
+                  dict(type="endcard", at="@consultation", text="Consultation gratuite", cta="Lien en bio", sub="Beto Jewelry · Montréal", y=1000, w=860, capTo=800)]),
+    ],
+)
+SCRIPT["global"] = [dict(type="grain", vig=0.5, amt=0.04), dict(type="frame")]

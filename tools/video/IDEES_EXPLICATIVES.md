@@ -296,13 +296,14 @@ Bilan des plans : F1622602, F1623343, F1624169 (bague d'essai à l'auriculaire d
 ### 6. Adaptation « Le test ultime » (EN, 2,8 M vues, 49 k partages)
 - **Avant de monter** : lire la transcription (Influencers.club, 20 crédits) et noter l'accroche mot pour mot dans `BANQUE_FORMATS.md` §4. Si c'est un test de pierre (buée, loupe), le refaire seulement avec un fait sourcé (GIA) et nos plans.
 
-### 7. Nettoie ta bague comme un bijoutier (Estelle, court ; idée 7 du 10 déc., à rendre)
+### 7. Nettoie ta bague comme un bijoutier (Estelle, court ; monté : `explainers/nettoyage.py`)
 
-### 8. 14 carats ou 18 carats (Estelle, court ; idée 9 du 10 déc., à rendre)
+### 8. 14 carats ou 18 carats (Estelle, court ; monté : `explainers/or_carats.py`)
 
-### 9. 1 768 degrés : pourquoi le platine prend une semaine de plus (Estelle, court ; idée 10 du 10 déc., à rendre)
+### 9. 1 768 degrés : le platine (Estelle, court ; monté : `explainers/platine.py`)
+- On ne dit pas que la température explique le délai : les faits côte à côte (fonte, densité, 2 semaines en or, 3 en platine, 24 janvier pour la Saint-Valentin).
 
-### 10. Noël est passé ? La Saint-Valentin, non (reel sans voix, pour le 12 déc.)
+### 10. Noël est passé ? La Saint-Valentin, non (reel sans voix, monté : `W21_valentin`, 12 déc. à 17 h 10)
 - **Accroche** : « Trop tard pour Noël ? » puis « Pas pour la Saint-Valentin. »
 - **Fait** : commander avant le 31 janvier (or) ou le 24 janvier (platine) (FAITS.md, brief §6). Jamais une date de livraison, jamais « garanti ».
 - **Plans** : peu utilisés (`banque_plans`, `deja_publie` le plus bas) : N1110865, N1107433, N1085654.
