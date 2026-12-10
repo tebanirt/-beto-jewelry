@@ -274,3 +274,35 @@ Rayane, 10 déc. 2026 : « J'aimerais 10 idées et vidéos par jour, tester et g
 - **Sources** : [Wikipédia, Platine](https://fr.wikipedia.org/wiki/Platine) ; [Wikipédia, Or](https://fr.wikipedia.org/wiki/Or).
 - **Plans** : N1104119 (atelier), N1113049 (polissage), N1086069 (écrin). **À filmer** : une fonte (sans client reconnaissable ; pas une vidéo de suivi client).
 - **Durée** : 25 s. **Style** : compteur « 1 064 °C » qui monte à « 1 768 °C ».
+
+## 11 déc. 2026 (10 essais du jour)
+
+Bilan des plans : F1622602, F1623343, F1624169 (bague d'essai à l'auriculaire de la cliente), F1625425 (bague au bout du gant) et F1631410 (pierres posées sur les doigts) sont bannis (`footage_rules.BANNED`) ; F1617419 seulement jusqu'à 1,4 s. Quatre nouvelles pistes Mixkit (225, 228, 485, 783) pour ne plus répéter les mêmes quatre musiques.
+
+### 1. « Les diamants de labo, c'est du faux » (reel sans voix, monté : `reels_wave21.py` `W21_mythe_labo`)
+- Format gagnant du mythe démonté (W06 : 165 vues, 55,4 % de saut). Faits : FAITS.md, Science (GIA). Fin sans jugement naturel contre laboratoire.
+
+### 2. Ce qui vient avec ta bague (reel sans voix, monté : `W21_inclus`)
+- Liste de 4 inclusions (FAITS.md) + « enregistre-la pour comparer » : vise les enregistrements.
+
+### 3. Nos clients, sur Google (reel sans voix, monté : `W21_avis`)
+- Rayane en première image, 4 avis mot pour mot (FAITS.md). Format de T01, le seul à avoir passé la barre des 72 h en novembre.
+
+### 4. La veine de l'amour (reel sans voix, monté : `W21_veine`)
+- Légende démontée (FAITS.md) + « envoie ça à quelqu'un qui y croyait » : vise les envois. Aucune bague sur un doigt.
+
+### 5. Variante de l'indice, vue de celle qui reçoit (déjà monté : `A06_indice_recu`, 11 déc. à 15 h)
+
+### 6. Adaptation « Le test ultime » (EN, 2,8 M vues, 49 k partages)
+- **Avant de monter** : lire la transcription (Influencers.club, 20 crédits) et noter l'accroche mot pour mot dans `BANQUE_FORMATS.md` §4. Si c'est un test de pierre (buée, loupe), le refaire seulement avec un fait sourcé (GIA) et nos plans.
+
+### 7. Nettoie ta bague comme un bijoutier (Estelle, court ; idée 7 du 10 déc., à rendre)
+
+### 8. 14 carats ou 18 carats (Estelle, court ; idée 9 du 10 déc., à rendre)
+
+### 9. 1 768 degrés : pourquoi le platine prend une semaine de plus (Estelle, court ; idée 10 du 10 déc., à rendre)
+
+### 10. Noël est passé ? La Saint-Valentin, non (reel sans voix, pour le 12 déc.)
+- **Accroche** : « Trop tard pour Noël ? » puis « Pas pour la Saint-Valentin. »
+- **Fait** : commander avant le 31 janvier (or) ou le 24 janvier (platine) (FAITS.md, brief §6). Jamais une date de livraison, jamais « garanti ».
+- **Plans** : peu utilisés (`banque_plans`, `deja_publie` le plus bas) : N1110865, N1107433, N1085654.

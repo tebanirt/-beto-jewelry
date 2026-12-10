@@ -12,6 +12,10 @@ BANNED = {
     "b1631850", "b1630568", "b1628298", "b1619751",
     # added 10 Dec 2026 after a frame-by-frame check: strip on the hand (b1618094), sizer on a finger (b1631226, b1631638)
     "b1618094", "b1631226", "b1631638",
+    # added 10 Dec 2026 (zoomed frame check): the trial ring is passed onto the client's pinky
+    "b1622602", "b1623343", "b1624169",
+    # ring held at the tip of a black-glove finger (b1625425); loose stones laid on the client's fingers (b1631410)
+    "b1625425", "b1631410",
     # laptop screen = a competitor's product page (brilliantearth.com « Secret Garden », « Choose this setting ») with
     # Rayane's personal browser tabs: never presented as our 3D design (found 12 Nov 2026). Use the real CAD instead.
     "b1626602", "b1627599",
@@ -32,7 +36,8 @@ BANNED = {
 MAXEND = {
     "b1626012": 3.5,   # loose stones with tweezers: laptop from ~3 s, Brilliant Earth page readable from ~4.5 s
     "b1620314": 1.1,   # Rayane talking (face sharp); from ~1.2 s he lays the diamond strip on the client's hand
-    "b1619438": 0.9,   # Rayane shows the strip; from ~1 s it lies on the client's fingers
+    "b1619438": 0.9,
+    "b1617419": 1.4,   # wide shot of Rayane and a client; from ~1.5 s he hands the stone strip to her hand   # Rayane shows the strip; from ~1 s it lies on the client's fingers
 }
 
 
