@@ -59,22 +59,22 @@ def W21_inclus():
 
 def W21_avis():
     """Verbatim Google reviews (FAITS.md, never reworded), Rayane in the first image: the format of T01, the only
-    one that passed the 72 h bar in November. b1617419 only up to 1.4 s (after that a strip goes to her hand)."""
+    one that passed the 72 h bar in November. b1617419 only up to 1.4 s (after that a strip goes to her hand).
+    Five shots (3 + four of 4 beats): the first cut (six 3-beat shots) froze from 10 s in the transition chain."""
     shots = [
         dict(shot=b(1617419, 0.0, slowmo=True, fx=["punch"]), beats=3, tr="cut"),      # Rayane and a client (< 1.4 s of source)
-        dict(shot=b(1632098, 1.0, fx=["kenburns"]), beats=3, tr="cut"),                # Rayane's hands, rings
-        dict(shot=u("N1086864", 0.0, zoom=1.3, fx=["kenburns", "glow"]), beats=3, tr="cut"),   # box, square stone
-        dict(shot=u("C072", 18.0, zoom=1.5, cx=1080, cy=1800, fx=["kenburns"]), beats=3, tr="cut"),
-        dict(shot=u("N1080490", 0.3, zoom=1.15, fx=["punch"]), beats=3, tr="cut"),      # CAD, prong head
-        dict(shot=u("N1113049", 3.0, zoom=1.2, fx=["kenburns"]), beats=3, tr="cut"),    # polishing
+        dict(shot=b(1632098, 1.0, fx=["kenburns"]), beats=4, tr="cut"),                # Rayane's hands, rings
+        dict(shot=u("N1086864", 0.0, zoom=1.3, fx=["kenburns", "glow"]), beats=4, tr="cut"),   # box, square stone
+        dict(shot=u("C072", 7.0, zoom=1.5, cx=1080, cy=1800, fx=["kenburns"]), beats=4, tr="cut"),
+        dict(shot=u("N1113049", 3.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),    # polishing
     ]
     texts = [
         dict(html=pill(["Nos clients,", "sur Google :"], top=300), at=0, until=3),
-        dict(html=cap("«&nbsp;Vous êtes vraiment<br><span class='y'>à l'écoute</span>.&nbsp;»", top=1440), at=3, until=6),
-        dict(html=cap("«&nbsp;C'est <span class='y'>exactement</span><br>ce que je souhaitais.&nbsp;»", top=1440), at=6, until=9),
-        dict(html=cap("«&nbsp;Au-dessus<br>de mes <span class='y'>attentes</span>.&nbsp;»", top=1440), at=9, until=12),
-        dict(html=cap("«&nbsp;Le résultat est<br><span class='y'>parfait</span>&nbsp;!&nbsp;»", top=1440), at=12, until=15),
-        dict(html=cap("Ta bague, ton histoire.<br>Consultation gratuite :<br>lien en bio.", top=1440), at=15, until=18),
+        dict(html=cap("«&nbsp;Vous êtes vraiment<br><span class='y'>à l'écoute</span>.&nbsp;»", top=1440), at=3, until=6.5),
+        dict(html=cap("«&nbsp;C'est <span class='y'>exactement</span><br>ce que je souhaitais.&nbsp;»", top=1440), at=6.5, until=10),
+        dict(html=cap("«&nbsp;Au-dessus<br>de mes <span class='y'>attentes</span>.&nbsp;»", top=1440), at=10, until=13),
+        dict(html=cap("«&nbsp;Le résultat est<br><span class='y'>parfait</span>&nbsp;!&nbsp;»", top=1440), at=13, until=16),
+        dict(html=cap("Ta bague, ton histoire.<br>Consultation gratuite :<br>lien en bio.", top=1440), at=16, until=19),
     ]
     return dict(name="W21_avis", music="783", shots=shots, texts=texts, end=dict(beats=0, overlay=True, layers={}))
 

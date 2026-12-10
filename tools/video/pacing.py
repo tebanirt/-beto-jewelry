@@ -98,4 +98,11 @@ def fit_start(sh, path):
     use = sh["dur"] * sh.get("speed", 1.0) * (0.5 if sh.get("slowmo") else 1.0) + 0.3
     if sh["start"] + use > total:
         sh["start"] = round(max(0.0, total - use), 3)
+    # Still longer than the whole clip: slow it down so it fills its slot. A shot shorter than its slot ends early,
+    # and the transition chain then drops every later shot and freezes the last frame (found 10 Dec 2026, W21_avis:
+    # a 2.0 s clip given a 4.2 s slot).
+    if use > total:
+        f = max(0.05, (total - 0.35) / (use - 0.3))
+        sh["speed"] = round(sh.get("speed", 1.0) * f, 4)
+        print(f"  fit: {sh['clip']} is {total:.2f}s for a {sh['dur']:.2f}s slot, played at x{sh['speed']:.2f}", flush=True)
     return sh
