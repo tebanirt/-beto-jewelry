@@ -6,11 +6,12 @@ Règles :
 - Chaque fait a sa source. Rien d'inventé sur l'histoire. Une légende se dit « on raconte que ».
 - Une affirmation d'une marque (ex. Tiffany qui se dit « la première ») se dit « selon Tiffany ».
 - Jamais de jugement entre diamant naturel et diamant de laboratoire.
-- La voix est une voix IA tant que Rayane n'a pas choisi la sienne. Elle ne parle jamais au nom de Rayane : « avec Rayane », jamais « avec moi ».
+- La voix est une voix de synthèse. Elle ne parle jamais au nom de Rayane : « avec Rayane », jamais « avec moi ».
 - Fin fixe : « Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane », sur un plan de consultation (F1631850, F1619438 ou F1620314).
 - Plans : codes de la table Supabase `banque_plans` (exclu = faux, les moins publiés d'abord).
 - Moteur : `tools/video/explainer.py`, un script par vidéo dans `tools/video/explainers/`.
-- Rien n'est publié tant que Rayane n'a pas validé les 2 exemples du 8 déc. (anneau européen, monture cathédrale) et choisi la voix.
+- **Voix choisie le 10 déc. 2026 : Estelle** (`--voice pocket:estelle`). Les 2 exemples (anneau européen, cathédrale) sont validés par Rayane. Les explicatives en voix Estelle sont publiées par Rayane dans l'app, avec l'étiquette IA d'Instagram (`REGLES_CONTENU.md` §0).
+- Durées à varier : court (20 à 30 s), moyen (35 à 45 s), long (60 à 90 s).
 
 ---
 

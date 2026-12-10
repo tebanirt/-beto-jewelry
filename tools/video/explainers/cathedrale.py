@@ -3,11 +3,12 @@
 # Frank Darling) ; l'architecture gothique s'étend du 12e au 16e siècle ; les arches montent de l'anneau et
 # encadrent la pierre centrale. Aucune date d'apparition de la bague n'est affirmée (non documentée).
 # Images : CC0 et domaine public (Wikimedia, voir stock/wm/CREDITS.tsv).
-# Le plan de la bague cathédrale n'existe pas encore : ESPACE RÉSERVÉ identifié comme tel (design-brief §6).
+# Bague montrée : solitaire cathédrale à tête florale de Beto (C072 de face, C073 de dos ; vraie pièce, fiche CRM du 4 nov.).
+# Voix : Pocket TTS « estelle » (Kyutai, code MIT ; voix CML-TTS, CC BY 4.0 : crédit dans la description), choisie par Rayane le 10 déc.
 
 SCRIPT = dict(
-    name="X_cathedrale_v1",
-    voice="kokoro:ff_siwis",
+    name="X_cathedrale_v3",
+    voice="pocket:estelle",
     music="399", music_vol=0.26,
     gap=0.22, tail=2.6,
     cap_words=3, cap_chars=18,
@@ -24,9 +25,9 @@ SCRIPT = dict(
                     dict(clip="img:Albi-cathedral-gothic-vault-geometry.jpg", fx=["kenburns_out"], w=1)],
              els=[{"type": "year", "from": 1100, "to": 1500, "y": 420, "size": 150}]),
         dict(text="Les bijoutiers ont repris l'idée : deux arches qui montent de l'anneau jusqu'au *diamant*.",
-             shots=[dict(clip="img:placeholder_cathedrale.png")]),
+             shots=[dict(clip="u:C073.mov", start=1.0, zoom=1.25, cx=1080, cy=1690)]),
         dict(text="Ta pierre est plus *haute*, bien encadrée, et elle attrape la lumière.",
-             shots=[dict(clip="img:placeholder_cathedrale.png")]),
+             shots=[dict(clip="u:C072.mov", start=2.0, zoom=1.3, cx=1080, cy=1850)]),
         dict(text="Chez nous, chaque arche est dessinée en {3D=trois D} sur ordinateur, puis finie à la main, à l'établi.",
              shots=[dict(clip="u:N1080839.mov", start=0.5, w=1), dict(clip="u:N1104119.mov", start=1.0, w=1)]),
         dict(text="Partage ça avec quelqu'un qui a l'œil pour le *vintage*.",
