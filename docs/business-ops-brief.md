@@ -234,6 +234,14 @@ Prochaines briques (en attente que Rayane connecte les outils sur claude.ai, je 
 - Bird (envoi WhatsApp/SMS) → canal de notification proactive.
 - Une fois ces deux connectés : une routine programmée (ex. quotidienne) qui vérifie performance pub + pipeline CRM, et envoie un résumé "table ronde" proactif par WhatsApp.
 
+**⛔ Toutes les pubs Facebook de Beto arrêtées (Rayane, 11 déc. 2026 : « arrête toutes les campagnes de publicité Facebook Ads de mon côté »)** : cette décision passe avant tout le bloc « Relance des pubs Meta pour Noël » plus bas.
+- La campagne Noël, la seule encore active, a été mise en pause le 11 déc. vers 16 h 35, à sa demande. Bilan depuis le 23 nov. : environ 745 $ et 20 leads, mais 1 seule consultation tenue.
+- La tâche « Pubs Meta : compte rendu toutes les 2 h » est désactivée (pas supprimée).
+- **Nouvelle répartition** : l'argent de pub va d'abord aux annonces Facebook Marketplace de Lauren (bouton « Booster l'annonce » dans Marketplace ; montants fixés par Rayane). Rayane se concentre sur les vidéos organiques. Un reel organique gagnant peut être boosté (voir §10, « Booster un gagnant »).
+- Aucun agent ne relance ni ne propose de relancer une campagne du compte de Beto ; seul un ordre explicite de Rayane les remet en marche.
+- Zapier Professional ne servait qu'à transférer les leads de ces pubs : Rayane peut l'annuler. L'agent n'a pas accès à cet abonnement.
+- Décision complète dans la table `decisions` (11 déc. 2026).
+
 **Relance des pubs Meta pour Noël (Rayane, 22 nov. 2026 : « je veux seulement commencer avec 40 $ par jour pour toutes les vidéos… après 2-3 jours, si on a eu des rencontres ou des ventes… on peut double down »)** :
 - La campagne « BETO | NOËL 2026 | CONSULTATIONS | V1 » (52569201493379) : objectif Prospects, formulaire qualifié qui mène au Calendly, 40 $/jour, du 23 nov. au 11 déc.
 - **« Go » donné par Rayane le 22 nov. 2026** (« je te donne le go aussi pour lancer les pubs dès lundi ») : campagne activée, départ le lundi 23 nov., avec 5 pubs : Rayane en ville dès 2 000 $ (V8 de Benny corrigée), marquise 2 ct à 2 600 $, collection de 4 bagues, sous le sapin, avis Google.
