@@ -15,7 +15,7 @@ SCRIPT = dict(
     style=dict(capY=1240, capFont="Bodoni", capWeight=600, capSize=64),
     lines=[
         dict(text="Tu veux faire ta demande en *cachette* ? Trois règles avant d'acheter la bague.",
-             shots=[dict(clip="u:N1086738.mov", start=0.0, zoom=1.2, speed=0.8, w=1), dict(clip="u:N1085654.mov", start=0.0, zoom=1.2, speed=0.8, w=1)],
+             shots=[dict(clip="b1656836", start=0.0, zoom=1.15, speed=0.7, w=1), dict(clip="u:N1085654.mov", start=0.0, zoom=1.2, speed=0.8, w=1)],
              els=[dict(type="kicker", text="EN CACHETTE", y=250, size=34, ls=8)]),
         dict(text="Un : regarde ses bijoux. Elle porte de l'or jaune tous les jours ? N'*improvise* pas en blanc.",
              shots=[dict(clip="u:C068.mov", start=5.5, zoom=1.15, cx=1000, cy=1960, speed=0.8)],

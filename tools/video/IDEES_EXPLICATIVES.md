@@ -307,3 +307,38 @@ Bilan des plans : F1622602, F1623343, F1624169 (bague d'essai à l'auriculaire d
 - **Accroche** : « Trop tard pour Noël ? » puis « Pas pour la Saint-Valentin. »
 - **Fait** : commander avant le 31 janvier (or) ou le 24 janvier (platine) (FAITS.md, brief §6). Jamais une date de livraison, jamais « garanti ».
 - **Plans** : peu utilisés (`banque_plans`, `deja_publie` le plus bas) : N1110865, N1107433, N1085654.
+
+## 11 déc. 2026 (suite : règle « 5 concepts par jour, en français puis en anglais »)
+
+Chaque concept a un bloc `EN` dans son script (`explainer.py --lang en`, voix Jane) ; la version anglaise sort le lendemain.
+
+### 11. Simple ou travaillée ? (débat, Estelle ; monté : `explainers/debat_simple.py`, 12 déc. 18 h 15)
+- Question fermée « 1 ou 2 ? ». Révélation : le « solitaire tout simple » cache un halo et une petite pierre verte. 9 sur 10 modifient ou dessinent leur bague (The Knot 2026).
+
+### 12. 61 % de labo aux États-Unis (actualité ; monté : `explainers/labo_61.py`, 12 déc. 22 h 15)
+- The Knot 2026, jamais « au Canada » (aucun chiffre officiel). Fin : « labo ou naturel ? c'est toi qui choisis ».
+
+### 13. L'or jaune est revenu (actualité ; monté : `explainers/or_jaune.py`, 13 déc. 17 h 10)
+- 39 %, hausse de 140 % en cinq ans (The Knot 2026). « Team jaune ou team blanc ? »
+
+### 14. 3 règles avant d'acheter sa bague en cachette (adaptation ES 712 k ; monté : `explainers/en_cachette.py`, 13 déc. 18 h 15)
+- Même sujet que A02 (texte seul, 10 déc.) : test texte contre voix.
+
+### 15. Rond ou ovale ? (comparatif ; monté : `explainers/rond_ovale.py`, 13 déc. 22 h 15)
+- Rond 26 %, ovale 25 % (The Knot 2026).
+
+### 16. 10 bagues, 2 bijouteries (actualité ; monté : `explainers/dix_bagues.py`, 14 déc. 17 h 10)
+- La moyenne avant de choisir, aux États-Unis (The Knot 2026) ; 64 % achètent en magasin. Chez Beto : pas de vitrine, ta bague dessinée en 3D.
+
+### 17. Team blanc ou team couleur ? (débat ; monté : `explainers/blanc_couleur.py`, 14 déc. 18 h 15)
+- 83 % de diamants blancs (The Knot 2026) ; couleurs offertes en labo : rose, jaune, bleu, vert, champagne. Montré sur la bague rose (3 ct, or jaune 14k).
+
+### 18. La bague de Diana venait d'un catalogue (adaptation ES 2,7 M ; monté : `explainers/diana.py`, 14 déc. 22 h 15)
+- 1981, catalogue d'un joaillier de Londres (jamais nommé), saphir ovale de 12 ct et 14 diamants ; 2010, Kate. Sources : The Knot, Hello! (2022), Town & Country. Pendant sa description : plans neutres, jamais une bague de Beto présentée comme la sienne.
+
+### Idées pour les jours suivants (à vérifier avant de monter)
+- « Labo ou moissanite ? » : la moissanite et le saphir sont les pierres de centre autres que le diamant les plus choisies (The Knot 2026). Expliquer la différence (sources GIA), sans jugement.
+- « L'inscription au laser » : les diamants de laboratoire certifiés portent une inscription sur leur rondiste (à sourcer : IGI, GIA).
+- « Solitaire : 38 % » : pourquoi le solitaire reste le premier style (The Knot 2026), puis « simple ne veut pas dire ordinaire ».
+- « Combien de temps pour faire une bague ? » : 48 h pour le 3D, environ 2 semaines de fabrication (3 en platine), l'atelier étape par étape.
+- « Hot take » d'une conseillère en bagues (vidéo EN de 760 k vues, transcription à lire avant d'adapter).

@@ -35,6 +35,12 @@ Verdicts : **gagnant** (à refaire en variantes), **prometteur** (mieux que la m
 | **Échéance de saison** (« Trop tard pour Noël ? Pas pour la Saint-Valentin. ») (`W21_valentin`) | 20 s | — | en test (12 déc., 17 h 10) | Juste après la date limite de Noël (11 déc.). |
 | **Explicative Estelle, court : astuce pratique** (nettoyage, GIA) | ~30 s | — | programmé le 12 déc. 21 h | Publiée par l'outil, « Voix générée par IA » dans la description. |
 | **Explicative Estelle, court : chiffres** (14k ou 18k ; platine 1 768 °C) | ~30 s | — | rendu le 10 déc. | Grands chiffres en Bodoni, plans d'établi jamais publiés. |
+| **Les A du 10 déc.** (texte seul : débat « décision à deux », « pourquoi pas de vitrine », indice, sapin, en cachette) | 10 à 15 s | 108 vues, 68,3 % de saut (A03, débat) | débat et « pourquoi » : à reprendre ; indice et sapin : 1er échec | 0 partage, 0 commentaire sur les 5. L'appel à l'action en ouverture (A01, A05) fait sauter : 76 à 84 %. |
+| **Jumeau anglais, voix Jane** (même montage, `--lang en`) | comme le français | — | en test (dès le 12 déc. 15 h) | Règle du 11 déc. : chaque concept en français, puis en anglais le lendemain. Mesure la langue à concept égal. |
+| **Débat à 2 choix, voix Estelle** (« Simple ou travaillée ? 1 ou 2 », « Team blanc ou team couleur ? ») | 34 à 40 s | — | en test (12 et 14 déc.) | Question fermée + chiffre sourcé (The Knot 2026) ; vise les commentaires. |
+| **Actualité chiffrée, voix Estelle** (61 % de labo aux États-Unis ; or jaune 39 % ; 10 bagues et 2 bijouteries) | 25 à 38 s | — | en test (12 au 14 déc.) | Le chiffre géant en première image, la source à l'écran (« THE KNOT 2026 »), une question à la fin. |
+| **Adaptation ES, voix Estelle** (« 3 règles avant d'acheter sa bague en cachette » ; « la bague de Diana venait d'un catalogue ») | 38 à 42 s | — | en test (13 et 14 déc.) | D'après 712 k et 2,7 M de vues (ES). En cachette : même sujet que A02 (texte) : test texte contre voix. |
+| **Comparatif, voix Estelle, court** (« Rond ou ovale ? ») | ~25 s | — | en test (13 déc.) | Les 2 formes en tête aux États-Unis (26 % et 25 %). |
 
 ## 3. Sources pour s'améliorer (une leçon par jour dans `lecons`, domaine `video`)
 
@@ -59,8 +65,8 @@ Veille du 10 déc. 2026 (TikTok, 6 derniers mois, les plus aimées). Vues et par
 | EN | 789 k | 64 k | 12 s | « Envoie ça à quelqu'un qui a besoin de l'indice » | `A01_indice` | monté le 10 déc. |
 | EN | 674 k | 42 k | 69 s | « Combien de bagues ? Toi : une. Les bijoutiers : six. Une a été inventée pour écouler des diamants russes » | `explainers/six_bagues.py` | monté le 10 déc. |
 | EN | 760 k | 1 k | 75 s | « Hot take » d'une conseillère en bagues | À lire (transcription) avant d'adapter | à lire |
-| ES | 2,7 M | 10 k | 56 s | « La bague de Lady Di… » refaite en or jaune | « La bague la plus célèbre du monde venait d'un catalogue » : histoire sourcée, puis « ta bague n'est dans aucun catalogue » | idée (Estelle, moyen) |
+| ES | 2,7 M | 10 k | 56 s | « La bague de Lady Di… » refaite en or jaune | « La bague la plus célèbre du monde venait d'un catalogue » : histoire sourcée, puis « ta bague n'est dans aucun catalogue » | monté le 11 déc. (`diana.py`, 14 déc.) |
 | ES | 822 k | 23 k | 9 s | « Je veux pas mettre de pression, mais le temps file… si cette vidéo t'est apparue, tu sais quoi faire » | `A01_indice` | monté le 10 déc. |
 | ES | 820 k | 4 k | 6 min | « La bague, c'est une décision à deux, pas de toute la famille » | Opinion franche, courte (20 s), texte ou Estelle | idée |
 | ES | 731 k | 25 k | 46 s | Une marque qui ne permet qu'une seule bague de fiançailles par vie | À vérifier ; jamais la marque à l'écran | à vérifier |
-| ES | 712 k | 6 k | 29 s | « Règle d'or : si elle a déjà choisi la couleur d'or, n'improvise pas » | « 3 règles avant d'acheter sa bague en cachette » | idée |
+| ES | 712 k | 6 k | 29 s | « Règle d'or : si elle a déjà choisi la couleur d'or, n'improvise pas » | « 3 règles avant d'acheter sa bague en cachette » | monté le 11 déc. (`en_cachette.py`, 13 déc.) |
