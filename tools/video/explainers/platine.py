@@ -46,3 +46,22 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.5, amt=0.04), dict(type="frame")]
+
+# English twin (Rayane, 11 Dec. 2026). python explainer.py <this> --lang en
+EN = dict(
+    name="X_platinum_en_v1",
+    texts=[
+        "{1768=One thousand seven hundred sixty-eight} degrees. That's the temperature at which *platinum* melts.",
+        "Pure gold melts at around {1064=one thousand sixty-four} degrees.",
+        "Platinum is also *denser*: at the same size, a platinum ring weighs more than a gold one.",
+        "Casting it takes more heat, and the *right* equipment.",
+        "At {Beto=Bay-toe} Jewelry, allow about two weeks in gold, and *three* in platinum, after your design is approved.",
+        "For Valentine's Day in platinum, order by *January* {24=twenty-fourth}.",
+        "Send this to someone torn between gold and platinum. Free consultation with Rayane, link in bio.",
+    ],
+    swap={"LE PLATINE": "PLATINUM", "1 768 °C": "1,768 °C", "1 064 °C": "1,064 °C",
+          "OR : ~2 SEMAINES": "GOLD: ~2 WEEKS", "@deux": "@two",
+          "PLATINE : ~3 SEMAINES": "PLATINUM: ~3 WEEKS", "@trois": "@three",
+          "24 janvier": "January 24", "@Consultation": "@Free",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)

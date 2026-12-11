@@ -99,3 +99,15 @@ Montage final du contrat avec Observa Media (dossier Drive « Edit », V1 à V8 
 - **Version B** (`Beto_Pub_Fetes_V8B_Jobby_*`) : même correction, mais avec la marquise 4 ct de Jobby qui tourne (C056, de 4,55 à 5,7 s, étalonnage sur la luminosité seulement pour garder la couleur de la pierre). Rayane, 22 nov. : « tu peux utiliser » nos gros plans de bagues dans ces pubs. A et B sont à tester l'une contre l'autre.
 - **Ajouté** : « Consultation gratuite » sous le logo, de 23,4 s à la fin ; son monté à environ −15 LUFS (crête −0,9 dB).
 - **À ne pas utiliser** : V3, V4 et V5, qui contiennent des photos de banque d'images (couples en bijouterie, bagues d'autres marques).
+
+## Marché des bagues de fiançailles, États-Unis (source : The Knot, Real Weddings Study 2026, plus de 10 000 couples des États-Unis mariés en 2025 ; résumé par Rapaport, 19 févr. 2026, lu le 11 déc. 2026)
+Toujours dire « aux États-Unis » et « selon The Knot ». Aucun chiffre canadien officiel trouvé (recherche du 11 déc. 2026) : ne jamais dire « 60 % au Canada ».
+- 61 % des bagues de fiançailles ont une pierre centrale de laboratoire (hausse de 239 % depuis 2020). En 2024, la barre des 50 % avait été passée pour la première fois.
+- 40 % des couples disent qu'il était important que leur pierre soit de laboratoire.
+- Pierre de laboratoire : 2 ct en moyenne, l'ovale en tête. Pierre naturelle : 1,6 ct en moyenne, le rond en tête. Moyenne de toutes les bagues : 1,9 ct (1,7 ct en 2024).
+- Formes : rond 26 %, ovale 25 % ; émeraude, princesse, poire et marquise : 8 % chacune.
+- Solitaire : 38 %. Diamant blanc : 83 %. Pierres de centre autres que le diamant les plus choisies : moissanite et saphir.
+- Or jaune : 39 % (hausse de 140 % en cinq ans) ; l'or blanc continue de baisser.
+- Près de 90 % des couples ont modifié ou dessiné leur bague sur mesure.
+- Plus de la moitié trouvent important de magasiner en personne ; 2 bijouteries et 10 bagues vues en moyenne ; 64 % ont acheté en magasin, environ un tiers en ligne.
+- Les prix moyens américains (en dollars US) ne se disent pas dans nos vidéos : ce ne sont pas nos prix.

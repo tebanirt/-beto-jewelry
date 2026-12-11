@@ -39,3 +39,22 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.5, amt=0.04), dict(type="frame")]
+
+# English twin (Rayane, 11 Dec. 2026). python explainer.py <this> --lang en
+EN = dict(
+    name="X_cleaning_en_v1",
+    texts=[
+        "Your ring doesn't sparkle like it used to? It's not the *stone*.",
+        "Every time you touch it, your fingers leave a little *oil* on the diamond.",
+        "The {GIA=G, I, A} recommends, once a week: water with *mild* soap, then a soft toothbrush.",
+        "Never bleach or anything *abrasive*: it damages the metal.",
+        "At Beto Jewelry, cleaning and polishing are included, *for life*.",
+        "Send this to someone who's never cleaned their ring. And for your own custom ring: free consultation with Rayane, link in bio.",
+    ],
+    swap={"NETTOYER SA BAGUE": "HOW TO CLEAN YOUR RING",
+          "1. EAU + SAVON DOUX": "1. WATER + MILD SOAP", "@savon": "@soap",
+          "2. BROSSE SOUPLE": "2. SOFT BRUSH", "@brosse": "@toothbrush",
+          "3. JAMAIS DE JAVEL": "3. NEVER BLEACH", "@Jamais": "@Never",
+          "à vie": "for life", "@vie": "@life",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)

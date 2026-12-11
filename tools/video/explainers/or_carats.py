@@ -45,3 +45,22 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.5, amt=0.04), dict(type="frame")]
+
+# English twin (Rayane, 11 Dec. 2026). python explainer.py <this> --lang en
+EN = dict(
+    name="X_gold_karats_en_v1",
+    texts=[
+        "{14=Fourteen} karat, {18=eighteen} karat… The number tells you how much *gold* is really in it.",
+        "Pure gold is {24=twenty-four} karat. But it's too *soft* for a ring you wear every day.",
+        "{14=Fourteen} karat means {14=fourteen} parts gold out of {24=twenty-four}: about {58=fifty-eight} *percent*.",
+        "{18=Eighteen} karat is {18=eighteen} out of {24=twenty-four}: *three quarters* gold.",
+        "The rest is an alloy: it makes the gold stronger, and gives it its *color*. Yellow, white or rose.",
+        "At {Beto=Bay-toe} Jewelry, your ring is made in {14=fourteen} or {18=eighteen} karat: we choose together, with Rayane.",
+        "Save this so you never mix them up again. And for your custom ring: free consultation with Rayane, link in bio.",
+    ],
+    swap={"14K OU 18K ?": "14K OR 18K?", "@pur": "@Pure",
+          "≈ 58 % D'OR": "≈ 58% GOLD", "@environ": "@about",
+          "75 % D'OR": "75% GOLD", "@trois": "@three",
+          "JAUNE · BLANC · ROSE": "YELLOW · WHITE · ROSE", "@Jaune": "@Yellow",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)

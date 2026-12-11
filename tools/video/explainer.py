@@ -115,13 +115,15 @@ def tts_batch(voice, texts):
             "    sf.write(p,np.concatenate(a),24000); print('ok',p,flush=True)\n")
         py = f"{TTS}/kvenv/bin/python"
     elif eng == "pocket":
-        # Pocket TTS (Kyutai, code MIT); built-in French voices come from CML-TTS (CC BY 4.0): credit them
-        v = arg or "estelle"
+        # Pocket TTS (Kyutai, code MIT). 'pocket:<voice>[@<language>]', language french by default.
+        # estelle (fr) = Kyutai's own recording, CC0; jane (en) = VCTK p339, CC BY 4.0: credit it in the caption.
+        v, _, lang = (arg or "estelle").partition("@")
+        lang = lang or "french"
         code = (
             "import json,torch,soundfile as sf\n"
             "from pocket_tts import TTSModel\n"
             "torch.set_num_threads(int(__import__('os').environ.get('TTS_THREADS','4')))\n"
-            "m=TTSModel.load_model(language='french')\n"
+            f"m=TTSModel.load_model(language={lang!r})\n"
             f"st=m.get_state_for_audio_prompt({v!r})\n"
             f"jobs=json.load(open({jobs!r}))\n"
             "for t,p in jobs:\n"
@@ -152,13 +154,20 @@ from faster_whisper import WhisperModel
 m = WhisperModel("small", device="cpu", compute_type="int8")
 res = {}
 for f in json.load(open(sys.argv[1])):
-    segs, _ = m.transcribe(f, language="fr", beam_size=5, word_timestamps=True, vad_filter=False)
+    segs, _ = m.transcribe(f, language=sys.argv[3], beam_size=5, word_timestamps=True, vad_filter=False)
     res[f] = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
 json.dump(res, open(sys.argv[2], "w"), ensure_ascii=False)
 """
 
 
-def whisper_words(paths):
+def voice_lang(voice):
+    """whisper language code for a voice spec."""
+    if "@english" in voice or voice.startswith("kokoro:a") or voice.startswith("kokoro:b"):
+        return "en"
+    return "fr"
+
+
+def whisper_words(paths, lang="fr"):
     cache = {}
     todo = []
     for p in paths:
@@ -171,7 +180,7 @@ def whisper_words(paths):
         jin, jout = f"{VCACHE}/wq_{os.getpid()}.json", f"{VCACHE}/wr_{os.getpid()}.json"
         json.dump(todo, open(jin, "w"))
         env = dict(os.environ, HF_HUB_DISABLE_XET="1")
-        r = subprocess.run([f"{TTS}/kvenv/bin/python", "-c", WHISPER_CODE, jin, jout], capture_output=True, text=True, env=env)
+        r = subprocess.run([f"{TTS}/kvenv/bin/python", "-c", WHISPER_CODE, jin, jout, lang], capture_output=True, text=True, env=env)
         if r.returncode != 0:
             print(r.stderr[-3000:]); raise SystemExit("whisper failed")
         res = json.load(open(jout))
@@ -214,7 +223,7 @@ def voice_lines(voice, lines, max_tries=3, tol=0.12):
         max_tries = max(max_tries, 6)  # a Pocket take costs about 2 s: draw more of them
     best = {}  # line -> (error, path): the clearest take wins, not the last one drawn
     for attempt in range(max_tries + 1):
-        words = whisper_words(paths)
+        words = whisper_words(paths, voice_lang(voice))
         bad = []
         for i, (t, w) in enumerate(zip(texts, words)):
             refw = t.split()
@@ -238,7 +247,7 @@ def voice_lines(voice, lines, max_tries=3, tol=0.12):
     if still:
         print("WARN unclear lines:", still)
     trimmed = [trim_wav(p) for p in paths]
-    return trimmed, whisper_words(trimmed)
+    return trimmed, whisper_words(trimmed, voice_lang(voice))
 
 
 # ---------------- timing ----------------
@@ -429,9 +438,44 @@ def build(script, voice=None, out_dir=None, preview=False):
     return out, total
 
 
-def load_script(path):
+EN_VOICE = "pocket:jane@english"  # closest catalog voice to Estelle (pitch ~207 Hz vs 229 Hz), North American, CC BY 4.0
+
+
+def _swap(v, table):
+    if isinstance(v, str):
+        return table.get(v, v)
+    if isinstance(v, list):
+        return [_swap(x, table) for x in v]
+    if isinstance(v, dict):
+        return {k: _swap(x, table) for k, x in v.items()}
+    return v
+
+
+def english(script, en):
+    """English twin of a French script (Rayane, 11 Dec. 2026: every French video also goes out in English).
+    en = dict(name=..., texts=[one per line], swap={French element string or '@mot': English}, voice=optional).
+    Shots and timing stay the same; only the voice, captions and on-screen text change."""
+    import copy
+    sc = copy.deepcopy(script)
+    assert len(en["texts"]) == len(sc["lines"]), "EN texts must match the French lines one for one"
+    sc["name"] = en["name"]; sc["voice"] = en.get("voice", EN_VOICE)
+    table = en.get("swap", {})
+    for line, t in zip(sc["lines"], en["texts"]):
+        line["text"] = t
+        if "els" in line:
+            line["els"] = _swap(line["els"], table)
+    if "global" in sc:
+        sc["global"] = _swap(sc["global"], table)
+    return sc
+
+
+def load_script(path, lang="fr"):
     spec = importlib.util.spec_from_file_location("expl_script", path)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    if lang == "en":
+        if not hasattr(m, "EN"):
+            raise SystemExit(f"{path}: no EN block (texts + swap) for the English twin")
+        return english(m.SCRIPT, m.EN)
     return m.SCRIPT
 
 
@@ -439,8 +483,9 @@ if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("script"); ap.add_argument("--voice"); ap.add_argument("--out"); ap.add_argument("--name")
+    ap.add_argument("--lang", default="fr", choices=["fr", "en"])
     a = ap.parse_args()
-    sc = load_script(a.script)
+    sc = load_script(a.script, a.lang)
     if a.name:
         sc = dict(sc, name=a.name)
     build(sc, voice=a.voice, out_dir=a.out)

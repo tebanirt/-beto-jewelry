@@ -52,3 +52,24 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.55, amt=0.05), dict(type="frame")]
+
+# English twin (Rayane, 11 Dec. 2026). python explainer.py <this> --lang en
+EN = dict(
+    name="X_five_dates_en_v1",
+    texts=[
+        "The engagement ring, in *five* dates. The last one is you.",
+        "{1477=Fourteen seventy-seven}. Maximilian of Austria gets engaged to Mary of Burgundy, and gives her a ring set with *diamonds*.",
+        "It's the oldest diamond engagement ring with a written record. Legend even says the stones formed an *M*, for Mary.",
+        "{1886=Eighteen eighty-six}. Tiffany introduces a six-prong solitaire that lifts the stone above the band. More *light*.",
+        "{1947=Nineteen forty-seven}. A copywriter, Frances Gerety, writes four words for De Beers: a diamond is *forever*.",
+        "{1953=Nineteen fifty-three}. The {GIA=G I A} creates the color scale, from D to Z. At last, two stones compare with the same *letters*.",
+        "Today. Natural or lab-grown diamond, *you* choose. And your ring can be designed for one person only.",
+        "At {Beto=Bay-toe}, we design it in {3D=three D} with you, then it's finished by hand at the bench.",
+        "Save this video for the day you *propose*.",
+        "If you want a custom ring, stop waiting: book your free consultation with Rayane today.",
+    ],
+    swap={"L'HISTOIRE DE TA BAGUE": "THE STORY OF YOUR RING",
+          "« A DIAMOND IS FOREVER »": "“A DIAMOND IS FOREVER”", "@quatre": "@four",
+          "Aujourd'hui": "Today",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)

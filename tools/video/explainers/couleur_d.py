@@ -46,3 +46,24 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.45, amt=0.035), dict(type="frame")]
+
+# English twin (Rayane, 11 Dec. 2026). python explainer.py <this> --lang en
+EN = dict(
+    name="X_color_d_en_v1",
+    texts=[
+        "For a diamond, the best color isn't *A*. It's *D*.",
+        "Before the {1950s=nineteen fifties}, everyone graded their own way: A, {AA=double A}, {AAA=triple A}…",
+        "A real *headache* when comparing two stones.",
+        "In {1953=nineteen fifty-three}, the {GIA=G, I, A} created a new scale: from *D* to *Z*.",
+        "Why D? According to the {GIA=G, I, A}, to start from *scratch*, with no link to the old grades.",
+        "D to F: *colorless*. G to J: near colorless. Further down, the stone turns yellowish.",
+        "At {Beto=Bay-toe}, our lab-grown diamonds are *E* color, with an {IGI=I, G, I} certificate from one carat.",
+        "Send this to someone who still thinks A is the *best*.",
+        "If you want a custom ring, stop waiting: book your free consultation with Rayane today.",
+    ],
+    swap={"LA COULEUR D'UN DIAMANT": "DIAMOND COLOR", "@C'est": "@It's", "@façon": "@way",
+          "D · E · F : INCOLORE": "D · E · F: COLORLESS", "@incolore": "@colorless",
+          "G À J : PRESQUE INCOLORE": "G TO J: NEAR COLORLESS", "@presque": "@near",
+          "E · VVS2 · CERTIFICAT IGI": "E · VVS2 · IGI CERTIFIED", "@couleur": "@color",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)

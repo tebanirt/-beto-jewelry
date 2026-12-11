@@ -40,3 +40,21 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.55, amt=0.05)]
+
+# English twin (Rayane, 11 Dec. 2026: every French video also goes out in English). python explainer.py <this> --lang en
+CTA_EN = "If you want a custom ring, stop waiting: book your free consultation with Rayane today."
+EN = dict(
+    name="X_cathedral_en_v1",
+    texts=[
+        "Your great-grandmother had more *style* than your favorite singer.",
+        "Look at the *cathedral* setting: its name comes straight from Gothic cathedrals.",
+        "From the {12th=twelfth} to the {16th=sixteenth} century, Europe built *arches* reaching for the sky.",
+        "Jewelers borrowed the idea: two arches rising from the band up to the *diamond*.",
+        "Your stone sits *higher*, nicely framed, and it catches the light.",
+        "Here, every arch is designed in {3D=three D} on the computer, then finished by hand at the bench.",
+        "Share this with someone who has an eye for *vintage*.",
+        CTA_EN,
+    ],
+    swap={"LA MONTURE CATHÉDRALE": "THE CATHEDRAL SETTING", "@monture": "@setting",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)

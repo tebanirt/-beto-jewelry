@@ -72,3 +72,34 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.45, amt=0.035), dict(type="frame")]
+
+# English twin (Rayane, 11 Dec. 2026). python explainer.py <this> --lang en
+EN = dict(
+    name="X_six_rings_en_v1",
+    texts=[
+        "How many rings should your partner buy you? You'd say one. Jewelers count *six*.",
+        "And one of them was launched to move *small* diamonds.",
+        "One: the promise ring. Two: the engagement ring. Three: the wedding bands, one for each of you.",
+        "Four: the push present, after a birth. Five: the eternity ring. Six: the three-stone ring, past, present, future.",
+        "Your wallet just left the *chat*.",
+        "Who made these rings feel essential? Largely, a diamond company's *advertising*.",
+        "According to the {BBC=B B C}, just before World War Two, barely one engagement ring in ten had a diamond. By the end of the century: *eight* in ten.",
+        "The two months' salary rule? An ad too, in the {1980s=nineteen eighties}.",
+        "And the eternity ring? According to journalist Edward Jay Epstein, De Beers launched it in the {1960s=sixties} to sell small *Soviet* diamonds.",
+        "Their slogan to husbands: “She married you for richer or poorer. Let her know how it's *going*.”",
+        "Send this to the boyfriend who just started *saving*.",
+        "At {Beto=Bay-toe}, the one that really counts is the one we design for *her*, with you.",
+        "If you want a custom ring, stop waiting: book your free consultation with Rayane today.",
+    ],
+    swap={"COMBIEN DE BAGUES ?": "HOW MANY RINGS?",
+          "1 · PROMESSE": "1 · PROMISE", "@promesse": "@promise",
+          "2 · FIANÇAILLES": "2 · ENGAGEMENT", "@fiançailles": "@engagement",
+          "3 · ALLIANCES": "3 · WEDDING BANDS", "@alliances": "@wedding",
+          "4 · NAISSANCE": "4 · PUSH PRESENT", "@naissance": "@push",
+          "5 · ÉTERNITÉ": "5 · ETERNITY", "@d'éternité": "@eternity",
+          "6 · TROIS PIERRES": "6 · THREE-STONE", "@pierres": "@three-stone",
+          "AVANT 1940 : 1 SUR 10": "BEFORE 1940: 1 IN 10", "@peine": "@barely",
+          "FIN DU SIÈCLE : 8 SUR 10": "BY 2000: 8 IN 10", "@huit": "@eight",
+          "« 2 MOIS DE SALAIRE » = UNE PUB": "“2 MONTHS' SALARY” = AN AD", "@pub": "@ad",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)

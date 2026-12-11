@@ -42,3 +42,21 @@ SCRIPT = dict(
     ],
 )
 SCRIPT["global"] = [dict(type="grain", vig=0.5, amt=0.04), dict(type="frame")]
+
+# English twin (Rayane, 11 Dec. 2026). python explainer.py <this> --lang en
+EN = dict(
+    name="X_six_prongs_en_v1",
+    texts=[
+        "Why do so many rings have *six* prongs?",
+        "In {1886=eighteen eighty-six}, Tiffany introduced a six-prong solitaire that *lifts* the diamond above the band.",
+        "Before that, the stone was often surrounded by metal. Lifted up, it lets in more *light*.",
+        "Six prongs hold it at more points. Four show a little more stone. Your *call*.",
+        "This one: a pink lab-grown diamond of {3=three} carats, on six prongs, custom made in Montreal.",
+        "If you want a custom ring, stop waiting: book your free consultation with Rayane today.",
+    ],
+    swap={"LES SIX GRIFFES": "THE SIX PRONGS",
+          "6 GRIFFES : PLUS DE MAINTIEN": "6 PRONGS: MORE GRIP", "@Six": "@Six",
+          "4 GRIFFES : PLUS DE PIERRE": "4 PRONGS: MORE STONE", "@Quatre": "@Four",
+          "@Celle": "@This", "@carats": "@carats",
+          "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
+)
