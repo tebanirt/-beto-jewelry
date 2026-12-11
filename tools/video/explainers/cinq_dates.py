@@ -2,7 +2,7 @@
 # Faits (IDEES_EXPLICATIVES.md, 8 au 10 déc. 2026) :
 # - 1477 : Maximilien d'Autriche se fiance à Marie de Bourgogne et lui offre une bague sertie de diamants ; plus ancienne
 #   bague de fiançailles en diamant avec une trace écrite (GIA, Sotheby's). Le « M » est une histoire racontée (Skyjems).
-# - 1886 : Tiffany présente un solitaire à 6 griffes qui lève la pierre (press.tiffany.com).
+# - 1886 : un joaillier de New York présente un solitaire à 6 griffes qui lève la pierre (press.tiffany.com).
 # - 1947 : Frances Gerety (N.W. Ayer) écrit « A diamond is forever » pour De Beers (Sotheby's, Wikipédia, WARC).
 # - 1953 : le GIA lance l'échelle de couleur D à Z (GIA).
 # - Aujourd'hui : naturel ou laboratoire, sans jugement ; chaque bague de Beto est dessinée pour une seule personne (FAITS.md).
@@ -27,10 +27,10 @@ SCRIPT = dict(
              els=[dict(type="title", text="1477", y=420, size=170, italic=True, color="#d8b46a", push=True)]),
         dict(text="C'est la plus ancienne bague de fiançailles en diamant dont on a une trace écrite. On raconte même que les pierres dessinaient un *M*, pour Marie.",
              shots=[dict(clip="u:N1085654.mov", start=0.0, zoom=1.3, speed=0.6, w=1), dict(clip="u:N1086069.mov", start=0.0, zoom=1.3, speed=0.7, w=1)]),
-        dict(text="{1886=Mille huit cent quatre-vingt-six}. Tiffany présente un solitaire à six griffes qui lève la pierre au-dessus de l'anneau. Plus de *lumière*.",
+        dict(text="{1886=Mille huit cent quatre-vingt-six}. Un joaillier de New York présente un solitaire à six griffes qui lève la pierre au-dessus de l'anneau. Plus de *lumière*.",
              shots=[dict(clip=C72, start=0.0, zoom=1.6, cx=1080, cy=1950, speed=0.8, w=1), dict(clip="u:C073.mov", start=1.0, zoom=1.25, cx=1080, cy=1690, speed=0.8, w=1)],
              els=[dict(type="title", text="1886", y=420, size=170, italic=True, color="#d8b46a", push=True)]),
-        dict(text="{1947=Mille neuf cent quarante-sept}. Une rédactrice, Frances Gerety, écrit quatre mots pour De Beers : un diamant est *éternel*.",
+        dict(text="{1947=Mille neuf cent quarante-sept}. Une rédactrice, Frances Gerety, écrit quatre mots pour l'industrie du diamant : un diamant est *éternel*.",
              shots=[dict(clip="b1620766", start=0.0, speed=0.5, w=1), dict(clip="b1621163", start=0.0, speed=0.5, w=1), dict(clip="b1625121", start=0.0, speed=0.6, w=1)],
              els=[dict(type="title", text="1947", y=420, size=170, italic=True, color="#d8b46a", push=True),
                   dict(type="chip", at="@quatre", text="« A DIAMOND IS FOREVER »", y=620, size=38)]),
@@ -60,8 +60,8 @@ EN = dict(
         "The engagement ring, in *five* dates. The last one is you.",
         "{1477=Fourteen seventy-seven}. Maximilian of Austria gets engaged to Mary of Burgundy, and gives her a ring set with *diamonds*.",
         "It's the oldest diamond engagement ring with a written record. Legend even says the stones formed an *M*, for Mary.",
-        "{1886=Eighteen eighty-six}. Tiffany introduces a six-prong solitaire that lifts the stone above the band. More *light*.",
-        "{1947=Nineteen forty-seven}. A copywriter, Frances Gerety, writes four words for De Beers: a diamond is *forever*.",
+        "{1886=Eighteen eighty-six}. A New York jeweler introduces a six-prong solitaire that lifts the stone above the band. More *light*.",
+        "{1947=Nineteen forty-seven}. A copywriter, Frances Gerety, writes four words for the diamond industry: a diamond is *forever*.",
         "{1953=Nineteen fifty-three}. The {GIA=G I A} creates the color scale, from D to Z. At last, two stones compare with the same *letters*.",
         "Today. Natural or lab-grown diamond, *you* choose. And your ring can be designed for one person only.",
         "At {Beto=Bay-toe}, we design it in {3D=three D} with you, then it's finished by hand at the bench.",

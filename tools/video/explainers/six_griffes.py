@@ -1,5 +1,5 @@
 # Explainer court (~30 s) : pourquoi six griffes ? Style « documentaire ».
-# Faits (IDEES_EXPLICATIVES.md, 8 déc. 2026) : en 1886, Tiffany présente un solitaire à 6 griffes qui lève le
+# Faits (IDEES_EXPLICATIVES.md, 8 déc. 2026) : en 1886, un joaillier de New York présente un solitaire à 6 griffes qui lève le
 # diamant au-dessus de l'anneau (press.tiffany.com) ; avant, le serti clos était courant ; lever la pierre laisse
 # entrer plus de lumière ; 6 griffes tiennent par plus de points, 4 montrent un peu plus la pierre.
 # Aucune bague ni logo Tiffany à l'écran : seulement nos pièces.
@@ -21,7 +21,7 @@ SCRIPT = dict(
         dict(text="Pourquoi tant de bagues ont *six* griffes ?",
              shots=[dict(clip=C72, start=0.0, zoom=2.0, cx=1080, cy=1980, speed=0.8)],
              els=[dict(type="kicker", text="LES SIX GRIFFES", y=250, size=34, ls=8)]),
-        dict(text="En {1886=mille huit cent quatre-vingt-six}, Tiffany présente un solitaire à six griffes qui *lève* le diamant au-dessus de l'anneau.",
+        dict(text="En {1886=mille huit cent quatre-vingt-six}, un joaillier de New York présente un solitaire à six griffes qui *lève* le diamant au-dessus de l'anneau.",
              shots=[dict(clip=C73, start=0.5, zoom=1.25, cx=1080, cy=1690, speed=0.8)],
              els=[{"type": "year", "from": 1860, "to": 1886, "y": 420, "size": 150}]),
         dict(text="Avant, la pierre était souvent entourée de métal. Levée, elle laisse entrer plus de *lumière*.",
@@ -48,7 +48,7 @@ EN = dict(
     name="X_six_prongs_en_v1",
     texts=[
         "Why do so many rings have *six* prongs?",
-        "In {1886=eighteen eighty-six}, Tiffany introduced a six-prong solitaire that *lifts* the diamond above the band.",
+        "In {1886=eighteen eighty-six}, a New York jeweler introduced a six-prong solitaire that *lifts* the diamond above the band.",
         "Before that, the stone was often surrounded by metal. Lifted up, it lets in more *light*.",
         "Six prongs hold it at more points. Four show a little more stone. Your *call*.",
         "This one: a pink lab-grown diamond of {3=three} carats, on six prongs, custom made in Montreal.",
