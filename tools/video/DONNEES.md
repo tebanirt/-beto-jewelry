@@ -1383,3 +1383,33 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **N1087307 écarté** : la bague y est enfilée sur un doigt du gant noir (règle de Rayane), même si `banque_plans` la dit « tenue entre les doigts ». Description à corriger.
 - **Nouvelles explicatives (voix Estelle)** : `six_griffes.py` (court, ~30 s : 1886, Tiffany lève la pierre ; montrée sur la bague rose), `couleur_d.py` (moyen, ~38 s : pourquoi D et pas A ; échelle du GIA de 1953 ; « E · VVS2 · certificat IGI »), `cinq_dates.py` (long, ~65 s : 1477, 1886, 1947, 1953, aujourd'hui ; « Garde cette vidéo » pour les enregistrements). Faits tirés de `IDEES_EXPLICATIVES.md` (8 au 10 déc.), avec leurs sources.
 - **Recherche (auto-amélioration)** : selon les résumés des propos d'Adam Mosseri (janvier 2025), les trois signaux de classement sont le temps regardé, les j'aime par portée et les envois par portée ; Instagram favorise le contenu original (2026) ; un reel de plus de 3 minutes n'est pas recommandé aux non-abonnés. Cours gratuits retenus : HubSpot Academy (Social Media Marketing ; Short-Form Video Strategies, 30 min) et Meta Blueprint (cours gratuits). Sources dans `BANQUE_FORMATS.md` §3.
+
+## 66. Compte rendu du jeudi 10 déc. et règle « 100 % automatique, FR + EN » (vendredi 11 déc. 2026, nuit)
+
+- **Demande de Rayane (11 déc.)** : « Je veux tout automatiser à 100 %… à chaque fois que tu postes une vidéo en français, tu postes la même vidéo en anglais… poster 5 vidéos par jour… éducatif… controverse… les news avec le lab et le naturel… à chaque jour… compte rendu… ce qui n'a pas marché après 1, 2, 3 fois, tu l'enlèves ». Règle au §0 de `REGLES_CONTENU.md` (premier point), au §10 du brief et dans la consigne de la tâche « Production quotidienne des reels ».
+- **Compte** : 270 abonnés (+2 depuis le 10 déc.).
+- **Les 5 reels A du 10 déc.** (texte seul, sans voix ; mesurés 3 à 9 h après leur sortie, à relire à 72 h) :
+
+| Reel | Heure (Toronto) | Vues | Saut | Lecture |
+|---|---|---|---|---|
+| A03_deux (« Opinion impopulaire : ta bague, c'est une décision à deux ») | 16 h 06 | 108 | 68,3 % | Meilleur : le débat retient, mais 0 commentaire (la question doit être fermée : « 1 ou 2 ? ») |
+| A04_vitrine (« Pourquoi on n'a pas de vitrine ? ») | 15 h 04 | 87 | 69,1 % | Correct : une question « pourquoi » sur notre façon de faire |
+| A01_indice (« Je veux pas mettre de pression… ») | 17 h 10 | 38 | 83,8 % | Raté : l'indice à envoyer, sans image forte, est sauté |
+| A05_sapin (« Une bague sur mesure sous le sapin ? ») | 18 h 17 | 17 | 76,5 % | Raté : un message commercial en ouverture freine la distribution |
+| A02_cachette (« Tu achètes sa bague en cachette ? ») | 21 h 03 | 11 | 70 % | Trop tôt pour juger (moins de 3 h) |
+
+- **Sous plusieurs angles** :
+  - *Type* : le débat (A03) et l'éducatif (A04) battent l'appel à l'action (A01, A05). Ça confirme le bilan des 70 reels (§65).
+  - *Heure* : 15 h et 16 h ont mieux marché que 17 h, 18 h et 21 h ce jour-là. Un seul jour : à revoir avec plus de données avant de changer les créneaux.
+  - *Durée* : tous courts (moins de 15 s), temps regardé moyen de 2 à 3 s. Le texte seul ne retient pas plus de 3 s.
+  - *Langue* : rien en anglais encore. Premières versions anglaises le 12 déc. (cathédrale à 15 h, couleur D à 16 h 05).
+- **Ce qui ne marche pas, et pourquoi** : 0 partage, 0 enregistrement, 0 commentaire sur les 5. Un texte seul sur fond de bague ne donne aucune raison de partager. Les explicatives d'Estelle (dès le 11 déc. au soir) testent la voix et l'histoire.
+- **5 changements appliqués** :
+  1. Les débats posent une question fermée à 2 choix (« 1 ou 2 ? ») : `debat_simple.py`.
+  2. Une actualité sourcée par jour, avec la date de l'étude à l'écran (« THE KNOT 2026 ») : `labo_61.py`, `or_jaune.py`.
+  3. Le sujet d'A02 (en cachette) revient le 13 déc. en voix d'Estelle (`en_cachette.py`), adapté d'une vidéo espagnole de 712 000 vues : test texte contre voix sur le même sujet.
+  4. Chaque concept sort en français, puis en anglais le lendemain (voix Jane), pour mesurer la langue à concept égal.
+  5. Plus d'ouverture « envoie-la à… » ni de date limite en première image : l'appel à l'action va à la fin.
+- **Voix anglaise** : impossible de cloner Estelle en anglais (poids du clonage de Pocket TTS fermés). Voix choisie dans le catalogue : `jane` (VCTK p339, nord-américaine, environ 207 Hz contre 229 Hz pour Estelle, le ton le plus proche). Whisper a transcrit sans faute les 5 voix candidates. Les voix `expresso` (dont `cosette`) sont exclues : licence non commerciale.
+- **Fait vérifié** : « 60 % au Canada » n'est pas sourcé. Le chiffre vérifié : 61 % des bagues de fiançailles avec une pierre de laboratoire **aux États-Unis** (The Knot, couples mariés en 2025). Détails dans `FAITS.md`.
+- **Programmé (11 au 15 déc.)** : 7 reels le 11 (dont 2 d'Estelle), puis 4 à 6 par jour du 12 au 15 : les 8 jumeaux anglais des explicatives et 5 nouveaux concepts (débat, 61 %, or jaune, en cachette, rond ou ovale) en français, puis en anglais le lendemain.
