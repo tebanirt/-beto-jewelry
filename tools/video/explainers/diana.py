@@ -43,7 +43,7 @@ SCRIPT = dict(
              shots=[dict(clip="u:C056.mov", start=5.0, zoom=1.25, cx=1030, cy=2150, speed=0.8)],
              els=[SCRIM_TOP, dict(type="title", at="@Catalogue", text="Catalogue ou sur mesure ?", y=420, size=96, italic=True, color=GOLD, push=True)]),
         dict(text="Consultation gratuite avec Rayane, à Montréal ou en vidéo : lien en bio.",
-             shots=[dict(clip="b1617419", start=0.0, zoom=1.15, speed=0.8, w=1), dict(clip="u:C041.mov", start=6.0, zoom=1.25, cx=1000, cy=1950, speed=0.8, w=1.2)],
+             shots=[dict(clip="b1617419", start=0.0, zoom=1.15, speed=0.6, w=0.6), dict(clip="u:C041.mov", start=6.0, zoom=1.25, cx=1000, cy=1950, speed=0.8, w=1.6)],
              els=[SCRIM_END, END]),
     ],
 )

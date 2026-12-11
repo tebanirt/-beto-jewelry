@@ -10,7 +10,7 @@
 #   (souvent moins de 0,25 ct) ; slogan « She married you for richer or poorer. Let her know how it's going. »
 #   (Edward Jay Epstein, The Atlantic, févr. 1982 ; The Times, 2009 ; article Wikipédia « Eternity ring »).
 # Plans : écrins (N1085654, N1085899, N1086069, N1086224, N1086738, N1086864), coffret de diamants (F1620766, F1621163),
-# atelier (N1104119, N1104605, N1108791, N1113049), CAD (N1079929, N1080839), bague rose (C072), fin sur la consultation.
+# atelier (N1104119, N1104605, N1111529, N1113049), CAD (N1079929, N1080839), bague rose (C072), fin sur la consultation.
 # Évités : N1087307, N1087984, N1089094 (bague tenue au bout du gant noir).
 # Voix : Pocket TTS « estelle » (Kyutai ; voix CML-TTS, CC BY 4.0 : crédit dans la description).
 
@@ -55,8 +55,8 @@ SCRIPT = dict(
         dict(text="La règle des deux mois de salaire ? Une pub, elle aussi, dans les années {1980=quatre-vingt}.",
              shots=[dict(clip="u:N1080839.mov", start=0.5, zoom=1.15, speed=0.9)],
              els=[dict(type="chip", at="@pub", text="« 2 MOIS DE SALAIRE » = UNE PUB", y=330, size=36)]),
-        dict(text="Et la bague d'éternité ? Selon le journaliste Edward Jay Epstein, De Beers l'a lancée dans les années {1960=soixante}, pour écouler de petits diamants *soviétiques*.",
-             shots=[dict(clip="b1620766", start=0.8, speed=0.55, w=1), dict(clip="u:N1108791.mov", start=1.0, zoom=1.2, w=1)],
+        dict(text="Et la bague d'éternité ? Selon le journaliste Edward Jay Epstein, l'industrie du diamant l'a lancée dans les années {1960=soixante}, pour écouler de petits diamants *soviétiques*.",
+             shots=[dict(clip="b1620766", start=0.8, speed=0.55, w=1), dict(clip="u:N1111529.mov", start=0.0, zoom=1.2, speed=0.8, w=1)],
              els=[{"type": "year", "from": 1940, "to": 1960, "y": 420, "size": 150}]),
         dict(text="Leur slogan aux maris : « Elle t'a épousé dans la richesse comme dans la pauvreté. Montre-lui où tu en *es*. »",
              shots=[dict(clip="u:N1113049.mov", start=3.0, zoom=1.2, w=1), dict(clip="u:N1085654.mov", start=0.5, zoom=1.45, speed=0.6, w=1)]),
@@ -85,7 +85,7 @@ EN = dict(
         "Who made these rings feel essential? Largely, a diamond company's *advertising*.",
         "According to the {BBC=B B C}, just before World War Two, barely one engagement ring in ten had a diamond. By the end of the century: *eight* in ten.",
         "The two months' salary rule? An ad too, in the {1980s=nineteen eighties}.",
-        "And the eternity ring? According to journalist Edward Jay Epstein, De Beers launched it in the {1960s=sixties} to sell small *Soviet* diamonds.",
+        "And the eternity ring? According to journalist Edward Jay Epstein, the diamond industry launched it in the {1960s=sixties} to sell small *Soviet* diamonds.",
         "Their slogan to husbands: “She married you for richer or poorer. Let her know how it's *going*.”",
         "Send this to the boyfriend who just started *saving*.",
         "At {Beto=Bay-toe}, the one that really counts is the one we design for *her*, with you.",

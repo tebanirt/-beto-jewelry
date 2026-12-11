@@ -90,7 +90,7 @@ def A04_vitrine():
         dict(shot=b(1626012, 0.2, slowmo=True, fx=["kenburns", "glow"]), beats=3, tr="cut"),   # < 3.5 s of source (MAXEND)
         dict(shot=u("N1080839", 1.0, zoom=1.15, fx=["kenburns"]), beats=4, tr="cut"),
         dict(shot=b(1632098, 0.8, fx=["kenburns"]), beats=3, tr="cut"),
-        dict(shot=u("N1108791", 2.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),
+        dict(shot=u("N1111529", 0.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),
         dict(shot=u("C072", 6.0, zoom=1.5, cx=1080, cy=1800, fx=["kenburns"]), beats=4, tr="cut"),
     ]
     texts = [
@@ -130,7 +130,7 @@ def A06_indice_recu():
     vidéo… »). Same sources as A01 (TikTok EN 789 k views / 64 k shares, ES 822 k views). No fact, no price."""
     shots = [
         dict(shot=u("N1086738", 0.0, zoom=1.3, fx=["punch"]), beats=4, tr="cut"),
-        dict(shot=u("N1108791", 4.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),
+        dict(shot=u("N1113049", 3.0, zoom=1.2, fx=["kenburns"]), beats=4, tr="cut"),
         dict(shot=b(1621466, 0.3, slowmo=True, fx=["kenburns", "glow"]), beats=3, tr="cut"),
         dict(shot=u("N1085899", 0.0, zoom=1.3, fx=["kenburns"]), beats=3, tr="cut"),
         dict(shot=u("C072", 9.0, zoom=1.5, cx=1080, cy=1750, fx=["kenburns"]), beats=4, tr="cut"),

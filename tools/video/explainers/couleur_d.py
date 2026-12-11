@@ -40,7 +40,7 @@ SCRIPT = dict(
              shots=[dict(clip="u:N1086069.mov", start=0.0, zoom=1.3, speed=0.8)]),
         dict(text="Si tu veux ta bague sur mesure, arrête d'attendre : book ta consultation gratuite dès maintenant avec Rayane.",
              shots=[dict(clip="b1620314", start=0.0, speed=0.8, slowmo=True, w=0.75), dict(clip="b1632098", start=0.8, speed=0.7, w=1),
-                    dict(clip="u:N1108791.mov", start=4.0, zoom=1.2, speed=0.8, w=1.2)],
+                    dict(clip="u:C068.mov", start=5.5, zoom=1.15, cx=1000, cy=1960, speed=0.8, w=1.2)],
              els=[dict(type="scrim", at="@book", stops=[[0, "rgba(0,0,0,0)"], [0.35, "rgba(0,0,0,.12)"], [0.55, "rgba(0,0,0,.5)"], [1, "rgba(0,0,0,.72)"]]),
                   dict(type="endcard", at="@book", text="Consultation gratuite", cta="Lien en bio", sub="Beto Jewelry · Montréal", y=1000, w=860, capTo=800)]),
     ],

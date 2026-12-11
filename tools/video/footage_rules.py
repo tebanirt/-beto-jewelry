@@ -32,6 +32,8 @@ BANNED = {
     "u:N1087307.mov", "u:N1087984.mov", "u:N1089094.mov",
     # added 10 Dec 2026 (zoomed frame check): the band is slid onto a black-glove finger while sanding
     "u:N1107433.mov", "u:N1107900.mov", "u:N1108248.mov", "u:N1109994.mov",
+    # added 11 Dec 2026 (frame check of the English renders): same sanding session, the band sits on a black-glove finger
+    "u:N1108791.mov", "u:N1107658.mov",
 }
 
 # Clips that are fine only at the start (seconds of source).
