@@ -23,7 +23,7 @@ Verdicts : **gagnant** (à refaire en variantes), **prometteur** (mieux que la m
 | « 3 erreurs avant d'acheter ta bague », Rayane en première image | 15 s | 127 vues (EN), 115 (FR) | prometteur | Le format liste marche mieux avec Rayane à l'écran. |
 | Bague seule qui tourne sur fond noir (format A, sans main) | 8 à 12 s | 31 vues | arrêté (6 déc.) | Sans personne, 70 à 98 % de saut. |
 | Explicative avec schémas dessinés | 31 s | 21 vues, 85,7 % de saut | arrêté (29 nov., règle de Rayane) | Les schémas font « maquette ». |
-| **Explicative en voix Estelle, moyen** (anneau européen, cathédrale, couleur D) | 32 à 40 s | — | en test (10 déc.) | Voix choisie par Rayane. Publiée par Rayane, étiquette IA. |
+| **Explicative en voix Estelle, moyen** (anneau européen, cathédrale, couleur D) | 32 à 40 s | — | en test (10 déc.) | Voix choisie par Rayane. Publiée par l'outil depuis le 11 déc., « Voix générée par IA » dans la description. |
 | **Explicative en voix Estelle, court** (six griffes) | ~30 s | — | en test (10 déc.) | |
 | **Explicative en voix Estelle, long** (la bague en cinq dates) | ~65 s | — | en test (10 déc.) | Format « mini-documentaire » ; « garde cette vidéo » pour les enregistrements. |
 | **Adaptation d'une vidéo virale, voix Estelle, long** (« Combien de bagues ton chum doit t'acheter ? ») | ~60 s | — | en test (10 déc.) | D'après 674 k vues et 42 k partages (EN). Liste + retournement + appel au partage. |
@@ -33,7 +33,7 @@ Verdicts : **gagnant** (à refaire en variantes), **prometteur** (mieux que la m
 | **Mythe démonté avec accroche polémique** (« Les diamants de labo, c'est du faux. ») (`W21_mythe_labo`) | 26 s | — | en test (11 déc., 18 h 15) | Fait GIA, fin sans jugement naturel contre laboratoire. |
 | **Fait étonnant + « envoie ça à quelqu'un »** (vena amoris) (`W21_veine`) | 22 s | — | en test (11 déc., 22 h 15) | Vise les envois en message privé. Nouveau créneau tardif (22 h 15). |
 | **Échéance de saison** (« Trop tard pour Noël ? Pas pour la Saint-Valentin. ») (`W21_valentin`) | 20 s | — | en test (12 déc., 17 h 10) | Juste après la date limite de Noël (11 déc.). |
-| **Explicative Estelle, court : astuce pratique** (nettoyage, GIA) | ~30 s | — | rendu le 10 déc. | Publiée par Rayane, étiquette IA. |
+| **Explicative Estelle, court : astuce pratique** (nettoyage, GIA) | ~30 s | — | programmé le 12 déc. 21 h | Publiée par l'outil, « Voix générée par IA » dans la description. |
 | **Explicative Estelle, court : chiffres** (14k ou 18k ; platine 1 768 °C) | ~30 s | — | rendu le 10 déc. | Grands chiffres en Bodoni, plans d'établi jamais publiés. |
 
 ## 3. Sources pour s'améliorer (une leçon par jour dans `lecons`, domaine `video`)
