@@ -9,6 +9,10 @@ Chiffres : TikTok ne donne plus `video.list` aux nouvelles apps (nov. 2026),
 donc les vues se lisent sur le profil public (ScrapeCreators
 tiktok/user-videos, par Firecrawl), pas ici.
 
+Réseau : le fichier monte sur un serveur régional de TikTok (ex.
+open-upload-sg.tiktokapis.com) ; un nouvel hôte refusé par le proxy s'ajoute
+à l'environnement, hôte exact seulement.
+
 Sécurité
 - Le secret de l'app TikTok reste dans Vercel ; ce script ne le voit jamais.
 - Le jeton d'accès (24 h) est demandé au site (/api/tiktok/token) avec un code
