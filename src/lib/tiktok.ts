@@ -14,7 +14,9 @@ import { getSupabaseAdmin } from "@/lib/supabase";
  */
 
 export const TIKTOK_REDIRECT_URI = "https://betojewelry.com/api/tiktok/callback";
-export const TIKTOK_SCOPES = "user.info.basic,video.upload,video.list";
+// Seulement ce que la sandbox donne : `video.list` n'est plus offert aux
+// nouvelles apps TikTok (nov. 2026) et le demander bloque toute la connexion.
+export const TIKTOK_SCOPES = "user.info.basic,video.upload";
 export const TIKTOK_STATE_COOKIE = "beto_tiktok_state";
 
 const AUTHORIZE_URL = "https://www.tiktok.com/v2/auth/authorize/";
