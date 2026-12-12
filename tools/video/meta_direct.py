@@ -135,7 +135,8 @@ def cmd_publish(argv):
 
 
 def cmd_insights(argv):
-    metrics = "views,reach,saved,shares,likes,comments,total_interactions,ig_reels_avg_watch_time"
+    metrics = ("views,reach,saved,shares,likes,comments,total_interactions,ig_reels_avg_watch_time,"
+               "ig_reels_video_view_total_time,reels_skip_rate")
     d = get(f"{argv[0]}/insights", {"metric": metrics})
     if "error" in d:
         die("chiffres illisibles", d)
