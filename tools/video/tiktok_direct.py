@@ -2,9 +2,12 @@
 """Accès direct à TikTok (app « BetoAgent », sandbox) pour le studio vidéo.
 
 Envoie les vidéos en brouillon dans la boîte TikTok de @betojewelry : Rayane
-ouvre la notification, ajoute un son tendance et publie. Lit aussi les
-chiffres des vidéos. Brief §10, « TikTok : sandbox, pas de demande
-d'approbation ».
+ouvre la notification, ajoute un son tendance et publie. Brief §10,
+« TikTok : sandbox, pas de demande d'approbation ».
+
+Chiffres : TikTok ne donne plus `video.list` aux nouvelles apps (nov. 2026),
+donc les vues se lisent sur le profil public (ScrapeCreators
+tiktok/user-videos, par Firecrawl), pas ici.
 
 Sécurité
 - Le secret de l'app TikTok reste dans Vercel ; ce script ne le voit jamais.
@@ -19,7 +22,6 @@ Sécurité
 Usage
   tiktok_direct.py nonce                     crée un code et affiche la requête SQL à lancer
   tiktok_direct.py upload FICHIER.mp4 [...]  envoie chaque vidéo en brouillon (consomme le code)
-  tiktok_direct.py videos [N]                dernières vidéos publiées et leurs chiffres (consomme le code)
   tiktok_direct.py me                        compte connecté (consomme le code)
 
 Chaque commande affiche du JSON sur la sortie standard.
@@ -154,14 +156,6 @@ def cmd_upload(argv):
                      ensure_ascii=False))
 
 
-def cmd_videos(argv):
-    n = int(argv[0]) if argv else 20
-    token, _ = access_token()
-    fields = "id,title,create_time,duration,view_count,like_count,comment_count,share_count,share_url"
-    data = ok_or_die(api_post(f"video/list/?fields={fields}", token, {"max_count": min(n, 20)}), "video.list")
-    print(json.dumps({"ok": True, "videos": data.get("videos", [])}, ensure_ascii=False))
-
-
 def cmd_me(_argv):
     token, meta = access_token()
     data = ok_or_die(api_get("user/info/?fields=open_id,display_name", token), "user.info")
@@ -169,7 +163,7 @@ def cmd_me(_argv):
                       "jeton_valide_jusqua": meta.get("expires_at")}, ensure_ascii=False))
 
 
-COMMANDS = {"nonce": cmd_nonce, "upload": cmd_upload, "videos": cmd_videos, "me": cmd_me}
+COMMANDS = {"nonce": cmd_nonce, "upload": cmd_upload, "me": cmd_me}
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
