@@ -124,7 +124,19 @@ Avant toute publication, vérifier chaque reel :
 - aucune image vide ou figée ;
 - la loudness est autour de −14 LUFS.
 
-## Publier en trial reel (Supermetrics, compte IG 17841453213405228)
+## Publier en trial reel par l'accès direct Meta (`meta_direct.py`, depuis le 12 déc. 2026)
+
+Sans Supermetrics. Le jeton de l'utilisateur système « BetoAgent » est un secret de l'environnement cloud (hôte `graph.facebook.com`), ajouté par le proxy ; `rupload.facebook.com` (envoi des vidéos) est autorisé dans le réseau. Le jeton de la Page est demandé au moment de l'appel et n'est jamais affiché.
+
+1. La veille ou le matin : `python3 meta_direct.py prepare <fichier.mp4> --caption <texte.txt>` crée le conteneur (reel d'essai, passage automatique `SS_PERFORMANCE` ; `--manual` ou `--normal` au besoin) et envoie la vidéo. Le conteneur reste valide **24 h** : noter son numéro dans `social_reels.notes` (`conteneur=<id>`). Comme Meta garde la vidéo, un remplacement du conteneur cloud ne fait rien perdre.
+2. À l'heure prévue : `python3 meta_direct.py publish <conteneur>` ; noter `ig_media_id`, `published_at` et le permalink dans `social_reels`.
+3. Chiffres : `meta_direct.py insights <media>` (vues, portée, sauvegardes, partages, temps moyen regardé) ; liste des reels : `meta_direct.py media 10`.
+4. Commentaires des reels publiés depuis le 11 déc. 2026 : `meta_direct.py comments <media>`, puis `meta_direct.py reply <commentaire> <texte.txt>` selon la règle du brief §10.
+5. Messages privés : `meta_direct.py dms 10`, en lecture seule. Les réponses restent à Rayane.
+
+Testé le 12 déc. 2026 : conteneur d'essai créé et vidéo de 44 Mo envoyée (statut FINISHED, non publiée), chiffres et commentaires lus.
+
+## Publier en trial reel (Supermetrics, ancienne méthode tant que l'abonnement court, compte IG 17841453213405228)
 
 1. `creative_picker` → `action: create_upload_url`, `ds_id: IGI`, `params: {content_type: "video/mp4", filename, size}`.
 2. `./put_upload.sh <fichier.mp4> "<upload_url>"` doit répondre HTTP 200.

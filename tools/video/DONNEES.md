@@ -1413,3 +1413,12 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Voix anglaise** : impossible de cloner Estelle en anglais (poids du clonage de Pocket TTS fermés). Voix choisie dans le catalogue : `jane` (VCTK p339, nord-américaine, environ 207 Hz contre 229 Hz pour Estelle, le ton le plus proche). Whisper a transcrit sans faute les 5 voix candidates. Les voix `expresso` (dont `cosette`) sont exclues : licence non commerciale.
 - **Fait vérifié** : « 60 % au Canada » n'est pas sourcé. Le chiffre vérifié : 61 % des bagues de fiançailles avec une pierre de laboratoire **aux États-Unis** (The Knot, couples mariés en 2025). Détails dans `FAITS.md`.
 - **Programmé (11 au 15 déc.)** : 7 reels le 11 (dont 2 d'Estelle), puis 4 à 6 par jour du 12 au 15 : les 8 jumeaux anglais des explicatives et 5 nouveaux concepts (débat, 61 %, or jaune, en cachette, rond ou ovale) en français, puis en anglais le lendemain.
+
+## 67. Accès direct à Meta en place (samedi 12 déc. 2026, nuit)
+
+- Rayane a créé l'app « Beto Agent » et l'utilisateur système « BetoAgent ». Le jeton sans expiration est un secret de l'environnement cloud, jamais dans ce dépôt.
+- Testé : les reels, les commentaires, les chiffres (vues, portée, temps regardé), les messages privés Instagram et Messenger (lecture), et l'envoi d'une vidéo en reel d'essai (conteneur prêt, non publié).
+- Nouvel outil : `meta_direct.py` (préparer, publier, chiffres, commentaires, messages en lecture). Méthode dans le README.
+- Changement de méthode : les conteneurs se préparent jusqu'à 24 h d'avance, puis se publient à l'heure prévue. Supermetrics reste en parallèle jusqu'à ce que la publication directe ait marché quelques jours ; ensuite, Rayane peut l'annuler.
+- Les 7 reels du 11 déc. sont publiés (vérifiés par l'accès direct) ; `social_reels` est à jour.
+
