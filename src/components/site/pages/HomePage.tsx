@@ -83,6 +83,109 @@ function HeroVideo() {
   );
 }
 
+/**
+ * « À l'atelier » : quatre vrais plans (3D, établi, polissage, écrin).
+ * Rien ne se charge avant que la section approche de l'écran (preload="none"
+ * + affiches légères) ; les vidéos jouent seulement quand elles sont visibles,
+ * jamais avec « moins de mouvement », et un bouton les met toutes en pause
+ * (WCAG 2.2.2). Les vidéos sont muettes et décoratives : la légende dit tout.
+ */
+function AtelierFilm() {
+  const { c } = useSite();
+  const h = c.home;
+  const wrap = useRef<HTMLDivElement>(null);
+  const [userPaused, setUserPaused] = useState(false);
+  const [reduce, setReduce] = useState(false);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+    if (!mq) return;
+    const sync = () => setReduce(mq.matches);
+    sync();
+    mq.addEventListener?.("change", sync);
+    return () => mq.removeEventListener?.("change", sync);
+  }, []);
+
+  useEffect(() => {
+    const el = wrap.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { rootMargin: "120px 0px", threshold: 0.15 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  const playing = visible && !userPaused && !reduce;
+
+  useEffect(() => {
+    const el = wrap.current;
+    if (!el) return;
+    el.querySelectorAll("video").forEach((v) => {
+      v.muted = true;
+      if (playing) v.play().catch(() => {});
+      else v.pause();
+    });
+  }, [playing]);
+
+  return (
+    <section aria-labelledby="atelier" className="bj-gutter bg-beto-ink text-beto-offwhite" style={sectionPad}>
+      <div className="bj-container">
+        <SectionHead eyebrow={h.atelierEyebrow} title={h.atelierTitle} id="atelier" light maxWidth={680}>
+          <p className="mt-6 text-pretty text-beto-stone" style={{ fontSize: 16, lineHeight: 1.75, maxWidth: "34em" }}>
+            <T text={h.atelierBody} />
+          </p>
+        </SectionHead>
+        <div ref={wrap} className="bj-atelier-grid">
+          {h.atelierSteps.map((s, i) => (
+            <figure key={s.src} className="bj-reveal bj-atelier-item" style={{ ["--bj-delay" as string]: `${i * 90}ms` }}>
+              <video
+                muted
+                loop
+                playsInline
+                preload="none"
+                disablePictureInPicture
+                aria-hidden="true"
+                tabIndex={-1}
+                poster={`${s.src}.jpg`}
+                className="absolute inset-0 h-full w-full object-cover"
+              >
+                <source src={`${s.src}.mp4`} type="video/mp4" />
+              </video>
+              <figcaption className="bj-atelier-cap">
+                <span className="bj-serif text-beto-gold-light" style={{ fontSize: 22, lineHeight: 1 }}>
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="text-[13px] uppercase tracking-[.16em] text-beto-offwhite">{s.label}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+        {!reduce && (
+          <div className="mt-7 flex justify-end">
+            <button
+              type="button"
+              className="bj-atelier-toggle"
+              aria-pressed={userPaused}
+              onClick={() => setUserPaused((p) => !p)}
+            >
+              {userPaused ? (
+                <svg aria-hidden="true" width="12" height="12" viewBox="0 0 14 14" fill="currentColor">
+                  <path d="M4 2.2v9.6L11.6 7z" />
+                </svg>
+              ) : (
+                <svg aria-hidden="true" width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <path d="M4.5 2.5v9M9.5 2.5v9" />
+                </svg>
+              )}
+              <span>{userPaused ? h.atelierPlay : h.atelierPause}</span>
+            </button>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
 export default function HomePage() {
   const { c, language } = useSite();
   const h = c.home;
@@ -172,6 +275,9 @@ export default function HomePage() {
           </ol>
         </div>
       </section>
+
+      {/* ─── À l'atelier : vrais plans vidéo ─── */}
+      <AtelierFilm />
 
       {/* ─── Paiement : étapes + financement ─── */}
       <PaymentOptions ctaHref={LINKS.form} ctaLabel={c.common.seePrice} />
