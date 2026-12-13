@@ -4,6 +4,26 @@ Version 1 du 27 nov. 2026, écrite à la demande de Rayane : « fais une étude 
 
 Ce fichier passe avant tout autre réglage de la production quotidienne. `DONNEES.md` garde l'historique et les chiffres. Ici, il n'y a que les règles en vigueur.
 
+## 00. Règle du 13 déc. 2026 : reels d'essai seulement, 1 à 2 par jour, une variable par semaine (passe avant tout le reste de ce fichier)
+
+Rayane, 13 déc. 2026 : « On garde tout sur TryReels jusqu'à qu'on ait des vidéos qui blow up vraiment. Exemple, 600 vues ou plus. Et que tu vérifies que c'est une vidéo assez qualitative et professionnelle qui va bien passer sur mon compte. » Il a aussi dit « Oui » à la ligne 4 du plan de l'étude du 13 déc. (nouveau rythme).
+
+- **Reels d'essai seulement, passage manuel.** `meta_direct.py prepare` utilise `MANUAL` par défaut ; avec Supermetrics, `trial_reel: {graduation_strategy: "MANUAL"}`. Jamais `SS_PERFORMANCE`. Jamais `--normal`, jamais de publication épinglée.
+- **1 à 2 reels par jour**, à 19 h 30 et 21 h (Toronto). Les 5 concepts par jour et les jumeaux anglais du 11 déc. s'arrêtent. L'anglais revient seulement s'il est la variable de la semaine.
+- **Une seule variable par semaine.** Le lundi, choisir une variable (voix de Rayane, voix de synthèse ou sans voix ; type d'accroche ; durée ; première image ; sujet) et la noter dans DONNEES.md. Tout le reste reste pareil pendant la semaine. Le dimanche : conclusion chiffrée (vues médianes, saut, partages, abonnements), puis la variable suivante.
+- **Note de qualité d'au moins 8/10 avant publication** (grille du §2). Sous 8, le reel ne sort pas.
+- **Ce qui est prêt n'est pas perdu** : les reels montés et conformes attendent en réserve (`social_reels.status = 'rendered'`) et sortent au rythme de 2 par jour, les meilleurs d'abord.
+- **Voix** : la vraie voix de Rayane (messages vocaux de 30 s, plan du 13 déc., ligne 3) remplace Estelle dès qu'elle est disponible.
+- **Contrôle de qualité avant le vrai fil** (en plus des 600 vues). Un reel d'essai passe seulement si tout est vrai :
+  1. accroche lisible dès la première image, sans faute ;
+  2. bague nette, bien éclairée, centrée, aucun titre dessus ; aucun plan interdit (footage_rules.py) ;
+  3. chaque texte reste le temps d'être lu (pacing.py) ; sous-titres lisibles sur téléphone ;
+  4. son propre : musique libre de droits, aucune coupure, voix naturelle (une voix de synthèse qui sonne robotique ne passe pas) ;
+  5. tous les faits sont sourcés ; aucun prix, délai ou promesse hors du brief ;
+  6. taux de saut sous 75 % et temps moyen regardé d'au moins 40 % de la durée ;
+  7. le reel ressemble à la marque (luxe moderne, épuré) : Rayane serait fier de le voir en haut de son profil.
+  Le verdict, point par point, va dans le courriel des 600 vues (brief §10). Un reel qui échoue au contrôle reste en reel d'essai, même au-delà de 600 vues, et donne une nouvelle version corrigée.
+
 ## 0. Règle de Rayane du 10 déc. 2026 : publier beaucoup, varié, et s'améliorer chaque jour (passe avant les §2 et §3)
 
 Ses mots : « je te donne le go pour faire des vidéos comme Estelle, comme les deux qu'on a fait sur la cathédrale… on arrête avec on va pas poster ci, ça. Je te donne le go pour poster n'importe quoi tant que ça va pas affecter mon business négativement… à chaque jour tu prends un compte rendu… tu essaies toujours 5 nouvelles choses… je te donne l'ordre de toujours t'auto-améliorer ».

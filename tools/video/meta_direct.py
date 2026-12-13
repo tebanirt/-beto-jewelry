@@ -16,8 +16,8 @@ Sécurité
 
 Usage
   meta_direct.py prepare FICHIER.mp4 --caption FICHIER.txt [--manual] [--normal] [--thumb-offset MS]
-      Crée le conteneur Instagram (reel d'essai par défaut, passage automatique
-      SS_PERFORMANCE) et envoie la vidéo. Le conteneur reste valide 24 h :
+      Crée le conteneur Instagram (reel d'essai, passage MANUEL : règle du
+      13 déc. 2026, rien ne va aux abonnés sans Rayane) et envoie la vidéo. Le conteneur reste valide 24 h :
       on le prépare d'avance, puis on le publie à l'heure prévue.
   meta_direct.py status CONTENEUR
   meta_direct.py publish CONTENEUR        publie et affiche media_id + permalink
@@ -79,14 +79,14 @@ def cmd_prepare(argv):
     if not argv:
         die("fichier manquant")
     path = argv[0]
-    caption, trial, strategy, thumb = "", True, "SS_PERFORMANCE", None
+    caption, trial, strategy, thumb = "", True, "MANUAL", None
     i = 1
     while i < len(argv):
         a = argv[i]
         if a == "--caption":
             caption = open(argv[i + 1], encoding="utf-8").read().strip(); i += 1
         elif a == "--manual":
-            strategy = "MANUAL"
+            strategy = "MANUAL"  # déjà la valeur par défaut
         elif a == "--normal":
             trial = False
         elif a == "--thumb-offset":

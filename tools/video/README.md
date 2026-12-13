@@ -128,7 +128,7 @@ Avant toute publication, vérifier chaque reel :
 
 Sans Supermetrics. Le jeton de l'utilisateur système « BetoAgent » est un secret de l'environnement cloud (hôte `graph.facebook.com`), ajouté par le proxy ; `rupload.facebook.com` (envoi des vidéos) est autorisé dans le réseau. Le jeton de la Page est demandé au moment de l'appel et n'est jamais affiché.
 
-1. La veille ou le matin : `python3 meta_direct.py prepare <fichier.mp4> --caption <texte.txt>` crée le conteneur (reel d'essai, passage automatique `SS_PERFORMANCE` ; `--manual` ou `--normal` au besoin) et envoie la vidéo. Le conteneur reste valide **24 h** : noter son numéro dans `social_reels.notes` (`conteneur=<id>`). Comme Meta garde la vidéo, un remplacement du conteneur cloud ne fait rien perdre.
+1. La veille ou le matin : `python3 meta_direct.py prepare <fichier.mp4> --caption <texte.txt>` crée le conteneur (reel d'essai, passage manuel `MANUAL` par défaut depuis le 13 déc. 2026 ; jamais `--normal` : voir REGLES_CONTENU.md §00) et envoie la vidéo. Le conteneur reste valide **24 h** : noter son numéro dans `social_reels.notes` (`conteneur=<id>`). Comme Meta garde la vidéo, un remplacement du conteneur cloud ne fait rien perdre.
 2. À l'heure prévue : `python3 meta_direct.py publish <conteneur>` ; noter `ig_media_id`, `published_at` et le permalink dans `social_reels`.
 3. Chiffres : `meta_direct.py insights <media>` (vues, portée, sauvegardes, partages, temps moyen regardé) ; liste des reels : `meta_direct.py media 10`.
 4. Commentaires des reels publiés depuis le 11 déc. 2026 : `meta_direct.py comments <media>`, puis `meta_direct.py reply <commentaire> <texte.txt>` selon la règle du brief §10.
@@ -142,9 +142,9 @@ Testé le 12 déc. 2026 : conteneur d'essai créé et vidéo de 44 Mo envoyée (
 2. `./put_upload.sh <fichier.mp4> "<upload_url>"` doit répondre HTTP 200.
 3. `manage_social_media` → `action: publish`, avec :
    - `content_type: VIDEO`, `upload_ref`, `caption` (5 hashtags max) ;
-   - `platform_options: {trial_reel: {graduation_strategy: "SS_PERFORMANCE"}, thumb_offset: 0}` ;
+   - `platform_options: {trial_reel: {graduation_strategy: "MANUAL"}, thumb_offset: 0}` (jamais `SS_PERFORMANCE`, règle du 13 déc. 2026) ;
    - `publish_at` et `timezone: America/Toronto`.
-   Espacer les publications d'au moins 60 minutes, et en faire 3 à 5 par jour au maximum.
+   Espacer les publications d'au moins 60 minutes, et en faire 2 par jour au maximum (règle du 13 déc. 2026).
 4. Noter chaque publication dans Supabase `public.social_reels` (statut, heure, `ig_media_id`).
 5. Après 72 h : relever le taux de saut, le temps regardé, les vues, les partages et les abonnements (`instagram_insights`, ds_id IGI, rapport `AccountMediaVideo`), puis mettre à jour `metrics` et `score`.
 
