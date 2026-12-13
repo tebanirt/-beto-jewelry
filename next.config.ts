@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Deux mises en page racines (français et anglais) : la page 404 globale est app/global-not-found.tsx.
+  experimental: {
+    globalNotFound: true,
+  },
   env: {
     // "1" seulement quand les deux clés Stripe sont dans l'environnement du
     // build (Vercel) : le bouton « Payer le dépôt » n'apparaît jamais sans
