@@ -23,24 +23,29 @@ Verdicts : **gagnant** (à refaire en variantes), **prometteur** (mieux que la m
 | « 3 erreurs avant d'acheter ta bague », Rayane en première image | 15 s | 127 vues (EN), 115 (FR) | prometteur | Le format liste marche mieux avec Rayane à l'écran. |
 | Bague seule qui tourne sur fond noir (format A, sans main) | 8 à 12 s | 31 vues | arrêté (6 déc.) | Sans personne, 70 à 98 % de saut. |
 | Explicative avec schémas dessinés | 31 s | 21 vues, 85,7 % de saut | arrêté (29 nov., règle de Rayane) | Les schémas font « maquette ». |
-| **Explicative en voix Estelle, moyen** (anneau européen, cathédrale, couleur D) | 32 à 40 s | — | en test (10 déc.) | Voix choisie par Rayane. Publiée par l'outil depuis le 11 déc., « Voix générée par IA » dans la description. |
+| **Explicative en voix Estelle, moyen** (anneau européen, cathédrale, couleur D) | 32 à 40 s | 113 vues, 59,8 % de saut, 5 s (cathédrale v4) ; 108 vues, 72,4 % (couleur D v2) | prometteur : « l'histoire d'un nom » reprise avec la marquise (15 déc.) | Voix choisie par Rayane. Publiée par l'outil depuis le 11 déc., « Voix générée par IA » dans la description. |
 | **Explicative en voix Estelle, court** (six griffes) | ~30 s | — | en test (10 déc.) | |
 | **Explicative en voix Estelle, long** (la bague en cinq dates) | ~65 s | — | en test (10 déc.) | Format « mini-documentaire » ; « garde cette vidéo » pour les enregistrements. |
-| **Adaptation d'une vidéo virale, voix Estelle, long** (« Combien de bagues ton chum doit t'acheter ? ») | ~60 s | — | en test (10 déc.) | D'après 674 k vues et 42 k partages (EN). Liste + retournement + appel au partage. |
+| **Adaptation d'une vidéo virale, voix Estelle, long** (« Combien de bagues ton chum doit t'acheter ? ») | ~60 s | 115 vues, 78,1 % de saut, **1 partage** (12 déc. 19 h 33) | prometteur : le seul partage de la semaine ; variante courte « deux mois de salaire » le 15 déc. | D'après 674 k vues et 42 k partages (EN). Liste + retournement + appel au partage. |
 | **Adaptation « L'indice »**, texte seul, sans voix (« Je veux pas mettre de pression… ») | ~20 s | — | en test (10 déc.) | D'après 789 k vues (EN) et 822 k vues (ES). Fait pour être envoyé au chum : vise les partages. Publiable par l'outil. |
 | **Liste « ce qui vient avec ta bague »**, texte seul (`W21_inclus`) | 31 s | — | en test (11 déc., 16 h 05) | 4 inclusions vérifiées + « enregistre-la pour comparer » : vise les enregistrements. |
 | **Avis Google en citations courtes**, texte seul, Rayane en première image (`W21_avis`) | 23 s | — | en test (11 déc., 17 h 10) | Suite du format T01 (seul à passer la barre des 72 h en novembre). |
 | **Mythe démonté avec accroche polémique** (« Les diamants de labo, c'est du faux. ») (`W21_mythe_labo`) | 26 s | — | en test (11 déc., 18 h 15) | Fait GIA, fin sans jugement naturel contre laboratoire. |
 | **Fait étonnant + « envoie ça à quelqu'un »** (vena amoris) (`W21_veine`) | 22 s | — | en test (11 déc., 22 h 15) | Vise les envois en message privé. Nouveau créneau tardif (22 h 15). |
 | **Échéance de saison** (« Trop tard pour Noël ? Pas pour la Saint-Valentin. ») (`W21_valentin`) | 20 s | — | en test (12 déc., 17 h 10) | Juste après la date limite de Noël (11 déc.). |
-| **Explicative Estelle, court : astuce pratique** (nettoyage, GIA) | ~30 s | — | programmé le 12 déc. 21 h | Publiée par l'outil, « Voix générée par IA » dans la description. |
+| **Explicative Estelle, court : astuce pratique** (nettoyage, GIA) | ~30 s | 53 vues, 84,3 % de saut, 1 enregistrement | à revoir (1er essai) | Publiée par l'outil, « Voix générée par IA » dans la description. |
 | **Explicative Estelle, court : chiffres** (14k ou 18k ; platine 1 768 °C) | ~30 s | — | rendu le 10 déc. | Grands chiffres en Bodoni, plans d'établi jamais publiés. |
-| **Les A du 10 déc.** (texte seul : débat « décision à deux », « pourquoi pas de vitrine », indice, sapin, en cachette) | 10 à 15 s | 108 vues, 68,3 % de saut (A03, débat) | débat et « pourquoi » : à reprendre ; indice et sapin : 1er échec | 0 partage, 0 commentaire sur les 5. L'appel à l'action en ouverture (A01, A05) fait sauter : 76 à 84 %. |
-| **Jumeau anglais, voix Jane** (même montage, `--lang en`) | comme le français | — | en test (dès le 12 déc. 15 h) | Règle du 11 déc. : chaque concept en français, puis en anglais le lendemain. Mesure la langue à concept égal. |
-| **Débat à 2 choix, voix Estelle** (« Simple ou travaillée ? 1 ou 2 », « Team blanc ou team couleur ? ») | 34 à 40 s | — | en test (12 et 14 déc.) | Question fermée + chiffre sourcé (The Knot 2026) ; vise les commentaires. |
-| **Actualité chiffrée, voix Estelle** (61 % de labo aux États-Unis ; or jaune 39 % ; 10 bagues et 2 bijouteries) | 25 à 38 s | — | en test (12 au 14 déc.) | Le chiffre géant en première image, la source à l'écran (« THE KNOT 2026 »), une question à la fin. |
+| **Les A du 10 déc.** (texte seul : débat « décision à deux », « pourquoi pas de vitrine », indice, sapin, en cachette, indice reçu) | 10 à 15 s | 241 vues, 49,3 % de saut, 6 s regardées, 1 enregistrement (A02_cachette) | **arrêté le 13 déc., en pause jusqu'au 13 mars 2027** (6 essais sous 300 vues) | A02 passe la barre des 72 h : c'est le **sujet** « en cachette » qui gagne, repris en voix d'Estelle (`grandeur_secret.py`, 15 déc.). A01, A03, A04, A05 retirés ; A06 (33 vues, 96,9 %) à juger à 72 h. |
+| **Jumeau anglais, voix Jane** (même montage, `--lang en`) | comme le français | 22 vues, 89,5 % de saut (cathédrale) ; 0 vue (couleur D) | **méthode changée le 13 déc.** | Contre 113 et 108 vues en français : Instagram remplace le quasi-doublon par l'original. Dès le 16 déc., le jumeau ouvre sur un autre plan et une autre musique (`REGLES_CONTENU.md` §0). |
+| **Débat à 2 choix, voix Estelle** (« Simple ou travaillée ? 1 ou 2 », « Team blanc ou team couleur ? ») | 34 à 40 s | 168 vues, 70,3 % de saut, 4 s (simple ou travaillée, 12 déc. 18 h 15) | prometteur (2e de la semaine) ; 0 commentaire | Question fermée + chiffre sourcé (The Knot 2026) ; vise les commentaires. |
+| **Actualité chiffrée, voix Estelle** (61 % de labo aux États-Unis ; or jaune 39 % ; 10 bagues et 2 bijouteries) | 25 à 38 s | 119 vues, 66,1 % de saut (61 %, 12 déc. 22 h 15) | prometteur | Le chiffre géant en première image, la source à l'écran (« THE KNOT 2026 »), une question à la fin. |
 | **Adaptation ES, voix Estelle** (« 3 règles avant d'acheter sa bague en cachette » ; « la bague de Diana venait d'un catalogue ») | 38 à 42 s | — | en test (13 et 14 déc.) | D'après 712 k et 2,7 M de vues (ES). En cachette : même sujet que A02 (texte) : test texte contre voix. |
 | **Comparatif, voix Estelle, court** (« Rond ou ovale ? ») | ~25 s | — | en test (13 déc.) | Les 2 formes en tête aux États-Unis (26 % et 25 %). |
+| **Actualité + notre service, voix Estelle** (« 9 couples sur 10 ne prennent pas la bague telle quelle », The Knot) | ~35 s | — | en test (15 déc. FR, 16 déc. EN) | Le chiffre relié à ce qu'on fait (design 3D en 48 h). |
+| **Débat « 1 ou 2 ? » avec le choix en grand dans la 1re image** (« Un carat ou deux ? ») | ~25 s | — | en test (15 et 16 déc.) | Le chiffre sourcé (1,7 → 1,9 ct) sert d'argument, pas d'accroche. |
+| **Vrai ou faux sur un truc viral, voix Estelle** (« le truc de l'écran pour sa grandeur ne marche pas ») | ~45 s | — | en test (15 et 16 déc.) | Adaptation EN 11 M et ES 752 k ; sujet du gagnant A02 (en cachette). |
+| **L'histoire d'un nom, court** (« Pourquoi on l'appelle marquise ? ») | ~24 s | — | en test (15 et 16 déc.) | Variante de la cathédrale ; une seule chose changée : le sujet. Commentaire en un mot (« oui »). |
+| **Controverse courte « vrai ou pub ? »** (« deux mois de salaire ») | ~24 s | — | en test (15 et 16 déc.) | Variante courte des six bagues, le seul reel partagé de la semaine. |
 
 ## 3. Sources pour s'améliorer (une leçon par jour dans `lecons`, domaine `video`)
 
@@ -70,3 +75,14 @@ Veille du 10 déc. 2026 (TikTok, 6 derniers mois, les plus aimées). Vues et par
 | ES | 820 k | 4 k | 6 min | « La bague, c'est une décision à deux, pas de toute la famille » | Opinion franche, courte (20 s), texte ou Estelle | idée |
 | ES | 731 k | 25 k | 46 s | Une marque qui ne permet qu'une seule bague de fiançailles par vie | À vérifier ; jamais la marque à l'écran | à vérifier |
 | ES | 712 k | 6 k | 29 s | « Règle d'or : si elle a déjà choisi la couleur d'or, n'improvise pas » | « 3 règles avant d'acheter sa bague en cachette » | monté le 11 déc. (`en_cachette.py`, 13 déc.) |
+
+Veille du 13 déc. 2026 (TikTok, 6 derniers mois, les plus aimées ; vues au 13 déc.) :
+
+| Langue | Vues | Partages | Durée | Accroche ou idée | Adaptation pour Beto | Statut |
+|---|---|---|---|---|---|---|
+| EN | 11,07 M | 4,6 k | 9 s | Un bijoutier démonte le truc de mesurer une bague sur l'écran du téléphone | « Le truc viral pour trouver sa grandeur en cachette ne marche pas » + 0,4 mm par demi-grandeur (GIA) | monté le 13 déc. (`grandeur_secret.py`, 15 déc.) |
+| ES | 752 k | 3,4 k | 93 s | « Un truc pour mesurer la bague » | Même adaptation | monté le 13 déc. |
+| ES | 12,1 M | — | — | Bague inspirée de celle de Diana | Déjà adapté (`diana.py`, 14 déc.) | fait |
+| EN | 3,47 M | — | — | « Arrête de trop payer » | Déjà noté (« pourquoi pas de vitrine ») | idée |
+| EN | 1,29 M | — | — | Histoire d'un client | Format H, seulement avec l'accord écrit d'un client | attend un client |
+

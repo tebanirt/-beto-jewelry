@@ -1422,3 +1422,43 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - Changement de méthode : les conteneurs se préparent jusqu'à 24 h d'avance, puis se publient à l'heure prévue. Supermetrics reste en parallèle jusqu'à ce que la publication directe ait marché quelques jours ; ensuite, Rayane peut l'annuler.
 - Les 7 reels du 11 déc. sont publiés (vérifiés par l'accès direct) ; `social_reels` est à jour.
 
+
+## 68. Compte rendu et revue du dimanche 13 déc. 2026
+
+- **Compte** : 272 abonnés (+2 depuis le 11 déc.). Aucun reel à 600 vues : pas de courriel de passage à la page réelle.
+- **Chiffres des 7 derniers jours** (Supermetrics, 13 déc. vers 13 h 45, heure de Toronto) :
+
+| Reel | Vues | Saut | Lecture |
+|---|---|---|---|
+| A02_cachette (texte seul, 10 déc. 21 h 03) | 241 | 49,3 % | **Bon résultat à 72 h** (saut sous 65 %, 6 s regardées, 1 enregistrement) |
+| X_simple_ou_travaillee_v1 (débat, Estelle, 12 déc. 18 h 15) | 168 | 70,3 % | 2e de la semaine, 4 s regardées, 0 commentaire |
+| W21_avis | 123 | 65,8 % | Correct |
+| X_labo_61_v1 (actualité, Estelle, 12 déc. 22 h 15) | 119 | 66,1 % | Correct |
+| A04_vitrine / A03_deux / A05_sapin | 117 / 116 / 111 | 64 à 70 % | Retirés à 72 h (sous la barre) |
+| X_six_bagues (adaptation, Estelle, 12 déc. 19 h 33) | 115 | 78,1 % | **Seul partage de la semaine** |
+| X_cath_v4_estelle | 113 | 59,8 % | 5 s regardées : probable bon résultat à 72 h (14 déc.) |
+| W21_veine / X_couleur_d_v2 / W21_inclus | 109 / 108 / 103 | 72 à 76 % | Moyens |
+| A01_indice | 82 | 71,8 % | Retiré à 72 h |
+| X_nettoyage | 53 | 84,3 % | 1 enregistrement, mais trop sauté |
+| W21_valentin / A06_indice_recu | 42 / 33 | 95,1 % / 96,9 % | Ratés (à confirmer à 72 h) |
+| X_cathedral_en_v1 / X_color_d_en_v1 | 22 / 0 | 89,5 % / — | **Jumeaux anglais : ratés** |
+
+- **Revue du dimanche, 3 meilleurs contre 3 pires** :
+  - Meilleurs : A02_cachette (une situation que vit la personne : acheter en cachette), X_simple_ou_travaillee (une question fermée à 2 choix), X_cath_v4 (l'histoire d'un nom).
+  - Pires : X_color_d_en et X_cathedral_en (copies anglaises au même montage que le français), A06_indice_recu (un appel à l'action déguisé, sans image forte).
+  - Ce qui les sépare : les meilleurs parlent de la personne ou lui racontent quelque chose ; les pires sont des quasi-doublons ou demandent quelque chose dès l'ouverture.
+- **Sous plusieurs angles** :
+  - *Voix* : Estelle (médiane d'environ 114 vues sur 6 reels) et texte seul (environ 110 sur 10) font jeu égal. La voix ne freine pas la portée ; elle ne la double pas non plus.
+  - *Langue* : l'anglais au même montage est presque invisible (0 et 22 vues). Cause probable : Instagram remplace le quasi-doublon par l'original (Engadget, 2024 ; PetaPixel, 30 avr. 2026).
+  - *Heure* : les 4 meilleurs sont sortis entre 18 h 15 et 22 h 15. Le soir reste le bon créneau.
+  - *Commentaires* : 0 sur tous les reels depuis le 11 déc., malgré les questions fermées. La question doit demander une réponse d'un mot (« écris oui »).
+- **Changement du dimanche** (`REGLES_CONTENU.md` §0, preuve chiffrée ci-dessus) : le jumeau anglais ouvre sur un autre plan et avec une autre musique. Le moteur le fait seul (`explainer.py`, bloc `EN` : `first_shots`, `music`). Brief §10 mis à jour.
+- **Formats retirés** : le texte seul « A » (6 essais sous 300 vues) est en pause jusqu'au 13 mars 2027 ; son sujet gagnant (en cachette) continue en voix d'Estelle.
+- **Leçon du jour** (`lecons`, domaine `video`) : jamais un jumeau identique ; source Engadget et PetaPixel ; appliquée aux 5 concepts du jour.
+- **Veille** (2 recherches) : une vidéo de bijoutier à 11,07 M de vues démonte le truc de mesurer une bague sur l'écran du téléphone (EN, 29 oct.) ; même idée en espagnol à 752 k. Adaptée le jour même.
+- **5 améliorations appliquées aux concepts du 15 déc. (FR) et du 16 déc. (EN)** :
+  1. Jumeau anglais avec une autre première image et une autre musique (les 5).
+  2. Le sujet gagnant « en cachette » repris en voix d'Estelle, avec un angle « vrai ou faux » (`grandeur_secret.py`).
+  3. Le débat garde sa question fermée, mais le choix est en grand dès la première image (« 1 ou 2 ? », `un_ou_deux_carats.py`).
+  4. L'histoire d'un nom reprise avec la marquise, seule chose changée : le sujet (`marquise_nom.py`) ; on demande un commentaire d'un mot (« écris oui »).
+  5. L'actualité reliée à notre service : « 9 couples sur 10 » modifient ou font dessiner leur bague (The Knot 2026), puis le design 3D en 48 h (`sur_mesure_90.py`) ; et une variante courte du seul reel partagé (`deux_mois_salaire.py`).

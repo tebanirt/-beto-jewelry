@@ -459,6 +459,13 @@ def english(script, en):
     sc = copy.deepcopy(script)
     assert len(en["texts"]) == len(sc["lines"]), "EN texts must match the French lines one for one"
     sc["name"] = en["name"]; sc["voice"] = en.get("voice", EN_VOICE)
+    # 13 Dec. 2026: the first EN twins (same montage) got 0 and 22 views vs 108 and 113 in French. Instagram swaps
+    # near-identical reels for the "original" in recommendations, so the twin opens on another shot and music.
+    for k in ("music", "music_start", "music_vol"):
+        if k in en:
+            sc[k] = en[k]
+    if "first_shots" in en:
+        sc["lines"][0]["shots"] = en["first_shots"]
     table = en.get("swap", {})
     for line, t in zip(sc["lines"], en["texts"]):
         line["text"] = t

@@ -111,3 +111,11 @@ Toujours dire « aux États-Unis » et « selon The Knot ». Aucun chiffre canad
 - Près de 90 % des couples ont modifié ou dessiné leur bague sur mesure.
 - Plus de la moitié trouvent important de magasiner en personne ; 2 bijouteries et 10 bagues vues en moyenne ; 64 % ont acheté en magasin, environ un tiers en ligne.
 - Les prix moyens américains (en dollars US) ne se disent pas dans nos vidéos : ce ne sont pas nos prix.
+
+## Ajoutés le 13 déc. 2026
+- **« Deux mois de salaire »** : la règle vient de pubs de l'industrie du diamant aux États-Unis dans les années 1980 (BBC News, 16 mai 2014, « The De Beers myth », déjà citée dans `explainers/six_bagues.py`). À l'écran et dans la voix : « l'industrie du diamant », jamais le nom de la marque.
+- **Grandeurs de bague** : une demi-grandeur nord-américaine vaut environ 0,4 mm de diamètre intérieur (tableau des grandeurs du GIA, 4cs.gia.edu, « How to determine ring size » : grandeur 3 = 14,1 mm, 3,5 = 14,5 mm ; lu le 13 déc. 2026). Dire « environ 0,4 mm ».
+- **Mesurer une bague sur l'écran du téléphone** : peu fiable, chaque écran affiche à sa façon (taille, zoom, réglages). Idée reprise d'une vidéo de bijoutier à 11 M de vues (TikTok, 29 oct. 2026). Ne jamais donner un chiffre d'erreur précis.
+- **Part du laboratoire, autre source américaine** : environ 51 % des nouvelles bagues de fiançailles évaluées de janvier à juin 2026 avaient une pierre de laboratoire, contre environ 6 % en 2019 (données d'évaluations de BriteCo, assureur de bijoux américain, 2026). Toujours « aux États-Unis » ; à recouper avant de l'utiliser seul.
+- **À ne pas utiliser** : la baisse des prix de gros du laboratoire (rapport De Beers 2026). Dit dans une vidéo, ça devient un jugement entre naturel et laboratoire.
+
