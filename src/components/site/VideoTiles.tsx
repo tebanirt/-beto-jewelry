@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { type CSSProperties, type RefObject, useEffect, useRef, useState } from "react";
 
 export type VideoTile = {
   /** Chemin sans extension : `${src}.mp4` (vidéo) et `${src}.jpg` (affiche). */
@@ -30,38 +30,7 @@ export default function VideoTiles({
   playLabel: string;
 }) {
   const wrap = useRef<HTMLDivElement>(null);
-  const [userPaused, setUserPaused] = useState(false);
-  const [reduce, setReduce] = useState(false);
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    const mq = window.matchMedia?.("(prefers-reduced-motion: reduce)");
-    if (!mq) return;
-    const sync = () => setReduce(mq.matches);
-    sync();
-    mq.addEventListener?.("change", sync);
-    return () => mq.removeEventListener?.("change", sync);
-  }, []);
-
-  useEffect(() => {
-    const el = wrap.current;
-    if (!el || typeof IntersectionObserver === "undefined") return;
-    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { rootMargin: "120px 0px", threshold: 0.15 });
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
-
-  const playing = visible && !userPaused && !reduce;
-
-  useEffect(() => {
-    const el = wrap.current;
-    if (!el) return;
-    el.querySelectorAll("video").forEach((v) => {
-      v.muted = true;
-      if (playing) v.play().catch(() => {});
-      else v.pause();
-    });
-  }, [playing]);
+  const { reduce, userPaused, setUserPaused } = useLoopPlayback(wrap);
 
   return (
     <>
@@ -96,19 +65,108 @@ export default function VideoTiles({
       {!reduce && (
         <div className="mt-7 flex justify-end">
           <button type="button" className="bj-vtiles-toggle" aria-pressed={userPaused} onClick={() => setUserPaused((p) => !p)}>
-            {userPaused ? (
-              <svg aria-hidden="true" width="12" height="12" viewBox="0 0 14 14" fill="currentColor">
-                <path d="M4 2.2v9.6L11.6 7z" />
-              </svg>
-            ) : (
-              <svg aria-hidden="true" width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5">
-                <path d="M4.5 2.5v9M9.5 2.5v9" />
-              </svg>
-            )}
+            <PlayPauseIcon paused={userPaused} />
             <span>{userPaused ? playLabel : pauseLabel}</span>
           </button>
         </div>
       )}
     </>
+  );
+}
+
+/** Lecture des vidéos d'un bloc : seulement visible, jamais avec « moins de mouvement », pause au choix. */
+function useLoopPlayback(ref: RefObject<HTMLElement | null>) {
+  const [userPaused, setUserPaused] = useState(false);
+  const [reduce, setReduce] = useState(false);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+    if (!mq) return;
+    const sync = () => setReduce(mq.matches);
+    sync();
+    mq.addEventListener?.("change", sync);
+    return () => mq.removeEventListener?.("change", sync);
+  }, []);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { rootMargin: "120px 0px", threshold: 0.15 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [ref]);
+
+  const playing = visible && !userPaused && !reduce;
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    el.querySelectorAll("video").forEach((v) => {
+      v.muted = true;
+      if (playing) v.play().catch(() => {});
+      else v.pause();
+    });
+  }, [playing, ref]);
+
+  return { reduce, userPaused, setUserPaused };
+}
+
+function PlayPauseIcon({ paused }: { paused: boolean }) {
+  return paused ? (
+    <svg aria-hidden="true" width="12" height="12" viewBox="0 0 14 14" fill="currentColor">
+      <path d="M4 2.2v9.6L11.6 7z" />
+    </svg>
+  ) : (
+    <svg aria-hidden="true" width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <path d="M4.5 2.5v9M9.5 2.5v9" />
+    </svg>
+  );
+}
+
+/** Une seule vraie vidéo en boucle (page Processus), avec son bouton pause. */
+export function LoopVideo({
+  src,
+  label,
+  pauseLabel,
+  playLabel,
+  className = "",
+  style,
+}: {
+  src: string;
+  label: string;
+  pauseLabel: string;
+  playLabel: string;
+  className?: string;
+  style?: CSSProperties;
+}) {
+  const wrap = useRef<HTMLDivElement>(null);
+  const { reduce, userPaused, setUserPaused } = useLoopPlayback(wrap);
+  return (
+    <div ref={wrap} className={`relative overflow-hidden bg-beto-ink ${className}`} style={style}>
+      <video
+        muted
+        loop
+        playsInline
+        preload="none"
+        disablePictureInPicture
+        aria-label={label}
+        poster={`${src}.jpg`}
+        className="absolute inset-0 h-full w-full object-cover"
+      >
+        <source src={`${src}.mp4`} type="video/mp4" />
+      </video>
+      {!reduce && (
+        <button
+          type="button"
+          className="bj-hero-toggle"
+          aria-pressed={userPaused}
+          aria-label={userPaused ? playLabel : pauseLabel}
+          onClick={() => setUserPaused((p) => !p)}
+        >
+          <PlayPauseIcon paused={userPaused} />
+        </button>
+      )}
+    </div>
   );
 }

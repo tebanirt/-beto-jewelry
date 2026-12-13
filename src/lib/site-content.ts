@@ -279,13 +279,13 @@ const fr = {
         title: "Révisions et approbation",
         body: "Les révisions sont incluses : on ajuste jusqu’à ce que ce soit exactement elle. Quand le rendu vous plaît, vous l’approuvez et vous payez 50 %. La fabrication commence.",
         meta: "Révisions incluses · 50 % à l’approbation",
-        media: { kind: "photo" as const, code: "P12", label: "un rendu 3D et la bague finie, côte à côte" },
+        media: { kind: "video" as const, src: "/videos/processus/revisions-3d", alt: "Vidéo : un design 3D ajusté dans le logiciel de CAO, puis vérifié en vue d’analyse" },
       },
       {
         title: "La fabrication",
         body: "Votre bague prend forme à notre atelier de Montréal : coulée, sertissage, polissage. La pierre centrale est accompagnée de son certificat IGI.",
         meta: "Environ 2 semaines",
-        media: { kind: "photo" as const, code: "P11", label: "Rayane à l’établi pendant le sertissage" },
+        media: { kind: "video" as const, src: "/videos/processus/fabrication-etabli", alt: "Vidéo : sciage d’un anneau en or à l’établi" },
       },
       {
         title: "La remise",
@@ -790,13 +790,13 @@ const en: SiteContent = {
         title: "Revisions and approval",
         body: "Revisions are included: we adjust until it is exactly the one. When you love the render, you approve it and pay 50%. Making begins.",
         meta: "Revisions included · 50% on approval",
-        media: { kind: "photo" as const, code: "P12", label: "a 3D render and the finished ring, side by side" },
+        media: { kind: "video" as const, src: "/videos/processus/revisions-3d", alt: "Video: a 3D design adjusted in CAD software, then checked in analysis view" },
       },
       {
         title: "The making",
         body: "Your ring takes shape in our Montréal workshop: casting, setting, polishing. The centre stone comes with its IGI certificate.",
         meta: "About 2 weeks",
-        media: { kind: "photo" as const, code: "P11", label: "Rayane at the bench during stone setting" },
+        media: { kind: "video" as const, src: "/videos/processus/fabrication-etabli", alt: "Video: sawing a gold band at the jeweller’s bench" },
       },
       {
         title: "Delivery",
