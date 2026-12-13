@@ -406,7 +406,7 @@ const fr = {
       "Quand vous travaillez avec Beto Jewelry, vous travaillez avec moi : je vous écoute, je dessine votre bague et je vous accompagne jusqu’à la remise.",
     ],
     signature: "Rayane Tebani · fondateur",
-    portrait: { code: "P01", label: "portrait de Rayane Tebani à l’atelier" },
+    portrait: { code: "P01", label: "portrait de Rayane Tebani à l’atelier", src: "/videos/apropos/portrait-rayane", alt: "Vidéo : Rayane Tebani, concentré sur un design" },
     factsLabel: "En bref",
     facts: [
       { big: "DEP", label: "Diplôme d’études professionnelles en bijouterie" },
@@ -423,10 +423,10 @@ const fr = {
     ],
     workshopEyebrow: "L’atelier",
     workshopTitle: "Là où votre bague prend forme.",
-    workshopPhotos: [
-      { code: "P02", label: "les mains de Rayane au travail, à l’établi" },
-      { code: "P08", label: "une pierre centrale et son certificat IGI" },
-      { code: "P03", label: "un design en cours sur MatrixGold" },
+    workshopVideos: [
+      { src: "/videos/apropos/monture-pince", alt: "Vidéo : une monture tenue à la pince, à l’établi" },
+      { src: "/videos/apropos/polissage-tour", alt: "Vidéo : le tour de polissage de l’atelier" },
+      { src: "/videos/apropos/ecrin-princesse", alt: "Vidéo : une bague terminée, dans son écrin" },
     ],
     reviewLabel: "Avis d’une cliente",
     reviewAuthor: "Patricia Rose · avis Google vérifié",
@@ -917,7 +917,7 @@ const en: SiteContent = {
       "When you work with Beto Jewelry, you work with me: I listen, I design your ring and I stay with you until it is in your hands.",
     ],
     signature: "Rayane Tebani · founder",
-    portrait: { code: "P01", label: "portrait of Rayane Tebani in the workshop" },
+    portrait: { code: "P01", label: "portrait of Rayane Tebani in the workshop", src: "/videos/apropos/portrait-rayane", alt: "Video: Rayane Tebani, focused on a design" },
     factsLabel: "At a glance",
     facts: [
       { big: "DEP", label: "Quebec vocational diploma in jewellery-making" },
@@ -934,10 +934,10 @@ const en: SiteContent = {
     ],
     workshopEyebrow: "The workshop",
     workshopTitle: "Where your ring takes shape.",
-    workshopPhotos: [
-      { code: "P02", label: "Rayane’s hands at work, at the bench" },
-      { code: "P08", label: "a centre stone and its IGI certificate" },
-      { code: "P03", label: "a design in progress in MatrixGold" },
+    workshopVideos: [
+      { src: "/videos/apropos/monture-pince", alt: "Video: a ring mounting held with pliers at the bench" },
+      { src: "/videos/apropos/polissage-tour", alt: "Video: the workshop’s polishing motor" },
+      { src: "/videos/apropos/ecrin-princesse", alt: "Video: a finished ring in its box" },
     ],
     reviewLabel: "A client review",
     reviewAuthor: "Patricia Rose · verified Google review",

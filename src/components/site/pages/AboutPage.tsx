@@ -3,8 +3,8 @@
 import { LINKS } from "@/lib/site-content";
 import Rich from "../Rich";
 import { useSite } from "../useSite";
-import { Eyebrow, FinalCta, PhotoSlot, RuledList, T } from "../ui";
-import { SHOW_PHOTO_SLOTS } from "@/lib/constants";
+import { Eyebrow, FinalCta, RuledList, T } from "../ui";
+import { LoopVideo } from "../VideoTiles";
 
 const sectionPad = { paddingTop: "clamp(88px, 10vw, 144px)", paddingBottom: "clamp(88px, 10vw, 144px)" };
 
@@ -22,9 +22,14 @@ export default function AboutPage() {
         style={{ paddingTop: "calc(var(--nav-height) + clamp(64px, 8vw, 120px))", paddingBottom: "clamp(64px, 8vw, 120px)" }}
       >
         <div className="bj-container flex flex-wrap items-center gap-y-12" style={{ columnGap: "clamp(48px, 7vw, 112px)" }}>
-          {SHOW_PHOTO_SLOTS && (
-            <PhotoSlot code={p.portrait.code} label={p.portrait.label} className="bj-reveal min-w-0" style={{ flex: "1 1 400px", aspectRatio: "4 / 5", padding: 20 }} />
-          )}
+          <LoopVideo
+            src={p.portrait.src}
+            label={p.portrait.alt}
+            pauseLabel={c.common.pauseVideo}
+            playLabel={c.common.playVideo}
+            className="bj-reveal min-w-0"
+            style={{ flex: "1 1 400px", aspectRatio: "4 / 5", maxWidth: 560 }}
+          />
           <div className="bj-reveal min-w-0" style={{ flex: "1.15 1 460px" }}>
             <Eyebrow className="mb-6">{p.eyebrow}</Eyebrow>
             <h1 id="titre" className="bj-serif text-beto-black" style={{ fontSize: "clamp(44px, 5vw, 76px)", lineHeight: 1.04, letterSpacing: "-0.01em" }}>
@@ -72,8 +77,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ─── Atelier : seulement avec de vraies photos (SHOW_PHOTO_SLOTS) ─── */}
-      {SHOW_PHOTO_SLOTS && (
+      {/* ─── Atelier : vrais plans vidéo ─── */}
       <section aria-labelledby="atelier" className="bj-gutter bg-beto-white" style={sectionPad}>
         <div className="bj-container">
           <div className="bj-reveal" style={{ maxWidth: 720, marginBottom: "clamp(48px, 6vw, 72px)" }}>
@@ -83,16 +87,30 @@ export default function AboutPage() {
             </h2>
           </div>
           <div className="flex flex-wrap gap-6">
-            <PhotoSlot code={p.workshopPhotos[0].code} label={p.workshopPhotos[0].label} className="bj-reveal min-w-0" style={{ flex: "2 1 520px", aspectRatio: "3 / 2" }} />
+            <LoopVideo
+              src={p.workshopVideos[0].src}
+              label={p.workshopVideos[0].alt}
+              pauseLabel={c.common.pauseVideo}
+              playLabel={c.common.playVideo}
+              className="bj-reveal min-w-0"
+              style={{ flex: "2 1 520px", aspectRatio: "3 / 2" }}
+            />
             <div className="flex min-w-0 flex-col gap-6" style={{ flex: "1 1 300px" }}>
-              {p.workshopPhotos.slice(1).map((ph) => (
-                <PhotoSlot key={ph.code} code={ph.code} label={ph.label} className="bj-reveal" style={{ flex: "1 1 200px", minHeight: 200 }} />
+              {p.workshopVideos.slice(1).map((v) => (
+                <LoopVideo
+                  key={v.src}
+                  src={v.src}
+                  label={v.alt}
+                  pauseLabel={c.common.pauseVideo}
+                  playLabel={c.common.playVideo}
+                  className="bj-reveal"
+                  style={{ flex: "1 1 200px", minHeight: 200, aspectRatio: "3 / 2" }}
+                />
               ))}
             </div>
           </div>
         </div>
       </section>
-      )}
 
       {/* ─── Avis ─── */}
       <section aria-label={p.reviewLabel} className="bj-gutter text-center" style={sectionPad}>
