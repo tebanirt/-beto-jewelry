@@ -353,6 +353,13 @@ const fr = {
     finalBody: "Deux minutes pour voir votre prix, ou une heure avec Rayane pour tout imaginer ensemble.",
   },
   work: {
+    motionEyebrow: "En mouvement",
+    motionTitle: "Trois créations, sous tous les angles.",
+    motionItems: [
+      { src: "/videos/bagues/marquise-florale-or-jaune", title: "Marquise, tête florale", meta: "Or jaune" },
+      { src: "/videos/bagues/marquise-halo-or-blanc", title: "Marquise, halo caché", meta: "Or blanc" },
+      { src: "/videos/bagues/solitaire-rose-or-jaune", title: "Solitaire, diamant rose", meta: "Laboratoire, or jaune" },
+    ],
     eyebrow: "Réalisations",
     title: "Chaque bague a son histoire.",
     body: "Une sélection de bagues dessinées par Rayane. Chaque pièce part d’une conversation, jamais d’un catalogue.",
@@ -857,6 +864,13 @@ const en: SiteContent = {
     finalBody: "Two minutes to see your price, or an hour with Rayane to imagine it all together.",
   },
   work: {
+    motionEyebrow: "In motion",
+    motionTitle: "Three creations, from every angle.",
+    motionItems: [
+      { src: "/videos/bagues/marquise-florale-or-jaune", title: "Marquise, floral head", meta: "Yellow gold" },
+      { src: "/videos/bagues/marquise-halo-or-blanc", title: "Marquise, hidden halo", meta: "White gold" },
+      { src: "/videos/bagues/solitaire-rose-or-jaune", title: "Solitaire, pink diamond", meta: "Lab-grown, yellow gold" },
+    ],
     eyebrow: "Our work",
     title: "Every ring has its story.",
     body: "A selection of rings designed by Rayane. Every piece starts with a conversation, never with a catalogue.",

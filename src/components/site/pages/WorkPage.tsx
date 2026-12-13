@@ -5,6 +5,7 @@ import { useState } from "react";
 import { LINKS } from "@/lib/site-content";
 import { useSite } from "../useSite";
 import { ArrowRight, Eyebrow, FinalCta, PhotoSlot, RingPhoto, T } from "../ui";
+import VideoTiles from "../VideoTiles";
 import { SHOW_PHOTO_SLOTS } from "@/lib/constants";
 
 const sectionPad = { paddingTop: "clamp(88px, 10vw, 144px)", paddingBottom: "clamp(88px, 10vw, 144px)" };
@@ -33,6 +34,21 @@ export default function WorkPage() {
           <p className="text-beto-gray" style={{ flex: "1 1 340px", maxWidth: 440, fontSize: 17, fontWeight: 300, lineHeight: 1.7 }}>
             <T text={p.body} />
           </p>
+        </div>
+      </section>
+
+      {/* ─── En mouvement : vrais plans du studio ─── */}
+      <section aria-labelledby="mouvement" className="bj-gutter bg-beto-ink text-beto-offwhite" style={{ paddingTop: "clamp(64px, 8vw, 112px)", paddingBottom: "clamp(64px, 8vw, 112px)", marginBottom: "clamp(56px, 7vw, 96px)" }}>
+        <div className="bj-container">
+          <div className="bj-reveal" style={{ marginBottom: "clamp(36px, 4.5vw, 56px)" }}>
+            <Eyebrow light className="mb-5">
+              {p.motionEyebrow}
+            </Eyebrow>
+            <h2 id="mouvement" className="bj-serif text-balance text-beto-offwhite" style={{ fontSize: "clamp(32px, 3.6vw, 52px)", lineHeight: 1.08 }}>
+              <T text={p.motionTitle} />
+            </h2>
+          </div>
+          <VideoTiles items={p.motionItems} columns={3} pauseLabel={c.home.atelierPause} playLabel={c.home.atelierPlay} />
         </div>
       </section>
 
