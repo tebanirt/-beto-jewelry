@@ -308,7 +308,7 @@ const fr = {
     eyebrow: "Bagues sur mesure",
     title: "Une bague qui n’existe *qu’une fois.*",
     body: "Pas de catalogue. Chaque bague est dessinée pour une personne, à partir de vos idées, de vos photos d’inspiration et de votre budget.",
-    heroAlt: "Bague solitaire ronde à six griffes, en or rose",
+    heroAlt: "Une bague de fiançailles sur mesure, tête en lotus, qui tourne sur un plateau",
     choicesEyebrow: "Ce que vous choisissez",
     choicesTitle: "Quatre décisions. Rayane vous guide pour chacune.",
     choices: [
@@ -819,7 +819,7 @@ const en: SiteContent = {
     eyebrow: "Custom rings",
     title: "A ring that exists *only once.*",
     body: "No catalogue. Every ring is designed for one person, from your ideas, your inspiration photos and your budget.",
-    heroAlt: "Round six-prong solitaire ring in rose gold",
+    heroAlt: "A custom engagement ring with a lotus head, turning on a turntable",
     choicesEyebrow: "What you choose",
     choicesTitle: "Four decisions. Rayane guides you through each one.",
     choices: [

@@ -6,6 +6,7 @@ import Rich from "../Rich";
 import { useSite } from "../useSite";
 import { ArrowRight, Eyebrow, FinalCta, PaymentOptions, PhotoSlot, RingPhoto, RuledList, SectionHead, T } from "../ui";
 import { SHOW_PHOTO_SLOTS } from "@/lib/constants";
+import { HeroLoop } from "../VideoTiles";
 
 const sectionPad = { paddingTop: "clamp(88px, 10vw, 144px)", paddingBottom: "clamp(88px, 10vw, 144px)" };
 
@@ -47,11 +48,12 @@ export default function CustomRingsPage() {
               </Link>
             </div>
           </div>
-          <RingPhoto
-            ring="roseSolitaire"
+          <HeroLoop
+            src="/videos/sur-mesure/bague-tournante"
             alt={p.heroAlt}
             sizes="(max-width: 1000px) 100vw, 55vw"
-            priority
+            pauseLabel={c.common.pauseVideo}
+            playLabel={c.common.playVideo}
             className="w-full min-w-0"
             style={{ flex: "1 1 520px", minHeight: "min(520px, 100vw)", maxHeight: 760 }}
           />

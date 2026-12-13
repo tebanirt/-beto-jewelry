@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { type CSSProperties, type RefObject, useEffect, useRef, useState } from "react";
 
 export type VideoTile = {
@@ -153,6 +154,62 @@ export function LoopVideo({
         aria-label={label}
         poster={`${src}.jpg`}
         className="absolute inset-0 h-full w-full object-cover"
+      >
+        <source src={`${src}.mp4`} type="video/mp4" />
+      </video>
+      {!reduce && (
+        <button
+          type="button"
+          className="bj-hero-toggle"
+          aria-pressed={userPaused}
+          aria-label={userPaused ? playLabel : pauseLabel}
+          onClick={() => setUserPaused((p) => !p)}
+        >
+          <PlayPauseIcon paused={userPaused} />
+        </button>
+      )}
+    </div>
+  );
+}
+
+/**
+ * En-tête : l'image (première image de la vidéo, chargée en priorité) reste la vraie image de la page,
+ * puis la vidéo en boucle apparaît en fondu par-dessus quand elle joue. Sans « moins de mouvement ».
+ */
+export function HeroLoop({
+  src,
+  alt,
+  sizes,
+  pauseLabel,
+  playLabel,
+  className = "",
+  style,
+}: {
+  src: string;
+  alt: string;
+  sizes: string;
+  pauseLabel: string;
+  playLabel: string;
+  className?: string;
+  style?: CSSProperties;
+}) {
+  const wrap = useRef<HTMLDivElement>(null);
+  const [ready, setReady] = useState(false);
+  const { reduce, userPaused, setUserPaused } = useLoopPlayback(wrap);
+  return (
+    <div ref={wrap} className={`relative overflow-hidden bg-beto-ink ${className}`} style={style}>
+      <Image src={`${src}.jpg`} alt={alt} fill priority sizes={sizes} className="object-cover" />
+      <video
+        muted
+        loop
+        playsInline
+        preload="none"
+        disablePictureInPicture
+        aria-hidden="true"
+        tabIndex={-1}
+        onPlaying={() => setReady(true)}
+        className="absolute inset-0 h-full w-full object-cover transition-opacity duration-700"
+        style={{ opacity: ready ? 1 : 0 }}
       >
         <source src={`${src}.mp4`} type="video/mp4" />
       </video>
