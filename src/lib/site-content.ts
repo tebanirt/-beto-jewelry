@@ -202,6 +202,7 @@ const fr = {
     ],
     workEyebrow: "Réalisations",
     workTitle: "Quelques-unes de nos créations.",
+    workFeature: { src: "/videos/bagues/marquise-anneau-europeen", name: "Marquise, anneau européen", meta: "Pont serti, pierre cachée", alt: "Vidéo : bague marquise à tête florale, anneau européen et pont serti, qui tourne sur un plateau" },
     workLink: "Toutes les réalisations",
     work: [
       { ring: "ovalHiddenHalo" as Ring, name: "Ovale, halo caché", metal: "Or jaune", alt: "Bague solitaire ovale avec halo caché, en or jaune" },
@@ -354,11 +355,14 @@ const fr = {
   },
   work: {
     motionEyebrow: "En mouvement",
-    motionTitle: "Trois créations, sous tous les angles.",
+    motionTitle: "Nos créations, sous tous les angles.",
     motionItems: [
+      { src: "/videos/bagues/marquise-anneau-europeen", title: "Marquise, anneau européen", meta: "Pont serti, pierre cachée" },
       { src: "/videos/bagues/marquise-florale-or-jaune", title: "Marquise, tête florale", meta: "Or jaune" },
-      { src: "/videos/bagues/marquise-halo-or-blanc", title: "Marquise, halo caché", meta: "Or blanc" },
+      { src: "/videos/bagues/ovale-halo-cache", title: "Ovale, halo caché", meta: "Pierre cachée dans l’anneau" },
       { src: "/videos/bagues/solitaire-rose-or-jaune", title: "Solitaire, diamant rose", meta: "Laboratoire, or jaune" },
+      { src: "/videos/bagues/marquise-halo-or-blanc", title: "Marquise, halo caché", meta: "Or blanc" },
+      { src: "/videos/bagues/marquise-alliance-pavee", title: "Marquise et alliance pavée", meta: "Or jaune" },
     ],
     eyebrow: "Réalisations",
     title: "Chaque bague a son histoire.",
@@ -713,6 +717,7 @@ const en: SiteContent = {
     ],
     workEyebrow: "Our work",
     workTitle: "A few of our creations.",
+    workFeature: { src: "/videos/bagues/marquise-anneau-europeen", name: "Marquise, European shank", meta: "Set bridge, hidden gem", alt: "Video: marquise ring with a floral head, European shank and set bridge, turning on a turntable" },
     workLink: "All our work",
     work: [
       { ring: "ovalHiddenHalo" as Ring, name: "Oval, hidden halo", metal: "Yellow gold", alt: "Oval solitaire ring with a hidden halo, in yellow gold" },
@@ -865,11 +870,14 @@ const en: SiteContent = {
   },
   work: {
     motionEyebrow: "In motion",
-    motionTitle: "Three creations, from every angle.",
+    motionTitle: "Our creations, from every angle.",
     motionItems: [
+      { src: "/videos/bagues/marquise-anneau-europeen", title: "Marquise, European shank", meta: "Set bridge, hidden gem" },
       { src: "/videos/bagues/marquise-florale-or-jaune", title: "Marquise, floral head", meta: "Yellow gold" },
-      { src: "/videos/bagues/marquise-halo-or-blanc", title: "Marquise, hidden halo", meta: "White gold" },
+      { src: "/videos/bagues/ovale-halo-cache", title: "Oval, hidden halo", meta: "Hidden gem in the band" },
       { src: "/videos/bagues/solitaire-rose-or-jaune", title: "Solitaire, pink diamond", meta: "Lab-grown, yellow gold" },
+      { src: "/videos/bagues/marquise-halo-or-blanc", title: "Marquise, hidden halo", meta: "White gold" },
+      { src: "/videos/bagues/marquise-alliance-pavee", title: "Marquise with pavé band", meta: "Yellow gold" },
     ],
     eyebrow: "Our work",
     title: "Every ring has its story.",

@@ -7,7 +7,7 @@ import { LINKS, PHONE_DISPLAY } from "@/lib/site-content";
 import Rich from "../Rich";
 import { useSite } from "../useSite";
 import { ArrowRight, ArrowUpRight, Check, Eyebrow, FinalCta, OfficeCards, PaymentOptions, RingPhoto, RuledList, SectionHead, T } from "../ui";
-import VideoTiles from "../VideoTiles";
+import VideoTiles, { LoopVideo } from "../VideoTiles";
 
 const sectionPad = { paddingTop: "clamp(88px, 10vw, 144px)", paddingBottom: "clamp(88px, 10vw, 144px)" };
 
@@ -209,16 +209,17 @@ export default function HomePage() {
           <SectionHead eyebrow={h.workEyebrow} title={h.workTitle} id="realisations" link={{ href: LINKS.work, label: h.workLink }} />
           <div className="flex flex-wrap gap-6">
             <figure className="bj-reveal flex min-w-0 flex-col" style={{ flex: "1 1 460px" }}>
-              <RingPhoto
-                ring={h.work[0].ring}
-                alt={h.work[0].alt}
-                sizes="(max-width: 1100px) 100vw, 620px"
+              <LoopVideo
+                src={h.workFeature.src}
+                label={h.workFeature.alt}
+                pauseLabel={c.common.pauseVideo}
+                playLabel={c.common.playVideo}
                 className="w-full flex-auto"
                 style={{ minHeight: 440 }}
               />
               <figcaption className="mt-4 flex justify-between gap-4 text-[13px] tracking-[.06em] text-beto-gray">
-                <span className="text-beto-black">{h.work[0].name}</span>
-                <span>{h.work[0].metal}</span>
+                <span className="text-beto-black">{h.workFeature.name}</span>
+                <span>{h.workFeature.meta}</span>
               </figcaption>
             </figure>
             <div className="bj-t2 bj-grid-2m grid min-w-0 content-start" style={{ flex: "1 1 460px", gridTemplateColumns: "repeat(auto-fit, minmax(min(200px, 100%), 1fr))", gap: 24 }}>
