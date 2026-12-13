@@ -40,7 +40,7 @@ SCRIPT["global"] = [dict(type="grain", vig=0.5, amt=0.04), dict(type="frame")]
 EN = dict(
     name="X_marquise_name_en_v1",
     music="866",
-    first_shots=[dict(clip="u:C067.mov", start=4.6, zoom=1.3, cx=1040, cy=2050, speed=0.8)],
+    first_shots=[dict(clip="u:C041.mov", start=1.0, zoom=1.3, cx=1000, cy=1950, speed=0.8)],  # pas C067 : même bague que la 1re image FR (C068)
     texts=[
         "Why is it called a *marquise*?",
         "Legend has it that Louis {XV=the fifteenth} had it cut around {1740=seventeen forty}, for the Marquise de *Pompadour*.",
