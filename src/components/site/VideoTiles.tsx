@@ -75,11 +75,15 @@ export default function VideoTiles({
   );
 }
 
-/** Lecture des vidéos d'un bloc : seulement visible, jamais avec « moins de mouvement », pause au choix. */
+/**
+ * Lecture des vidéos d'un bloc : chaque vidéo se charge et joue seulement quand elle est à l'écran,
+ * jamais avec « moins de mouvement », et le bouton met tout le bloc en pause.
+ */
 function useLoopPlayback(ref: RefObject<HTMLElement | null>) {
   const [userPaused, setUserPaused] = useState(false);
   const [reduce, setReduce] = useState(false);
-  const [visible, setVisible] = useState(false);
+  const blocked = useRef(false);
+  const apply = useRef<() => void>(() => {});
 
   useEffect(() => {
     const mq = window.matchMedia?.("(prefers-reduced-motion: reduce)");
@@ -93,22 +97,33 @@ function useLoopPlayback(ref: RefObject<HTMLElement | null>) {
   useEffect(() => {
     const el = ref.current;
     if (!el || typeof IntersectionObserver === "undefined") return;
-    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { rootMargin: "120px 0px", threshold: 0.15 });
-    io.observe(el);
+    const videos = Array.from(el.querySelectorAll("video"));
+    const visible = new Set<HTMLVideoElement>();
+    apply.current = () =>
+      videos.forEach((v) => {
+        v.muted = true;
+        if (visible.has(v) && !blocked.current) v.play().catch(() => {});
+        else v.pause();
+      });
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          const v = e.target as HTMLVideoElement;
+          if (e.isIntersecting) visible.add(v);
+          else visible.delete(v);
+        });
+        apply.current();
+      },
+      { rootMargin: "120px 0px", threshold: 0.15 },
+    );
+    videos.forEach((v) => io.observe(v));
     return () => io.disconnect();
   }, [ref]);
 
-  const playing = visible && !userPaused && !reduce;
-
   useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    el.querySelectorAll("video").forEach((v) => {
-      v.muted = true;
-      if (playing) v.play().catch(() => {});
-      else v.pause();
-    });
-  }, [playing, ref]);
+    blocked.current = userPaused || reduce;
+    apply.current();
+  }, [userPaused, reduce]);
 
   return { reduce, userPaused, setUserPaused };
 }
