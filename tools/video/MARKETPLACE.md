@@ -59,3 +59,12 @@ Les prix ci-dessus sont des prix des Fêtes (Rayane, 21 nov. 2026) : voir FAITS.
 - Marquise solitaire sur anneau de petites marquises et de petits ronds, or jaune : carat, titre de l'or, nature des petites pierres et prix à confirmer.
 - La pierre verte cachée dans l'anneau (ovale et marquise 3 ct) n'est jamais mentionnée tant que Rayane n'a pas dit ce que c'est.
 - Outils : `still.py` et `cropbox.py` (recadrage carré autour de la bague entière, d'après `ringframe.extents`) ; ils restent dans le dossier de travail.
+
+## Photos des vidéos pro de Rayane (14 déc. 2026)
+- Les vidéos du Drive « Bague vidéo pro » sont déjà éclairées et étalonnées par Rayane : **étalonnage léger seulement** (netteté légère, +3 % de couleur au plus). La courbe sombre de `studio_still.py` ne s'applique pas à ces vidéos.
+- Aucune photo ni image de vidéo où la gravure intérieure personnelle d'un client (initiales, chiffres) se lit. Vérifier en pleine résolution.
+- Vidéo de l'annonce : 4:5 (1080 × 1350), environ 20 s, tous les angles, la pierre qui brille en main au début et à la fin, puis le logo. Assez légère pour un courriel (environ 5 Mo).
+- Courriel à Lauren toujours en anglais ; elle fait ses changements dans sa propre discussion.
+
+## Annonce préparée le 14 déc. 2026
+- Marquise 4 ct gravée à la main, diamant de laboratoire E VVS2 IGI, or jaune 14k, monture cathédrale, 6 griffes d'aigle, gravure sur les 3/4 du tour (partie lisse pour la mise à grandeur), anneau de 2,75 mm bordé de milgrain : **3 150 $ + taxes** (Rayane, 14 déc.). Bague d'un client, demande surprise : rien avant la demande et son accord. Les pierres cachées de ce client ne sont pas dans l'annonce.
