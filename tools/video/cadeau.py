@@ -7,7 +7,12 @@ Not a reel: no hook, no caption. It is sent privately to the client by Rayane.
     python3 cadeau.py <spec.json> <outdir>
 spec = {"name": "...", "music": "225.mp3", "music_start": 0, "xfade": 0.45,
         "shots": [{"clip": path, "start": 6.0, "dur": 3.0, "zoom": [1.8, 2.0], "center": optional [x, y]}],
-        "card": {"line": "Créée pour Elliott · Montréal", "dur": 3.2}}
+        "card": {"line": "Créée pour Elliott · Montréal", "dur": 3.2},
+        "grade": optional, "leger" (default) | "boucle" | an ffmpeg filter string}
+
+Grade (Rayane, 14 déc. 2026): his pro footage is already graded and lit. "leger" keeps it as shot
+(light sharpening on luma, +3 % saturation): no contrast, curves or brightness that would darken the
+shadows and dull the stone, the gold and the hand engraving. "boucle" is the old reel grade.
 """
 import json
 import os
@@ -21,13 +26,19 @@ REPO = os.path.dirname(os.path.dirname(HERE))
 LOGO = f"{REPO}/tools/invoicing/assets/logo.png"  # official logo, never modified
 FONT = os.environ.get("BETO_FONT", "")
 FPS = 24
+LIGHT_GRADE = "unsharp=5:5:0.3:5:5:0,eq=saturation=1.03"
+
+
+def grade_of(spec):
+    g = spec.get("grade", "leger")
+    return {"leger": LIGHT_GRADE, "boucle": GRADE}.get(g, g)
 
 
 def run(cmd):
     subprocess.run(cmd, check=True)
 
 
-def shot(s, out):
+def shot(s, out, grade=LIGHT_GRADE):
     """One shot from the 4K source: slow push-in from zoom[0] to zoom[1], centred on the ring."""
     fr, pfps = proxy_frames(s["clip"])
     cx, cy = s.get("center") or ring_center(fr, int(s["start"] * pfps), int((s["start"] + s["dur"]) * pfps))
@@ -38,7 +49,7 @@ def shot(s, out):
     zp = (f"zoompan=z='{z}':x='min(max(iw*{cx:.3f}-iw/zoom/2,0),iw-iw/zoom)':"
           f"y='min(max(ih*{cy:.3f}-ih/zoom/2,0),ih-ih/zoom)':d=1:s=1080x1920:fps={FPS}")
     run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{s['start']:.3f}", "-t", f"{s['dur']:.3f}",
-         "-i", s["clip"], "-vf", f"fps={FPS},{zp},{GRADE},setsar=1,format=yuv420p",
+         "-i", s["clip"], "-vf", f"fps={FPS},{zp},{grade},setsar=1,format=yuv420p",
          "-an", "-c:v", "libx264", "-preset", "slow", "-crf", "12", out])
     return [round(cx, 3), round(cy, 3)]
 
@@ -86,7 +97,7 @@ def render(spec, out):
     parts, durs = [], []
     for k, s in enumerate(spec["shots"]):
         p = os.path.join(tmp, f"s{k}.mp4")
-        s["center_used"] = shot(s, p)
+        s["center_used"] = shot(s, p, grade_of(spec))
         parts.append(p)
         durs.append(s["dur"])
     if spec.get("card"):
