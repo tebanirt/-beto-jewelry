@@ -12,26 +12,26 @@ spec = {"name": "...", "music": "225.mp3", "music_start": 0, "xfade": 0.45,
 
 Grade (Rayane, 14 déc. 2026): his pro footage is already graded and lit. "leger" keeps it as shot
 (light sharpening on luma, +3 % saturation): no contrast, curves or brightness that would darken the
-shadows and dull the stone, the gold and the hand engraving. "boucle" is the old reel grade.
+shadows and dull the stone, the gold and the hand engraving. "boucle" is the old dark reel grade (GRADE_ANCIEN).
 """
 import json
 import os
 import subprocess
 import sys
 
-from boucle import GRADE, proxy_frames, ring_center
+from boucle import GRADE, GRADE_ANCIEN, proxy_frames, ring_center
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 LOGO = f"{REPO}/tools/invoicing/assets/logo.png"  # official logo, never modified
 FONT = os.environ.get("BETO_FONT", "")
 FPS = 24
-LIGHT_GRADE = "unsharp=5:5:0.3:5:5:0,eq=saturation=1.03"
+LIGHT_GRADE = GRADE
 
 
 def grade_of(spec):
     g = spec.get("grade", "leger")
-    return {"leger": LIGHT_GRADE, "boucle": GRADE}.get(g, g)
+    return {"leger": LIGHT_GRADE, "boucle": GRADE_ANCIEN}.get(g, g)
 
 
 def run(cmd):

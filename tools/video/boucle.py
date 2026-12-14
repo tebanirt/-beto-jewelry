@@ -19,7 +19,10 @@ import sys
 import numpy as np
 
 FONT = os.environ.get("BETO_FONT", "")
-GRADE = "eq=contrast=1.16:brightness=-0.025:saturation=1.06,curves=all='0/0 0.25/0.16 0.6/0.63 1/1',unsharp=5:5:0.5"
+# Rayane, 14 déc. 2026: the pro footage is already graded and lit, never darken it (no contrast,
+# curves or brightness cut): the stone must sparkle and the gold and the engraving keep every detail.
+GRADE = "unsharp=5:5:0.3:5:5:0,eq=saturation=1.03"
+GRADE_ANCIEN = "eq=contrast=1.16:brightness=-0.025:saturation=1.06,curves=all='0/0 0.25/0.16 0.6/0.63 1/1',unsharp=5:5:0.5"
 
 
 def probe_dur(p):

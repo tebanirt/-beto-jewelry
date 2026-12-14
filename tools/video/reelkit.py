@@ -105,7 +105,8 @@ TM = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
 GRADE = ("curves=master='0/0 0.06/0.02 0.25/0.21 0.5/0.48 0.75/0.77 0.92/0.95 1/1',"
          "vibrance=intensity=0.18,unsharp=lx=13:ly=13:la=0.30:cx=5:cy=5:ca=0,unsharp=5:5:0.55:5:5:0")
 # b-roll is already graded by the videographer: only a light polish
-GRADE_SDR = "curves=master='0/0 0.04/0.02 0.5/0.49 0.96/0.97 1/1',vibrance=intensity=0.08,unsharp=5:5:0.35:5:5:0"
+# no curves since 14 déc. 2026 (Rayane: never darken his graded footage)
+GRADE_SDR = "vibrance=intensity=0.06,unsharp=5:5:0.3:5:5:0"
 ENC = ["-c:v", "libx264", "-preset", "fast", "-crf", "11", "-pix_fmt", "yuv420p",
        "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709"]
 CACHE = f"{E}/cache"

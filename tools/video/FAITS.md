@@ -119,3 +119,6 @@ Toujours dire « aux États-Unis » et « selon The Knot ». Aucun chiffre canad
 - **Part du laboratoire, autre source américaine** : environ 51 % des nouvelles bagues de fiançailles évaluées de janvier à juin 2026 avaient une pierre de laboratoire, contre environ 6 % en 2019 (données d'évaluations de BriteCo, assureur de bijoux américain, 2026). Toujours « aux États-Unis » ; à recouper avant de l'utiliser seul.
 - **À ne pas utiliser** : la baisse des prix de gros du laboratoire (rapport De Beers 2026). Dit dans une vidéo, ça devient un jugement entre naturel et laboratoire.
 
+
+## Ajoutés le 14 déc. 2026
+- **Pureté (clarity) du GIA** : 11 grades, de FL (sans inclusion ni défaut visible à un grossissement de 10×) jusqu'à I3. VVS1 et VVS2 : inclusions si légères qu'un gradeur expérimenté a du mal à les voir à 10× (GIA, « 4Cs : Clarity », gia.edu/gia-about/4cs-clarity, lu le 14 déc. 2026). Sur un certificat, « E » est la **couleur** et « VVS2 » la **pureté** : ne jamais dire que « E VVS2 » mesure seulement la pureté (erreur corrigée dans `explainers/vvs2.py` avant publication).
