@@ -57,7 +57,8 @@ def spoken(text):
 
 
 def norm(w):
-    w = unicodedata.normalize("NFD", w.lower())
+    w = w.lower().replace("œ", "oe").replace("æ", "ae")  # NFD leaves the ligatures whole: « cœur » would never match « coeur »
+    w = unicodedata.normalize("NFD", w)
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")
     return re.sub(r"[^a-z0-9]", "", w)
 
@@ -191,8 +192,10 @@ def whisper_words(paths, lang="fr"):
 
 
 def wer(ref_words, hyp_words):
-    a = [norm(w) for w in ref_words if norm(w)]
-    b = [norm(w) for w in hyp_words if norm(w)]
+    # Whisper splits elisions (« qu 'une », « l 'amour »): split both sides on apostrophes before comparing
+    split = lambda ws: [x for w in ws for x in re.split(r"['’]", w)]
+    a = [norm(w) for w in split(ref_words) if norm(w)]
+    b = [norm(w) for w in split(hyp_words) if norm(w)]
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
     match = sum(bl.size for bl in sm.get_matching_blocks())
     return 1 - match / max(1, len(a))

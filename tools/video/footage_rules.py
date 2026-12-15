@@ -16,6 +16,9 @@ BANNED = {
     "b1622602", "b1623343", "b1624169",
     # ring held at the tip of a black-glove finger (b1625425); loose stones laid on the client's fingers (b1631410)
     "b1625425", "b1631410",
+    # added 15 Dec 2026 (frame check): loose stones on the client's hand (b1630681); trial ring held by the black glove
+    # on a finger that may be the pinky (b1623967)
+    "b1630681", "b1623967",
     # laptop screen = a competitor's product page (brilliantearth.com « Secret Garden », « Choose this setting ») with
     # Rayane's personal browser tabs: never presented as our 3D design (found 12 Nov 2026). Use the real CAD instead.
     "b1626602", "b1627599",
