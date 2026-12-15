@@ -6,7 +6,7 @@
 # Semaine du 14 déc. : étalonnage léger (images telles que filmées), la variable de la semaine.
 # Plans : N1105846 (sciage d'une monture, gants : la personne de la 1re image), C068 (rien n'est dit de sa pierre
 # ni de son métal), N1113049 (polissage), N1085654 et N1086224 (écrins), C056 (halo caché).
-# Aucune bague ni pierre sur un doigt. Pas de C041 à C043 ni C064 (Benny), pas de C074 à C077.
+# Aucune bague ni pierre sur un doigt. Pas de C041 à C043 ni C064 (retirés du portfolio le 11 déc.), pas de C074 à C077.
 # Voix : Pocket TTS « estelle » (Kyutai ; voix CML-TTS, CC BY 4.0 : crédit dans la description).
 
 GOLD = "#d8b46a"
