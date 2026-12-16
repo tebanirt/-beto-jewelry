@@ -9,6 +9,7 @@
 # Plans : F1617419 (Rayane et une cliente au bureau, ralenti, 1,4 s de source au plus : la personne de la 1re image), F1621163 (coffret de diamants),
 # N1086738 (écrin), N1105846 (sciage d'une monture), N1114220 (moteur de polissage), N1086069 et N1086224 (écrins).
 # Aucune bague sur un doigt, aucune bague tenue au gant sur fond bleu.
+# « de un carat » se prononçait « d'Ankara » (contrôle Whisper du 16 déc.) : la voix dit « d'un carat ».
 # Voix : Pocket TTS « estelle » (Kyutai ; voix CML-TTS, CC BY 4.0 : crédit dans la description).
 
 GOLD = "#d8b46a"
@@ -26,7 +27,7 @@ SCRIPT = dict(
              shots=[dict(clip="b1617419", start=0.0, zoom=1.1, speed=0.65, slowmo=True)],
              els=[dict(type="scrim", stops=SCRIM_TOP),
                   dict(type="title", text="AVEC QUOI ?", y=420, size=140, italic=True, color=GOLD, push=True)]),
-        dict(text="Chez {Beto=Béto} : un *certificat* {IGI=I, G, I} pour toute pierre de {1=un} carat et plus.",
+        dict(text="Chez {Beto=Béto} : un *certificat* {IGI=I, G, I} pour toute pierre {de 1=d'un} carat et plus.",
              shots=[dict(clip="b1621163", start=0.3, zoom=1.15, speed=0.8)],
              els=[dict(type="scrim", stops=SCRIM_TOP),
                   dict(type="chip", at="@certificat", text="1 · CERTIFICAT IGI", y=420, size=44),
@@ -67,7 +68,7 @@ EN = dict(
         "At {Beto=Bay-toe} Jewelry: an {IGI=I, G, I} *certificate* for every stone of {1=one} carat and up.",
         "A *certificate* of authenticity for the ring, so you can get it insured.",
         "One free *resizing*, after you receive it.",
-        "*Cleaning* and polishing, for life.",
+        "*Cleaning* and polishing, included for life.",
         "And a {12=twelve} month *warranty* on manufacturing defects.",
         "Save this to compare. And for your custom ring: free consultation with Rayane, link in bio.",
     ],

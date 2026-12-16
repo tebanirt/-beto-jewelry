@@ -2,7 +2,8 @@
 # publié le 13 déc., le meilleur de sa semaine). Règle du brief §10 : une seule chose changée à la fois. Ici, SEULEMENT la 1re image : le visage
 # de Rayane en consultation (F1620314, ralenti, sa 1re seconde seulement : footage_rules.MAXEND), puis le plan de la v1
 # (mains gantées au sciage, N1104227) pour la fin de la phrase.
-# Même texte, même voix, même musique (228), même ordre. L'étalonnage léger vient de la variable de la semaine.
+# Même texte, même voix, même musique (228), même ordre. Seul ajout : un voile sombre en haut de la 1re phrase,
+# sinon le titre « 14K OU 18K ? » ne se lit pas sur le mur blanc du bureau (contrôle image du 16 déc.). L'étalonnage léger vient de la variable de la semaine.
 # Le jumeau anglais ouvre sur un autre plan de Rayane (F1619438) avec une autre musique (434).
 # Explainer court (~28 s) : 14 carats ou 18 carats, le chiffre en une phrase.
 # Faits : l'or pur = 24 carats ; 14 carats = 14 parts d'or sur 24 (environ 58 %) ; 18 carats = 18 sur 24 (75 %) ;
@@ -24,7 +25,8 @@ SCRIPT = dict(
     lines=[
         dict(text="{14=Quatorze} carats, {18=dix-huit} carats… Le chiffre te dit combien d'*or* il y a vraiment.",
              shots=[dict(clip="b1620314", start=0.0, speed=0.8, slowmo=True, w=1.0), dict(clip="u:N1104227.mov", start=0.0, zoom=1.2, speed=0.8, w=1.0)],
-             els=[dict(type="kicker", text="14K OU 18K ?", y=250, size=34, ls=8)]),
+             els=[dict(type="scrim", stops=[[0, "rgba(0,0,0,.62)"], [0.3, "rgba(0,0,0,.3)"], [0.5, "rgba(0,0,0,0)"]]),  # fond clair du bureau : sans voile, le titre du haut ne se lit pas
+                  dict(type="kicker", text="14K OU 18K ?", y=250, size=34, ls=8)]),
         dict(text="L'or pur, c'est {24=vingt-quatre} carats. Mais il est trop *mou* pour une bague portée tous les jours.",
              shots=[dict(clip="u:N1104619.mov", start=0.0, zoom=1.2, speed=0.8)],
              els=[dict(type="scrim", stops=[[0, "rgba(0,0,0,.72)"], [0.38, "rgba(0,0,0,.5)"], [0.62, "rgba(0,0,0,0)"]]),  # darken the top so the gold title reads

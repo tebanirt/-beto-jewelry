@@ -6,7 +6,7 @@
 # Chez Beto : mise à grandeur offerte, un seul ajustement, après la réception (FAITS.md ; jamais « à vie »).
 # Semaine du 14 déc. : étalonnage léger (images telles que filmées), la variable de la semaine.
 # Plans : N1106820 (limage d'un anneau en or : les mains au travail en 1re image), N1111529 (l'anneau en cercle),
-# N1104619 (bague sur la cheville d'établi), N1104119 (sciage d'un anneau en or), N1085899 et F1656836 (écrins).
+# N1104619 (bague sur la cheville d'établi), N1104967 (lime ; N1104605 écarté : bague pincée au bout du gant), N1104119 (sciage d'un anneau en or), N1085899 et F1656836 (écrins).
 # Aucune bague sur un doigt, aucune bague tenue au gant sur fond bleu (règle du doigt ganté).
 # Voix : Pocket TTS « estelle » (Kyutai ; voix CML-TTS, CC BY 4.0 : crédit dans la description).
 
@@ -29,12 +29,16 @@ SCRIPT = dict(
              shots=[dict(clip="u:N1111529.mov", start=0.3, zoom=1.15, speed=0.8)],
              els=[dict(type="scrim", stops=SCRIM_TOP),
                   dict(type="title", at="@environ", text="≈ 0,4 mm", y=420, size=150, italic=True, color=GOLD, push=True)]),
-        dict(text="Exemple : la grandeur {3=trois} mesure {14,1=quatorze virgule un} millimètres. La grandeur {3½=trois et demie} : {14,5=quatorze virgule cinq}.",
+        dict(text="Exemple : la grandeur {3=trois} mesure {14,1=quatorze virgule un} millimètres.",
              shots=[dict(clip="u:N1104619.mov", start=0.0, zoom=1.15, speed=0.8)],
              els=[dict(type="scrim", stops=SCRIM_TOP),
-                  dict(type="chip", at="@mesure", text="3 → 14,1 mm", y=420, size=48),
-                  dict(type="chip", at="@demie", text="3½ → 14,5 mm", y=520, size=48),
-                  dict(type="chip", at="@demie", text="SOURCE : GIA", y=620, size=28)]),
+                  dict(type="chip", at="@mesure", text="3 → 14,1 mm", y=420, size=48)]),
+        dict(text="La grandeur {3½=trois et demie} : {14,5=quatorze virgule cinq}.",
+             shots=[dict(clip="u:N1104967.mov", start=0.5, zoom=1.15, speed=0.8)],
+             els=[dict(type="scrim", stops=SCRIM_TOP),
+                  dict(type="chip", text="3 → 14,1 mm", y=420, size=48),
+                  dict(type="chip", at=0.6, text="3½ → 14,5 mm", y=520, size=48),
+                  dict(type="chip", at=0.6, text="SOURCE : GIA", y=620, size=28)]),
         dict(text="Et si la grandeur n'est pas parfaite à la réception : chez {Beto=Béto}, une *mise à grandeur* est offerte.",
              shots=[dict(clip="u:N1104119.mov", start=2.0, zoom=1.15, speed=0.8)],
              els=[dict(type="scrim", stops=SCRIM_TOP),
@@ -58,13 +62,14 @@ EN = dict(
     texts=[
         "Half a *ring size*: how many millimeters is that?",
         "About {0.4=zero point four} of a millimeter, across the inside of the ring.",
-        "For example: size {3=three} measures {14.1=fourteen point one} millimeters. Size {3½=three and a half}: {14.5=fourteen point five}.",
+        "For example: size {3=three} measures {14.1=fourteen point one} millimeters.",
+        "Size {3½=three and a half}: {14.5=fourteen point five}.",
         "And if the size isn't perfect when you receive it: at {Beto=Bay-toe} Jewelry, one *resizing* is free.",
         "Planning a secret proposal? *Save this*.",
         "And for your custom ring: free consultation with Rayane, link in bio.",
     ],
     swap={"½ GRANDEUR ?": "½ SIZE?", "@environ": "@About", "≈ 0,4 mm": "≈ 0.4 mm",
-          "@mesure": "@measures", "3 → 14,1 mm": "3 → 14.1 mm", "@demie": "@half", "3½ → 14,5 mm": "3½ → 14.5 mm",
+          "@mesure": "@measures", "3 → 14,1 mm": "3 → 14.1 mm", "3½ → 14,5 mm": "3½ → 14.5 mm",
           "SOURCE : GIA": "SOURCE: GIA", "@mise": "@resizing", "MISE À GRANDEUR OFFERTE": "1 FREE RESIZING",
           "@Enregistre": "@Save", "ENREGISTRE-LA": "SAVE THIS", "@consultation": "@free",
           "Consultation gratuite": "Free consultation", "Lien en bio": "Link in bio", "Beto Jewelry · Montréal": "Beto Jewelry · Montreal"},
