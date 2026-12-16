@@ -37,6 +37,10 @@ BANNED = {
     "u:N1107433.mov", "u:N1107900.mov", "u:N1108248.mov", "u:N1109994.mov",
     # added 11 Dec 2026 (frame check of the English renders): same sanding session, the band sits on a black-glove finger
     "u:N1108791.mov", "u:N1107658.mov",
+    # added 16 Dec 2026 (frame check of the English render): the marquise ring sits on the tip of a black-glove
+    # finger in the first 2 s (and from ~3 s the laptop shows another brand's page); banque_plans already said
+    # « cadrage ambigu, à éviter » for N1104967 (ring held in the glove, maybe on a finger): now enforced here
+    "b1626012", "u:N1104967.mov",
 }
 
 # Clips that are fine only at the start (seconds of source).

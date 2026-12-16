@@ -9,6 +9,7 @@
 # Plans : F1617419 (Rayane et une cliente au bureau, ralenti, 1,4 s de source au plus : la personne de la 1re image), F1621163 (coffret de diamants),
 # N1086738 (écrin), N1105846 (sciage d'une monture), N1114220 (moteur de polissage), N1086069 et N1086224 (écrins).
 # Aucune bague sur un doigt, aucune bague tenue au gant sur fond bleu.
+# Anglais : 1re image F1632098 (les mains de Rayane au-dessus des bagues) ; F1626012 écarté le 16 déc. (bague au bout du gant).
 # « de un carat » se prononçait « d'Ankara » (contrôle Whisper du 16 déc.) : la voix dit « d'un carat ».
 # Voix : Pocket TTS « estelle » (Kyutai ; voix CML-TTS, CC BY 4.0 : crédit dans la description).
 
@@ -62,7 +63,7 @@ SCRIPT["global"] = [dict(type="grain", vig=0.5, amt=0.04), dict(type="frame")]
 EN = dict(
     name="X_whats_included_en_v1",
     music="399",
-    first_shots=[dict(clip="b1626012", start=0.0, zoom=1.1, speed=0.8)],
+    first_shots=[dict(clip="b1632098", start=0.4, zoom=1.1, speed=0.8, slowmo=True)],
     texts=[
         "Your engagement ring comes with *what*, exactly?",
         "At {Beto=Bay-toe} Jewelry: an {IGI=I, G, I} *certificate* for every stone of {1=one} carat and up.",
@@ -75,7 +76,7 @@ EN = dict(
     swap={"AVEC QUOI ?": "WITH WHAT?", "@certificat": "@certificate", "1 · CERTIFICAT IGI": "1 · IGI CERTIFICATE",
           "@pierre": "@stone", "DÈS 1 CARAT": "1 CARAT AND UP",
           "2 · CERTIFICAT D'AUTHENTICITÉ": "2 · CERTIFICATE OF AUTHENTICITY", "@assurer": "@insured",
-          "POUR L'ASSURANCE": "FOR INSURANCE", "@mise": "@resizing", "3 · MISE À GRANDEUR OFFERTE": "3 · 1 FREE RESIZING",
+          "POUR L'ASSURANCE": "FOR INSURANCE", "@mise": "@resizing", "3 · MISE À GRANDEUR OFFERTE": "3 · FREE RESIZING",
           "@nettoyage": "@Cleaning", "4 · NETTOYAGE À VIE": "4 · LIFETIME CLEANING", "@garantie": "@warranty",
           "5 · GARANTIE 12 MOIS": "5 · 12-MONTH WARRANTY", "@Enregistre": "@Save", "ENREGISTRE-LA": "SAVE THIS",
           "@consultation": "@free",

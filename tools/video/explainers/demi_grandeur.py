@@ -6,7 +6,7 @@
 # Chez Beto : mise à grandeur offerte, un seul ajustement, après la réception (FAITS.md ; jamais « à vie »).
 # Semaine du 14 déc. : étalonnage léger (images telles que filmées), la variable de la semaine.
 # Plans : N1106820 (limage d'un anneau en or : les mains au travail en 1re image), N1111529 (l'anneau en cercle),
-# N1104619 (bague sur la cheville d'établi), N1104967 (lime ; N1104605 écarté : bague pincée au bout du gant), N1104119 (sciage d'un anneau en or), N1085899 et F1656836 (écrins).
+# N1104619 (bague sur la cheville d'établi), N1106388 (sciage d'une monture ; N1104605 et N1104967 écartés : bague pincée au bout du gant, cadrage ambigu), N1104119 (sciage d'un anneau en or), N1085899 et F1656836 (écrins).
 # Aucune bague sur un doigt, aucune bague tenue au gant sur fond bleu (règle du doigt ganté).
 # Voix : Pocket TTS « estelle » (Kyutai ; voix CML-TTS, CC BY 4.0 : crédit dans la description).
 
@@ -34,7 +34,7 @@ SCRIPT = dict(
              els=[dict(type="scrim", stops=SCRIM_TOP),
                   dict(type="chip", at="@mesure", text="3 → 14,1 mm", y=420, size=48)]),
         dict(text="La grandeur {3½=trois et demie} : {14,5=quatorze virgule cinq}.",
-             shots=[dict(clip="u:N1104967.mov", start=0.5, zoom=1.15, speed=0.8)],
+             shots=[dict(clip="u:N1106388.mov", start=0.3, zoom=1.15, speed=0.8)],
              els=[dict(type="scrim", stops=SCRIM_TOP),
                   dict(type="chip", text="3 → 14,1 mm", y=420, size=48),
                   dict(type="chip", at=0.6, text="3½ → 14,5 mm", y=520, size=48),
