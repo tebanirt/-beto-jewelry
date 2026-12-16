@@ -30,6 +30,32 @@ FPS = rk.FPS
 
 # ---------------- text ----------------
 
+
+_SRC_LEN = {}
+
+
+def _avail(s):
+    """Seconds of output this shot can fill from its source (None for stills or unknown)."""
+    try:
+        path, kind, *_ = rk.src_info(s["clip"])
+    except Exception:
+        return None
+    if kind == "still":
+        return None
+    if path not in _SRC_LEN:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                           capture_output=True, text=True)
+        try:
+            _SRC_LEN[path] = float(r.stdout.strip())
+        except ValueError:
+            _SRC_LEN[path] = None
+    L = _SRC_LEN[path]
+    if L is None:
+        return None
+    end = fr.MAXEND.get(s["clip"], L)
+    eff = s.get("speed", 1.0) * (0.5 if s.get("slowmo") else 1.0)
+    return max(0.0, min(L, end) - s.get("start", 0)) / eff
+
 def parse(text):
     """-> list of tokens {show, say, hl}; say may be several spoken words."""
     toks = []
@@ -364,7 +390,7 @@ def build(script, voice=None, out_dir=None, preview=False):
         e = dict(e); e.setdefault("at", 0); e["until"] = total if e.get("until") in (None, "total") else e["until"]
         els.append(e)
     # shots: each line's span [start, next start) split between its shots by weight; first line starts at 0
-    items = []
+    items, nfrs = [], []
     for li, l in enumerate(lines):
         a = 0.0 if li == 0 else starts[li]
         b = starts[li + 1] if li + 1 < len(lines) else total
@@ -383,7 +409,11 @@ def build(script, voice=None, out_dir=None, preview=False):
                       fitbg=s.get("fitbg"), fitw=s.get("fitw"), reveal=s.get("reveal"))
             if dd < 1.95 and not s.get("short_ok"):
                 print(f"WARN shot under 2 s: line {li} shot {k} {dd:.2f}s")
-            items.append(sp); acc += dd
+            avail = _avail(s)
+            if avail is not None and avail + 0.3 < dd:
+                print(f"WARN clip too short, last frame held {dd - avail:.1f}s: line {li} shot {k} {s['clip']} "
+                      f"(has {avail:.1f}s, needs {dd:.1f}s): add slowmo=True, a lower speed or a second shot")
+            items.append(sp); nfrs.append(nfr); acc += dd
     out_dir = out_dir or f"{rk.WORK}/trials"
     os.makedirs(out_dir, exist_ok=True)
     work = f"{rk.WORK}/explainer/{name}"
@@ -394,7 +424,10 @@ def build(script, voice=None, out_dir=None, preview=False):
     files = [rk.render_shot(s) for s in items]
     inp = sum((["-i", f] for f in files), [])
     n = len(files)
-    fc = "".join(f"[{i}:v]fps={FPS},setsar=1,settb=1/{FPS},setpts=N/({FPS}*TB)[c{i}];" for i in range(n))
+    # each shot is held to exactly its planned frame count: a source clip that runs out freezes on its last frame
+    # instead of pulling every later shot earlier (16 Dec 2026: the shots drifted up to 3 s from the voice)
+    fc = "".join(f"[{i}:v]fps={FPS},setsar=1,settb=1/{FPS},setpts=N/({FPS}*TB),"
+                 f"tpad=stop_mode=clone:stop_duration=30,trim=end_frame={nfrs[i]},setpts=PTS-STARTPTS[c{i}];" for i in range(n))
     fc += "".join(f"[c{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
     base = f"{work}/base.mp4"
     rk.run(["ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", fc, "-map", "[v]", "-t", f"{total:.3f}", *rk.ENC, base])
