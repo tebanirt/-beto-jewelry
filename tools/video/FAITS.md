@@ -122,3 +122,7 @@ Toujours dire « aux États-Unis » et « selon The Knot ». Aucun chiffre canad
 
 ## Ajoutés le 14 déc. 2026
 - **Pureté (clarity) du GIA** : 11 grades, de FL (sans inclusion ni défaut visible à un grossissement de 10×) jusqu'à I3. VVS1 et VVS2 : inclusions si légères qu'un gradeur expérimenté a du mal à les voir à 10× (GIA, « 4Cs : Clarity », gia.edu/gia-about/4cs-clarity, lu le 14 déc. 2026). Sur un certificat, « E » est la **couleur** et « VVS2 » la **pureté** : ne jamais dire que « E VVS2 » mesure seulement la pureté (erreur corrigée dans `explainers/vvs2.py` avant publication).
+
+## Ajoutés le 17 déc. 2026
+- **Le carat (poids)** : 1 carat = 200 mg = 0,2 g, donc 5 carats = 1 g. Le carat métrique a été adopté en octobre 1907 à Paris, à la 4e Conférence générale des poids et mesures. Le mot vient du grec *kerátion*, la graine de caroube. Les graines de caroube passaient pour toutes du même poids, mais elles varient autant que les autres graines (Turnbull et coll., 2006). Source : Wikipédia, « Carat (mass) », lu le 17 déc. 2026. Dire « on croyait », jamais « les marchands pesaient vraiment avec des graines » comme un fait sûr.
+- **Idée écartée (17 déc.)** : un chiffre précis sur l'histoire du GIA. Faits non vérifiés (page du GIA inaccessible) : ne pas l'utiliser.
