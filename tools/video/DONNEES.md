@@ -1542,3 +1542,12 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - 19 déc. : `X_ring_finger_en_v1`, `X_demi_grandeur_v1`, `X_inclus_bague_v1`, `X_halo_100_en_v1`.
   - 20 déc. : `X_half_size_en_v1` (17 h 10), `X_carat_poids_v1` (19 h 30), `X_combien_temps_v1` (21 h), `X_whats_included_en_v1` (22 h 15).
   - 21 déc. : `X_carat_weight_en_v1` (17 h 10), `X_how_long_en_v1` (22 h 15).
+
+## 18 déc. 2026 — production quotidienne (pause des publications)
+
+- **Pause** (Rayane, 17 déc., leçon 72faa1ba) : aucune publication ni aucun conteneur. Seulement les chiffres, les commentaires et la banque vidéo. Le reel `X_vvs2_v1` du 17 déc. a été supprimé par Rayane ; `X_vvs2_en_v1`, `X_annulaire_v1`, `X_halo_100_v1` et `X_gold_karats_en_v2` ne sortent pas.
+- **Abonnés** : 272 (aucun changement depuis le 17 déc.).
+- **Meilleur (43 h)** : `X_two_months_salary_en_v1`, 47 vues, 54,8 % de sauts, 8,3 s regardées : le meilleur reel du 15 au 17 déc. Le français `X_deux_mois_salaire_v1` plafonne à 40 vues (55,3 %, 5,2 s) à 60 h.
+- **Pire** : `X_one_or_two_carats_en_v1`, 4 vues à 45 h : presque pas distribué. `X_custom_90_en_v1` : 25 vues, 92 % de sauts, 1,8 s.
+- **Français contre anglais** : sur le même concept, l'anglais retient plus longtemps (8,3 s contre 5,2 s) pour le même taux de sauts. Les reels français des 15 et 16 déc. n'ont plus bougé depuis 48 h.
+- **Commentaires** : rien de nouveau. Le seul commentaire depuis le 11 déc. (« Lab », 14 déc.) a déjà sa réponse. **Drive** : aucun nouveau fichier depuis le 14 déc. (C085 à C091, déjà dans la banque), aucun message vocal.
