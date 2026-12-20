@@ -3,6 +3,15 @@
 Ce qui a été monté pendant le sprint, avec les réglages exacts pour le refaire.
 Rien n'a été publié. Les fichiers vidéo ne sont pas dans ce dépôt (trop lourds) : ils ont été envoyés à Rayane dans la conversation.
 
+> **Mise à jour du 20 décembre, en soirée.** Ce document décrit la première version des montages.
+> Les versions finales ont des textes plus courts et des plans plus longs, pour respecter la règle
+> de lecture (au moins 2 s par plan, 2,5 s pour l'accroche). Deux cadrages ont aussi été corrigés
+> après une vérification image par image : la bague passait sous le texte dans le plan 2 de A03
+> et dans le plan du rubis de F01 et F01b.
+> **La référence, ce sont les fiches** de `marketing/video-system/outils/specs/` : elles donnent
+> les coupes, les cadrages et les textes exacts des fichiers finaux, et `reel_cut.py` les refait
+> à l'identique.
+
 ## Vidéos rendues
 
 | Fichier | Durée | Bague | Première image | État |
