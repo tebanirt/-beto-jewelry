@@ -1,0 +1,33 @@
+{
+ "name": "BETO_A03_alternance_FR",
+ "shots": [
+  {
+   "clip": "C083",
+   "ss": 3.0,
+   "d": 3.0,
+   "z": 1.5,
+   "cx": 0.5,
+   "cy": 0.617,
+   "text": "Compte les pierres."
+  },
+  {
+   "clip": "C083",
+   "ss": 9.5,
+   "d": 3.5,
+   "z": 1.5,
+   "cx": 0.5,
+   "cy": 0.617,
+   "text": "Marquises et ronds, en alternance."
+  },
+  {
+   "clip": "C083",
+   "ss": 0.4,
+   "d": 2.5,
+   "z": 1.5,
+   "cx": 0.5,
+   "cy": 0.617,
+   "wordmark": "BETO JEWELRY",
+   "sub": "SUR MESURE · MONTRÉAL"
+  }
+ ]
+}
