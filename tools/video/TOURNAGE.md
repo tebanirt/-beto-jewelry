@@ -146,7 +146,8 @@ Matériel déjà en main (confirmé par Rayane le 16 nov. 2026) :
 - **iPhone 17 Pro Max** : mode macro, téléobjectif 4x (100 mm) et 8x (200 mm), Apple Log 2, ProRes RAW, 4K à 120 i/s (en ProRes, seulement sur un disque externe) ;
 - trépied JOILCAN 68″ avec télécommande Bluetooth ;
 - micro DJI Mic Mini 2 (le récepteur se branche directement dans le port USB-C de l'iPhone) ;
-- une boîte à lumière pour photo de produits, avec lumière intégrée et fonds (Amazon, environ 60 $).
+- une boîte à lumière pour photo de produits, avec lumière intégrée et fonds (Amazon, environ 60 $) ;
+- **2 Ulanzi VL49 RGB** et un **plateau tournant motorisé JAYEGT** (commande Amazon livrée le 22 nov. 2026, capture d'écran envoyée par Rayane le 20 déc.) : ne plus les mettre dans un panier.
 
 Réglages iPhone communs :
 - Réglages > Appareil photo > Enregistrement vidéo : 4K. **Vidéo HDR désactivée** (sinon, voile blanc).
@@ -448,6 +449,6 @@ Prix lus sur Amazon.ca le 20 déc. 2026 vers 23 h 40, avant taxes ; tous expédi
 | Ensemble tout-en-un | [EMART, support 8,5 × 10 pi + toile noire 10 × 12 pi](https://www.amazon.ca/dp/B0F4KGXJ7Y) | 153,24 $ | Expédié par Amazon US. 35 $ de plus que support + toile séparés. |
 
 - Fond + structure : 117,97 $, soit 135,64 $ taxes incluses.
-- Avec le VL49 : 141,59 $, soit 162,79 $ taxes incluses.
-- Panier complet (boîte à lumière EMART du §8.8 + VL49 + support + toile) : 201,58 $, soit 231,77 $ taxes incluses.
+- Le VL49 n'est plus à acheter : Rayane en a déjà deux (voir §7). Les paniers A et B du §8.8 baissent de 23,62 $ avant taxes.
+- Panier complet (boîte à lumière EMART du §8.8 + support + toile) : 177,96 $, soit 204,61 $ taxes incluses.
 - Test à la réception (10 secondes) : les cheveux et les épaules se détachent du noir ; la toile sort noire, sans plis ; la barre n'entre pas dans le cadre. Exposition verrouillée sur le visage (le noir trompe l'exposition automatique).
