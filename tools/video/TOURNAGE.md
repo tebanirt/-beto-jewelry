@@ -451,4 +451,6 @@ Prix lus sur Amazon.ca le 20 déc. 2026 vers 23 h 40, avant taxes ; tous expédi
 - Fond + structure : 117,97 $, soit 135,64 $ taxes incluses.
 - Le VL49 n'est plus à acheter : Rayane en a déjà deux (voir §7). Les paniers A et B du §8.8 baissent de 23,62 $ avant taxes.
 - Panier complet (boîte à lumière EMART du §8.8 + support + toile) : 177,96 $, soit 204,61 $ taxes incluses.
+- Fiche du support relue le 21 déc. 2026 : hauteur réglable de 88 à 243 cm, largeur de 0,8 à 3 m, sac de lest fourni. Assis, ça passe ; debout, cadrer plus serré.
+- Étude complète du face caméra (21 déc. 2026) : paliers Essentiel (204,61 $ taxes incluses), Mieux (amaran 60d S + boîte parabolique 90 cm à grille + pied, 565,63 $) et Pro, placement des lumières, réglages et test go / pas go : https://claude.ai/artifact/T6igX5qFPwEBU6cbcc5EWj. Les rideaux de velours StangH (58,95 $) sont écartés pour l'instant : le vendeur annonce un léger reflet argenté.
 - Test à la réception (10 secondes) : les cheveux et les épaules se détachent du noir ; la toile sort noire, sans plis ; la barre n'entre pas dans le cadre. Exposition verrouillée sur le visage (le noir trompe l'exposition automatique).
