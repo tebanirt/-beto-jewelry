@@ -406,3 +406,21 @@ Ordre de tournage proposé : une demi-journée pour les plans 1 à 6, 10, 11, 14
 - **Ce que le décor change** : un look reconnaissable et plus haut de gamme, plus de confiance, et quelques secondes de plus regardées. Objectif mesurable : faire passer le taux de saut des reels face caméra **sous 65 %** (nos meilleurs actuels : 49 à 55 %), et le temps regardé au-dessus de 5 s.
 - **Ce qu'il ne change pas** : une mauvaise accroche reste une mauvaise accroche. Les vues viennent d'abord de l'idée et de la première phrase (`REGLES_CONTENU.md` §10 et §11).
 - **Le vrai gain des plans à réutiliser** : une fois la banque faite, chaque nouvelle explication de 30 s ne demande que l'angle 1 (5 minutes de tournage), et le montage pioche dans les 17 plans. C'est ce qui permet de tenir 3 reels par jour sans refaire une séance à chaque fois.
+
+### 8.8 Panier face caméra pour une carte de 100 $ (20 déc. 2026, à acheter par Rayane)
+
+Demande de Rayane (20 déc.) : les liens des fonds et de tout le matériel face caméra, le moins cher possible, pour une carte de 100 $, sur Amazon Prime. Prix lus sur Amazon.ca le 20 déc. 2026 vers 23 h 30, avant taxes. Le logo Prime n'était pas visible à la lecture : « expédié par Amazon » veut dire admissible à Prime en temps normal, à vérifier sur la page. Une carte de 100 $ couvre 86,97 $ avant taxes (TPS et TVQ).
+
+| Priorité | Rôle | Produit (Amazon.ca) | Prix lu | Expédition |
+|---|---|---|---|---|
+| 1 | Lumière principale | [EMART, boîte à lumière 16 × 16 po, ampoule 85 W 3000-6000 K, télécommande, pied 65 po](https://www.amazon.ca/dp/B0BGPSLDLJ) | 59,99 $ | Amazon |
+| 1 (autre choix) | Lumière principale | [Skytex, boîte à lumière 16 × 16 po, ampoule 85 W 2700-6400 K](https://www.amazon.ca/dp/B0C3GZ4S74) | 59,99 $ | Amazon |
+| 2 | Contre-jour (tête et épaules) | [Ulanzi VL49](https://www.amazon.ca/dp/B07YSF3X8K) | 23,62 $ | Amazon |
+| 3 | Fond foncé et chaud | [Kate 5 × 7 pi, brun vintage](https://www.amazon.ca/dp/B08Q7RG7W5) | 31,25 $ | Amazon US, livraison gratuite |
+| 3 (autre choix) | Fond | [Kate 5 × 7 pi, gris abstrait](https://www.amazon.ca/dp/B08BY88CJZ) | 31,73 $ | Amazon US, livraison gratuite |
+| 4 | Lampe chaude dans le cadre | [SEENSINY, lampe de table 11 po, blanc chaud](https://www.amazon.ca/dp/B0DGLHSPND) | 18,99 $ | Amazon |
+| Hors budget | Support de fond | [EMART, support en T 8,5 × 5 pi](https://www.amazon.ca/dp/B07S1R54YL) | 51,99 $ | Amazon |
+
+- **Panier A (recommandé sans boîte à lumière en main)** : EMART + VL49 = 83,61 $, soit 96,13 $ taxes incluses. Le fond reste le bureau, avec une lampe déjà en main.
+- **Panier B (avec une boîte à lumière en main, ou une fenêtre de côté)** : fond Kate brun + VL49 + lampe = 73,86 $, soit 84,92 $ taxes incluses.
+- Au Dollarama, environ 10 $ : un carton mousse blanc (débouchage), des crochets adhésifs et des pinces pour accrocher la toile au mur. La toile arrive pliée : la passer à la vapeur.
