@@ -330,7 +330,7 @@ Demande de Rayane (28 nov.) : « trouver le meilleur décor… pour les face cam
 ### 8.2 Deux décors fixes, toujours les mêmes
 
 **Décor A, « le bureau » (confiance et luxe)** : pour les explications, les avis lus, les prix, les histoires de clients. C'est le lieu où le client te rencontrera.
-- Fond **foncé et chaud**, jamais noir pur : un mur ou une toile anthracite, brun ou taupe, à 1,5 à 2 m derrière toi. Le noir pur fait disparaître les cheveux et les épaules.
+- Fond **foncé et chaud**, jamais noir pur : un mur ou une toile anthracite, brun ou taupe, à 1,5 à 2 m derrière toi. Le noir pur fait disparaître les cheveux et les épaules. Exception (choix de Rayane, 20 déc. 2026) : une toile noire sur support, avec un contre-jour obligatoire ; conditions et matériel au §8.9.
 - Dans le cadre, flous : **une lampe chaude allumée** (la lumière d'ambiance qui donne la profondeur), **un plateau de velours avec 3 ou 4 bagues ou pierres**, une petite plante, et un objet de marque (l'écrin Beto ou un petit logo, jamais au centre).
 - Toi assis, coudes sur une table ou un bureau sombre, les mains visibles (tu peux montrer une bague pendant que tu parles).
 
@@ -424,3 +424,30 @@ Demande de Rayane (20 déc.) : les liens des fonds et de tout le matériel face 
 - **Panier A (recommandé sans boîte à lumière en main)** : EMART + VL49 = 83,61 $, soit 96,13 $ taxes incluses. Le fond reste le bureau, avec une lampe déjà en main.
 - **Panier B (avec une boîte à lumière en main, ou une fenêtre de côté)** : fond Kate brun + VL49 + lampe = 73,86 $, soit 84,92 $ taxes incluses.
 - Au Dollarama, environ 10 $ : un carton mousse blanc (débouchage), des crochets adhésifs et des pinces pour accrocher la toile au mur. La toile arrive pliée : la passer à la vapeur.
+
+### 8.9 Fond noir sur support (choix de Rayane, 20 déc. 2026)
+
+Rayane (20 déc.) : il n'a pas de structure pour tenir un fond, veut un fond noir, la qualité avant le prix, et accepte de dépasser la carte de 100 $.
+
+**Verdict** : le noir convient au face caméra et donne la même signature que les reels de bagues, à trois conditions (sources lues en extraits : forum DVinfo et guide Maxima LED sur la séparation ; forum DPReview et The Lens Lounge sur les tissus).
+1. Un **contre-jour** sur la tête et les épaules (VL49), sinon les cheveux foncés se fondent dans le noir. Pas de haut noir.
+2. De la **distance** : Rayane à 1,2 à 1,5 m devant la toile, la boîte à lumière tournée pour ne pas éclairer la toile. Une toile noire qui ne reçoit pas de lumière ne montre pas ses plis.
+3. Un tissu **mat et épais**. Le velours est le meilleur noir, mais les velours d'Amazon.ca sont mal notés (3,9 sur 5) : amélioration possible plus tard avec du velours noir au mètre.
+
+Calcul de cadrage (estimation de l'agent) : iPhone en 2x vertical à 1,2 m de Rayane, toile à 1,2 à 1,5 m derrière. Le cadre couvre environ 1 m de large et 1,8 à 2 m de haut sur la toile ; son bord supérieur est vers 2,1 à 2,2 m assis, 2,4 à 2,6 m debout. Un support de 7 pi (2,13 m) est donc trop juste : il faut 8 pi ou plus.
+
+Prix lus sur Amazon.ca le 20 déc. 2026 vers 23 h 40, avant taxes ; tous expédiés par Amazon sauf mention.
+
+| Rôle | Produit (Amazon.ca) | Prix lu | Note |
+|---|---|---|---|
+| Support (choix) | [Hemmotop Heavy Duty 10 × 8 pi, 6 pinces, sac, charge 13 lb](https://www.amazon.ca/dp/B0FRDS6JRP) | 79,99 $ | 4,4 sur 5 (1 028 avis). Sans sacs de lest : lester les pieds. |
+| Support (moins cher) | [ZBWW 8,5 × 10 pi](https://www.amazon.ca/dp/B099RBVR7F) | 68,95 $ | 4,3 sur 5 (2 198 avis) |
+| Support (le plus vendu, trop bas) | [EMART 10 × 7 pi, 8 pinces, 2 sacs de lest](https://www.amazon.ca/dp/B00MTF6ZVC) | 69,99 $ | 4,4 sur 5 (44 080 avis), 7 pi de haut seulement |
+| Toile noire (choix) | [JINSUI 10 × 10 pi, épaisse, double face](https://www.amazon.ca/dp/B0BW8FKQQC) | 37,98 $ | 4,5 sur 5 (742 avis). Pliée en deux sur la barre : plus opaque. |
+| Toile noire (autre choix) | [NEEWER 6 × 9 pi, polyester](https://www.amazon.ca/dp/B00SR28ZG4) | 35,99 $ | 4,3 sur 5 (22 352 avis) |
+| Ensemble tout-en-un | [EMART, support 8,5 × 10 pi + toile noire 10 × 12 pi](https://www.amazon.ca/dp/B0F4KGXJ7Y) | 153,24 $ | Expédié par Amazon US. 35 $ de plus que support + toile séparés. |
+
+- Fond + structure : 117,97 $, soit 135,64 $ taxes incluses.
+- Avec le VL49 : 141,59 $, soit 162,79 $ taxes incluses.
+- Panier complet (boîte à lumière EMART du §8.8 + VL49 + support + toile) : 201,58 $, soit 231,77 $ taxes incluses.
+- Test à la réception (10 secondes) : les cheveux et les épaules se détachent du noir ; la toile sort noire, sans plis ; la barre n'entre pas dans le cadre. Exposition verrouillée sur le visage (le noir trompe l'exposition automatique).
