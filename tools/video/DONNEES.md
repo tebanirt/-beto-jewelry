@@ -1561,3 +1561,11 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Leçons** : (1) une image prend environ 1 min de calcul sans carte graphique : pas de 3D en direct, des images rendues d'avance ; (2) pour comparer des tailles de pierre, garder un seul angle de caméra ; (3) l'or blanc et l'or rose sortent avec un seul changement de couleur du métal.
 - **Rien de publié** (pause du 17 déc.). Chaque image porte « Rendu 3D ». Le code du moteur reste hors dépôt en attendant l'accord de Rayane.
 - **Suite** : 5 décisions dans `decisions` et sur la page privée https://claude.ai/artifact/2AMsoaQhbYB98yy8HR5PQE.
+
+## 22 déc. 2026 — production quotidienne (pause des publications)
+
+- **Pause** toujours en vigueur (Rayane, 17 déc., leçon 72faa1ba) : aucune publication, aucun conteneur. Seulement les chiffres, les commentaires et la banque vidéo.
+- **Abonnés** : 273 (272 le 18 déc.).
+- **Chiffres** : aucun reel de 24 h ni de 72 h ; le dernier date du 16 déc. Trois reels relus à 6 jours : `X_deux_mois_salaire_v1` est identique à sa lecture à 60 h (40 vues, 55,3 % de sauts, 5,2 s) ; les deux autres restent à 22 et 26 vues. Rien ne bouge après le troisième jour.
+- **Commentaires** : rien de nouveau sur les 47 reels publiés depuis le 11 déc. Le seul commentaire (« Lab », 14 déc.) a déjà sa réponse.
+- **Drive** : aucun nouveau fichier depuis le 14 déc. (C085 à C091, déjà dans la banque), aucun message vocal.
