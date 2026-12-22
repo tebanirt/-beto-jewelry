@@ -1551,3 +1551,13 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Pire** : `X_one_or_two_carats_en_v1`, 4 vues à 45 h : presque pas distribué. `X_custom_90_en_v1` : 25 vues, 92 % de sauts, 1,8 s.
 - **Français contre anglais** : sur le même concept, l'anglais retient plus longtemps (8,3 s contre 5,2 s) pour le même taux de sauts. Les reels français des 15 et 16 déc. n'ont plus bougé depuis 48 h.
 - **Commentaires** : rien de nouveau. Le seul commentaire depuis le 11 déc. (« Lab », 14 déc.) a déjà sa réponse. **Drive** : aucun nouveau fichier depuis le 14 déc. (C085 à C091, déjà dans la banque), aucun message vocal.
+
+## 22 déc. 2026 — test de rendu 3D pour le builder et les reels
+
+- **Demande** (Rayane, 22 déc.) : voir ce qu'on peut faire en marketing avec un modèle plus fort en visuel : le Custom Ring Builder, ou de meilleurs reels.
+- **Test** : un seul go / pas go, sur le solitaire ovale 2 ct en or jaune de la maquette. Rendu par du code (lancer de rayons dans le navigateur), aucune image générée par IA. Deux tours de mise au point, deux jurys à l'aveugle (agents neufs).
+- **Image du builder** : maquette actuelle 4,5 sur 10 ; tour 1 : 6 ; tour 2 : 7,5. Reste la pierre : trop sombre au tour 1, trop blanche au tour 2. Cible du jury : le blanc du tour 2 avec environ 40 % du contraste du tour 1.
+- **Clip « 1, 2, 3 carats »** : la version sur fond blanc est refusée (pierre sombre, look catalogue). La version « film » (fond noir, sol brillant, polices de la marque, même angle pour les trois tailles) obtient 6,5 contre 8,5 pour la vidéo de référence de Rayane. Point faible : la pierre, blanche partout dans une pièce sombre.
+- **Leçons** : (1) une image prend environ 1 min de calcul sans carte graphique : pas de 3D en direct, des images rendues d'avance ; (2) pour comparer des tailles de pierre, garder un seul angle de caméra ; (3) l'or blanc et l'or rose sortent avec un seul changement de couleur du métal.
+- **Rien de publié** (pause du 17 déc.). Chaque image porte « Rendu 3D ». Le code du moteur reste hors dépôt en attendant l'accord de Rayane.
+- **Suite** : 5 décisions dans `decisions` et sur la page privée https://claude.ai/artifact/2AMsoaQhbYB98yy8HR5PQE.
