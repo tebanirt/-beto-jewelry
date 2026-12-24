@@ -1,0 +1,33 @@
+{
+ "name": "BETO_A02_pierre_rose_FR",
+ "shots": [
+  {
+   "clip": "C072",
+   "ss": 0.5,
+   "d": 3.5,
+   "z": 1.8,
+   "cx": 0.5,
+   "cy": 0.56,
+   "text": "Et si elle n'était pas blanche ?"
+  },
+  {
+   "clip": "C073",
+   "ss": 1.0,
+   "d": 3.0,
+   "z": 1.5,
+   "cx": 0.5,
+   "cy": 0.458,
+   "text": "Six griffes, une pierre rose."
+  },
+  {
+   "clip": "C072",
+   "ss": 6.5,
+   "d": 2.5,
+   "z": 2.0,
+   "cx": 0.5,
+   "cy": 0.58,
+   "wordmark": "BETO JEWELRY",
+   "sub": "SUR MESURE · MONTRÉAL"
+  }
+ ]
+}

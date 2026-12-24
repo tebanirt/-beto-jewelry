@@ -1,0 +1,42 @@
+{
+ "name": "BETO_F01b_accroche_interieur_FR",
+ "shots": [
+  {
+   "clip": "C088",
+   "ss": 8.0,
+   "d": 3.5,
+   "z": 2,
+   "cx": 0.5,
+   "cy": 0.5,
+   "text": "Regarde à l'intérieur de l'anneau."
+  },
+  {
+   "clip": "C085",
+   "ss": 0.4,
+   "d": 2.5,
+   "text": "Marquise, six griffes."
+  },
+  {
+   "clip": "C085",
+   "ss": 4.6,
+   "d": 2.5,
+   "text": "Un anneau gravé."
+  },
+  {
+   "clip": "C089",
+   "ss": 6.0,
+   "d": 2.5,
+   "z": 1.5,
+   "cx": 0.5,
+   "cy": 0.667,
+   "text": "Dessinée sur mesure."
+  },
+  {
+   "clip": "C085",
+   "ss": 16.0,
+   "d": 2.5,
+   "wordmark": "BETO JEWELRY",
+   "sub": "CONSULTATION GRATUITE"
+  }
+ ]
+}
