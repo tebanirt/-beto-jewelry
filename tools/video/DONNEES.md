@@ -1577,3 +1577,11 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Chiffres** : aucun reel de 24 h ni de 72 h. Deux reels du 16 déc. relus à 7 jours : `X_two_months_salary_en_v1` est identique (47 vues, 54,8 % de sauts, 8,3 s) ; le dernier reel du 16 déc. (21 h 07 UTC) passe de 19 à 22 vues, de 84,2 % à 76,2 % de sauts et de 3,8 à 6,0 s regardées. Trois vues de plus suffisent à bouger ces taux : pas une tendance.
 - **Commentaires** : rien de nouveau sur les 47 reels publiés depuis le 11 déc. Le seul commentaire (« Lab ») a déjà sa réponse.
 - **Drive** : aucun nouveau fichier, aucun message vocal.
+
+## 24 déc. 2026 — production quotidienne (pause des publications)
+
+- **Pause** toujours en vigueur (Rayane, 17 déc., leçon 72faa1ba) : aucune publication, aucun conteneur.
+- **Abonnés** : 273 (aucun changement depuis le 22 déc.).
+- **Chiffres** : aucun reel de 24 h ni de 72 h ; le dernier date du 16 déc. Trois reels relus à 8 ou 9 jours : `X_two_months_salary_en_v1` passe de 47 à 48 vues (53,5 % de sauts, 8,7 s) ; `X_marquise_name_en_v1` (22 vues) et `X_un_ou_deux_carats_v1` (13 vues, 100 % de sauts) sont identiques. Ces reels d'essai ne sont plus distribués : inutile de les relire chaque jour tant que la pause dure.
+- **Commentaires** : rien de nouveau sur les 47 reels publiés depuis le 11 déc. Le seul commentaire (« Lab ») a déjà sa réponse.
+- **Drive** : aucun nouveau fichier, aucun message vocal.
