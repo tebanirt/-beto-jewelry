@@ -1608,6 +1608,8 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Abonnés** : 275 (273 hier).
 - **Chiffres** : aucun reel de 24 h ni de 72 h ; le dernier date du 16 déc.
 - **Drive** : deux vidéos du 26 déc. à la racine (IMG_6474, 46 s : bague en gros plan au gant noir, nette, fond clair, sans piste audio ; IMG_6455, 990 Mo, pas encore vue). Clips faits pour des clients : hors de la banque de plans et jamais publiés sans accord écrit.
+- **Commentaires** : rien de nouveau sur les 47 reels publiés depuis le 11 déc. (le seul, « Lab », a déjà sa réponse). Aucun nouveau fichier dans les deux dossiers de la banque vidéo.
+- **Conclusion du dimanche** : aucune variable à conclure, rien n'a été publié cette semaine. La seule modification des règles est la grille du §2 (preuve : l'audit ci-dessous).
 - **Étude demandée par Rayane** (« en ce moment, je trouve que c'est vraiment du AI slop ») : 151 publications relues, 13 vidéos vues à 1 image par seconde, 30 scripts relus.
   - Vues médianes : reels de Rayane avant le 10 nov. 479 ; studio 32 ; carrousels 696. Les reels d'essai ne vont pas aux abonnés : l'écart de vues est gonflé.
   - Partages pour 1 000 personnes atteintes : Rayane 4,9 ; studio 1,1 ; carrousels 1,8.
