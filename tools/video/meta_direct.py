@@ -15,7 +15,7 @@ Sécurité
 - Aucune commande ne touche aux pubs.
 
 Usage
-  meta_direct.py prepare FICHIER.mp4 --caption FICHIER.txt [--manual] [--normal] [--thumb-offset MS]
+  meta_direct.py prepare FICHIER.mp4 --caption FICHIER.txt [--manual] [--normal] [--ia] [--thumb-offset MS]
       Crée le conteneur Instagram (reel d'essai, passage MANUEL : règle du
       13 déc. 2026, rien ne va aux abonnés sans Rayane) et envoie la vidéo. Le conteneur reste valide 24 h :
       on le prépare d'avance, puis on le publie à l'heure prévue.
@@ -79,7 +79,7 @@ def cmd_prepare(argv):
     if not argv:
         die("fichier manquant")
     path = argv[0]
-    caption, trial, strategy, thumb = "", True, "MANUAL", None
+    caption, trial, strategy, thumb, ia = "", True, "MANUAL", None, False
     i = 1
     while i < len(argv):
         a = argv[i]
@@ -89,6 +89,8 @@ def cmd_prepare(argv):
             strategy = "MANUAL"  # déjà la valeur par défaut
         elif a == "--normal":
             trial = False
+        elif a == "--ia":
+            ia = True  # étiquette « Infos IA » d'Instagram : voix, image ou vidéo réaliste faite par IA
         elif a == "--thumb-offset":
             thumb = argv[i + 1]; i += 1
         i += 1
@@ -96,6 +98,8 @@ def cmd_prepare(argv):
     fields = {"media_type": "REELS", "upload_type": "resumable", "caption": caption}
     if trial:
         fields["trial_params"] = json.dumps({"graduation_strategy": strategy})
+    if ia:
+        fields["is_ai_generated"] = "true"
     if thumb:
         fields["thumb_offset"] = thumb
     c = post(f"{IG_USER}/media", fields)
@@ -117,7 +121,7 @@ def cmd_prepare(argv):
         time.sleep(10)
     print(json.dumps({"ok": st.get("status_code") == "FINISHED", "conteneur": c["id"],
                       "statut": st.get("status_code"), "detail": st.get("status"),
-                      "essai": trial, "strategie": strategy if trial else None,
+                      "essai": trial, "etiquette_ia": ia, "strategie": strategy if trial else None,
                       "expire_dans": "24 h"}, ensure_ascii=False))
 
 

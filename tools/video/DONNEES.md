@@ -1601,3 +1601,19 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Chiffres** : aucun reel de 24 h ni de 72 h ; le dernier date du 16 déc. Les anciens reels d'essai n'ont pas été relus (décision du 24 déc.).
 - **Commentaires** : rien de nouveau sur les reels publiés depuis le 11 déc. Le seul commentaire (« Lab ») a déjà sa réponse.
 - **Drive** : aucun nouveau fichier depuis le 14 déc., aucun message vocal.
+
+## 27 déc. 2026 — production quotidienne (pause des publications) et étude du contenu
+
+- **Pause** toujours en vigueur (Rayane, 17 déc., leçon 72faa1ba) : aucune publication, aucun conteneur.
+- **Abonnés** : 275 (273 hier).
+- **Chiffres** : aucun reel de 24 h ni de 72 h ; le dernier date du 16 déc.
+- **Drive** : deux vidéos du 26 déc. à la racine (IMG_6474, 46 s : bague en gros plan au gant noir, nette, fond clair, sans piste audio ; IMG_6455, 990 Mo, pas encore vue). Clips faits pour des clients : hors de la banque de plans et jamais publiés sans accord écrit.
+- **Étude demandée par Rayane** (« en ce moment, je trouve que c'est vraiment du AI slop ») : 151 publications relues, 13 vidéos vues à 1 image par seconde, 30 scripts relus.
+  - Vues médianes : reels de Rayane avant le 10 nov. 479 ; studio 32 ; carrousels 696. Les reels d'essai ne vont pas aux abonnés : l'écart de vues est gonflé.
+  - Partages pour 1 000 personnes atteintes : Rayane 4,9 ; studio 1,1 ; carrousels 1,8.
+  - Causes : l'image ne montre pas ce que la voix dit (63 plans pour 30 scripts, la même marquise dans 14) ; personne à l'écran ; légendes de 2,5 mots complètes pendant 0,31 s ; même habillage doré et sombre partout ; volume (8 à 11 par jour : médianes de 23 à 48, contre environ 110 à 4 à 7 par jour).
+  - Statistique : à environ 50 vues, il faut environ 50 vidéos par variante pour voir un écart du double. Une variable par semaine ne conclut rien.
+- **Changements du studio** (exception du brief §2) :
+  - `REGLES_CONTENU.md` §2 : la note sur 10 donnée par le producteur devient une grille de 10 questions oui ou non, jugée par un agent neuf ; les questions 1, 2 et 4 bloquent.
+  - `meta_direct.py prepare` : option `--ia` (paramètre `is_ai_generated`, changelog Meta du 22 juin 2026, lu en extrait). Pas encore essayée : la pause interdit de créer un conteneur.
+- **En attente de Rayane** : arrêt des voix de synthèse, test face caméra de 3 minutes, reprise sur le vrai fil avec approbation pièce par pièce. Rien ne reprend avant ses réponses.

@@ -14,7 +14,7 @@ Rayane, 13 déc. 2026 : « On garde tout sur TryReels jusqu'à qu'on ait des vid
   - Le jumeau anglais garde les règles du 13 déc. plus bas (autre première image, autre musique, le lendemain).
   - **Les reels déjà programmés restent tels quels** (Rayane : « tous ceux qui ont déjà été faits et programmés et travaillés dessus, on les garde »), en reels d'essai. La file court jusqu'au 16 déc. : les nouveaux reels remplissent les jours à partir du 17 déc., et jamais plus de 4 par jour au total. D'ici là, la production quotidienne prépare les prochains concepts avec plus de soin.
 - **Une seule variable par semaine.** Le lundi, choisir une variable (voix de Rayane, voix de synthèse ou sans voix ; type d'accroche ; durée ; première image ; sujet) et la noter dans DONNEES.md. Tout le reste reste pareil pendant la semaine. Le dimanche : conclusion chiffrée (vues médianes, saut, partages, abonnements), puis la variable suivante.
-- **Note de qualité d'au moins 8/10 avant publication** (grille du §2). Sous 8, le reel ne sort pas.
+- **Au moins 8 oui sur 10, sans échec aux questions 1, 2 et 4** (grille du §2, refaite le 27 déc. 2026, jugée par un agent neuf). Sinon, le reel ne sort pas.
 - **Ce qui est prêt n'est pas perdu** : les reels montés et conformes attendent en réserve (`social_reels.status = 'rendered'`) et sortent au rythme de 2 par jour, les meilleurs d'abord.
 - **Voix** : la vraie voix de Rayane (messages vocaux de 30 s, plan du 13 déc., ligne 3) remplace Estelle dès qu'elle est disponible.
 - **Contrôle de qualité avant le vrai fil** (en plus des 600 vues). Un reel d'essai passe seulement si tout est vrai :
@@ -102,17 +102,26 @@ Ses mots : « trouver les vidéos les plus populaires en anglais ou en espagnol,
 
 ## 2. Règles de qualité : le contrôle avant publication
 
-Chaque reel est noté sur 10 avant d'être programmé. **Sous 8/10, il ne sort pas.** La note et le détail vont dans `social_reels.notes`.
+**Remplacée le 27 déc. 2026.** L'ancienne note sur 10 donnait 8 ou 9 à des vidéos qu'un regard neuf note entre 2,5 et 6 : le producteur se notait lui-même. Partout où ce fichier dit « 8/10 », lire « au moins 8 oui sur 10, sans échec aux questions 1, 2 et 4 ».
 
-| Critère | Points | Exigence |
+**Qui juge** : un agent neuf qui reçoit seulement la planche à 1 image par seconde et le script. Jamais les notes de production, jamais le producteur. Le détail des 10 réponses va dans `social_reels.notes`.
+
+| # | Question (oui ou non) | Bloque |
 |---|---|---|
-| Accroche (0 à 1,5 s) | 2 | Elle crée une tension (question, erreur, chiffre, conflit, surprise) et se comprend sans le son. Elle ne montre pas seulement une bague. |
-| Humain ou image d'exception | 2 | Le visage, la voix ou les mains de Rayane, ou une vraie main qui porte la bague à l'annulaire. Depuis le 6 déc. 2026, il n'y a plus d'exception : une bague seule du début à la fin vaut 0 point, format A compris (il demande maintenant une main qui porte la bague, §6). |
-| Raison d'envoyer | 2 | Le spectateur a une raison claire de l'envoyer à quelqu'un : « envoie à ton chum », un choix à trancher, une info utile à garder. |
-| Nouveauté | 1 | Une idée et une première image jamais publiées ; plus de 50 % de plans neufs. |
-| Image et son | 1 | Image nette et bien étalonnée, sans reflet de Rayane, aucune bague à l'auriculaire. Son vers −14 LUFS. Voix claire, ou musique tendance ajoutée dans l'app. |
-| Rythme | 1 | Un nouveau plan ou un nouveau texte toutes les 1,5 à 3 s. Aucun temps mort. Le texte reste à l'écran le temps d'être lu (`pacing.py`). |
-| Fin | 1 | Une boucle ou un appel clair : une question en commentaire, « envoie-la à… », la consultation gratuite. |
+| 1 | Son coupé, chaque phrase est-elle montrée par son image ? | oui |
+| 2 | Un visage, une main nue ou une vraie voix occupe-t-il au moins 30 % de la durée ? (rendu 3D de studio exempté) | oui |
+| 3 | Dirait-on la première phrase à un ami ? | |
+| 4 | En pause n'importe où, la légende est-elle une phrase lisible, affichée 2 s ou plus ? | oui |
+| 5 | Aucun texte sur le sujet ni sur un bord, deux blocs au plus ? | |
+| 6 | Zéro décor : ni coins, ni pastille, ni grain, ni compteur ? | |
+| 7 | Un concurrent serait-il incapable de la publier en changeant le logo ? | |
+| 8 | Aucun plan répété, ni vu dans les 10 dernières vidéos ? | |
+| 9 | Le sujet est-il l'élément le plus clair de l'image, sans voile ajouté ? | |
+| 10 | La fin conclut-elle l'idée, avec un appel de 2 s au plus, dit une seule fois ? | |
+
+**Avant d'écrire** : script en deux colonnes, « ce qu'on dit » et « ce qu'on voit ». Une case vide = la phrase est coupée, ou le plan est à filmer.
+
+**Étiquette IA** : toute voix, image ou vidéo réaliste faite par IA se publie avec `meta_direct.py prepare … --ia` (étiquette officielle d'Instagram). La mention dans la description ne suffit pas depuis le 2 déc. 2026.
 
 Règles absolues (un seul manquement suffit pour bloquer la publication) : les faits viennent seulement de `FAITS.md` ; toujours « diamant de laboratoire » ; aucun écran d'une autre marque ; aucune image IA présentée comme une vraie pièce ; aucune mention de crédit sauf celles qui sont permises ; **aucun schéma, dessin ou maquette** de pierre ou de bague (Rayane, 29 nov. 2026 : « pas des mock-ups » ; seulement de vraies images, ou un rendu IA photoréaliste de qualité pro, marqué « Illustration » et validé par Rayane).
 
