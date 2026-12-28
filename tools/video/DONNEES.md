@@ -1619,3 +1619,12 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
   - `REGLES_CONTENU.md` §2 : la note sur 10 donnée par le producteur devient une grille de 10 questions oui ou non, jugée par un agent neuf ; les questions 1, 2 et 4 bloquent.
   - `meta_direct.py prepare` : option `--ia` (paramètre `is_ai_generated`, changelog Meta du 22 juin 2026, lu en extrait). Pas encore essayée : la pause interdit de créer un conteneur.
 - **En attente de Rayane** : arrêt des voix de synthèse, test face caméra de 3 minutes, reprise sur le vrai fil avec approbation pièce par pièce. Rien ne reprend avant ses réponses.
+
+## 28 déc. 2026 — production quotidienne (pause des publications)
+
+- **Pause** toujours en vigueur (Rayane, 17 déc., leçon 72faa1ba) : aucune publication, aucun conteneur.
+- **Abonnés** : 275 (aucun changement depuis hier).
+- **Chiffres** : aucun reel de 24 h ni de 72 h ; le dernier date du 16 déc.
+- **Commentaires** : rien de nouveau sur les 47 reels publiés depuis le 11 déc. (le seul, « Lab », a déjà sa réponse).
+- **Drive** : aucun nouveau fichier depuis le 26 déc., aucun message vocal.
+- **Variable de la semaine** : aucune, rien n'est publié. Les six décisions de l'étude du 27 déc. attendent Rayane.
