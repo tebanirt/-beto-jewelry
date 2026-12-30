@@ -1637,3 +1637,12 @@ Rayane, 2 déc. à 21 h 49 : « Pourquoi tu ne post plus depuis un bout il faut 
 - **Commentaires** : rien de nouveau sur les 47 reels publiés depuis le 11 déc. (le seul, « Lab », a déjà sa réponse).
 - **Drive** : aucun nouveau fichier depuis le 26 déc., aucun message vocal.
 - **Variable de la semaine** : aucune, rien n'est publié. Les six décisions de l'étude du 27 déc. attendent Rayane.
+
+## 30 déc. 2026 — production quotidienne (pause des publications)
+
+- **Pause** toujours en vigueur (Rayane, 17 déc., leçon 72faa1ba) : aucune publication, aucun conteneur.
+- **Abonnés** : 274 (275 hier).
+- **Chiffres** : aucun reel de 24 h ni de 72 h ; le dernier date du 16 déc.
+- **Commentaires** : rien de nouveau sur les 47 reels publiés depuis le 11 déc. (le seul, « Lab », a déjà sa réponse).
+- **Drive** : aucun nouveau fichier depuis le 26 déc., aucun message vocal.
+- **Variable de la semaine** : aucune, rien n'est publié. Les six décisions de l'étude du 27 déc. attendent Rayane.
