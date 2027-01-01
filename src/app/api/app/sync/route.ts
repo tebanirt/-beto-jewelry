@@ -5,6 +5,7 @@ import { appendNote, followupsDue } from "@/lib/workspace";
 import { dayLabel, timeLabel, todayISO } from "@/lib/making";
 import { sendPush } from "@/lib/push";
 import type { Client } from "@/lib/supabase";
+import type { AppRequest } from "@/lib/ask";
 
 /**
  * Called every minute by the Google script on betojewlz@gmail.com
@@ -169,6 +170,10 @@ export async function POST(request: Request) {
     await morning(now, hour, forSomeone.length);
   }
 
+  // 7. Claude answered: tell the person who asked, unless they already read it.
+  const answersProblem = await alertAnswers(now);
+  if (answersProblem) return fail("answers", answersProblem);
+
   const { error: stampError } = await db.from("app_state").update({ last_sync_at: nowISO }).eq("id", 1);
   if (stampError) return fail("stamp", stampError);
   return NextResponse.json({ need, send, alerted });
@@ -189,6 +194,28 @@ async function noteSent(draft: AppDraft, now: Date) {
     })
     .eq("id", draft.client_id);
   if (writeError) console.error("noteSent write error:", writeError);
+}
+
+async function alertAnswers(now: Date) {
+  const db = getSupabaseAdmin();
+  const { data, error } = await db.from("app_requests").select("*, clients(full_name)").in("status", ["done", "failed"]).is("notified_at", null).order("created_at").limit(10);
+  if (error) return error;
+  for (const r of data as (AppRequest & { clients: { full_name: string | null } | null })[]) {
+    // Claimed first: two passes must not ring twice.
+    const { data: claimed, error: claimError } = await db.from("app_requests").update({ notified_at: now.toISOString() }).eq("id", r.id).is("notified_at", null).select("id");
+    if (claimError) return claimError;
+    if (!claimed.length) continue;
+    await sendPush(
+      {
+        title: r.clients?.full_name ? `Claude answered: ${r.clients.full_name}` : "Claude answered",
+        body: (r.answer ?? "Open the app to read it.").slice(0, 140),
+        url: r.client_id ? `/admin/lauren/clients/${r.client_id}#ask` : "/admin/lauren#ask",
+        tag: `ask-${r.id}`,
+      },
+      r.asked_user_id
+    );
+  }
+  return null;
 }
 
 /** Keeps only meetings with a client; anything else in the calendar is ignored. */

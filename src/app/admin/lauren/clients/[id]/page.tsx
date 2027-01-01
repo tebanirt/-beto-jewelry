@@ -4,7 +4,9 @@ import { ArrowLeft, ChevronRight } from "lucide-react";
 import { ORDER_STATUSES, PAYMENT_METHODS, balanceDue, firstName, money, paidTotal } from "@/lib/workspace";
 import { currentOrder, dayLabel, inSentence, inTheMaking, nextStepOf, stageOf, timeLabel } from "@/lib/making";
 import { parseNotes, type Entry } from "@/lib/timeline";
+import { getAdminSession } from "@/lib/adminSession";
 import { loadClient } from "../../data";
+import AskClaude from "../../AskClaude";
 import { Careful, DraftRow, MeetingRow, PageTitle, SectionTitle, StageBar, panel } from "../../parts";
 import { ClientDetailsForm, ClientToggles, EditOrderButton, MessagePicker, NewOrderButton, NoteForm, OrderStatusButtons, PaymentForm } from "../../ui";
 import ContactBar from "./ContactBar";
@@ -28,7 +30,7 @@ const STONE_KIND: Record<string, string> = { centrale: "Center stone", petites: 
 
 export default async function ClientFile({ params }: PageProps<"/admin/lauren/clients/[id]">) {
   const { id } = await params;
-  const { client, orders, submissions, card, meetings, stones, drafts, error } = await loadClient(id);
+  const [session, { client, orders, submissions, card, meetings, stones, drafts, requests, claudeReady, error }] = await Promise.all([getAdminSession(), loadClient(id)]);
   if (error) return <p role="alert" className="text-sm text-red-700">Could not load this client: {error}</p>;
   if (!client) notFound();
 
@@ -103,6 +105,11 @@ export default async function ClientFile({ params }: PageProps<"/admin/lauren/cl
           </div>
         </section>
       )}
+
+      <section aria-labelledby="ask">
+        <SectionTitle id="ask">Ask Claude</SectionTitle>
+        <AskClaude clientId={client.id} items={requests} ready={claudeReady} isOwner={session?.role === "owner"} />
+      </section>
 
       {ring.length > 0 && (
         <section aria-labelledby="ri">

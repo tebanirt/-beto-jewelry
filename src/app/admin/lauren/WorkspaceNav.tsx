@@ -43,6 +43,7 @@ export default function WorkspaceNav({ name, isOwner, drafts }: { name: string; 
             <p className="px-4 py-3 text-sm text-beto-gray-light">Signed in as {name}</p>
             <Link href="/admin/lauren/money" className={item}>Money</Link>
             <Link href="/admin/lauren/alerts" className={item}>Phone alerts</Link>
+            {isOwner && <Link href="/admin/lauren/claude" className={item}>Connect Claude</Link>}
             {isOwner && <Link href="/admin/clients" className={item}>Full CRM</Link>}
             <button
               type="button"

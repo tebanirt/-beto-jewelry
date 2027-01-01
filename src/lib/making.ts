@@ -27,7 +27,8 @@ export const OWNERS: { value: NextOwner; group: string; short: string }[] = [
 export const STAGES = ["Deposit", "3D design", "Being made", "Ready", "Handed over"] as const;
 
 const MAKING: Client["status"][] = ["depot_recu", "design", "production"];
-export const inTheMaking = (c: Client) => MAKING.includes(c.status);
+/** A merged duplicate keeps its old status: it is not a ring being made. */
+export const inTheMaking = (c: Client) => MAKING.includes(c.status) && !/DOUBLON fusionné/i.test(c.notes ?? "");
 
 /** The order being worked on: the newest one that is not delivered or cancelled. */
 export function currentOrder(orders: Order[]): Order | undefined {

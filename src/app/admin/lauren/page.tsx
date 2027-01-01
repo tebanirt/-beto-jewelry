@@ -7,6 +7,7 @@ import { parseNotes } from "@/lib/timeline";
 import { loadApp, loadWorkspace } from "./data";
 import { FollowupActions, QuickAdd } from "./ui";
 import Alerts from "./Alerts";
+import AskClaude from "./AskClaude";
 import { ClientRow, DraftRow, MeetingRow, PageTitle, SectionTitle, panel } from "./parts";
 
 export const metadata = { title: "Today" };
@@ -89,6 +90,11 @@ export default async function TodayPage({ searchParams }: PageProps<"/admin/laur
             ))}
           </ul>
         )}
+      </section>
+
+      <section aria-labelledby="ask">
+        <SectionTitle id="ask">Ask Claude</SectionTitle>
+        <AskClaude items={app.requests} ready={app.claudeReady} isOwner={session?.role === "owner"} />
       </section>
 
       <section aria-labelledby="fu">
