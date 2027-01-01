@@ -50,7 +50,7 @@ function keepCompounds(text: string, keyBase: string): ReactNode[] {
  * (seulement dans les textes en italique, voir .bj-pct dans globals.css).
  */
 function wrapPercent(nodes: ReactNode[], keyBase: string): ReactNode[] {
-  return nodes.flatMap((node, ni) => {
+  return nodes.flatMap((node, ni): ReactNode[] => {
     if (typeof node !== "string" || !node.includes("%")) return [node];
     return node.split("%").flatMap((part, pi) =>
       pi === 0

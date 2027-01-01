@@ -22,7 +22,9 @@ export default function AdminLoginPage() {
     setLoading(false);
     if (res.ok) {
       const { role } = (await res.json()) as { role?: string };
-      router.push(role === "assistant" ? "/admin/lauren" : "/admin/clients");
+      // Opened from the Home Screen, it is the app: everyone lands in it.
+      const app = window.matchMedia("(display-mode: standalone)").matches;
+      router.push(role === "assistant" || app ? "/admin/lauren" : "/admin/clients");
       router.refresh();
     } else {
       setError(true);

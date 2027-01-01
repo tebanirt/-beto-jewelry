@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { ADMIN_SESSION_COOKIE, checkPassword, createSessionToken, type AdminSession } from "@/lib/adminAuth";
+import { ADMIN_SESSION_COOKIE, checkPassword, createSessionToken, sessionSeconds, type AdminSession } from "@/lib/adminAuth";
 import { getSupabaseAdmin } from "@/lib/supabase";
 
 export async function POST(request: Request) {
@@ -44,7 +44,7 @@ export async function POST(request: Request) {
     secure: true,
     sameSite: "lax",
     path: "/",
-    maxAge: 7 * 24 * 60 * 60,
+    maxAge: sessionSeconds(session.role),
   });
   return response;
 }

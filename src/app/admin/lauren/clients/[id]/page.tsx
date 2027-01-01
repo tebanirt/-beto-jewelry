@@ -1,75 +1,140 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getSupabaseAdmin, type Client } from "@/lib/supabase";
-import { ORDER_STATUSES, PAYMENT_METHODS, balanceDue, firstName, money, paidTotal, type Order } from "@/lib/workspace";
+import { ArrowLeft, ChevronRight } from "lucide-react";
+import { ORDER_STATUSES, PAYMENT_METHODS, balanceDue, firstName, money, paidTotal } from "@/lib/workspace";
+import { currentOrder, dayLabel, inSentence, inTheMaking, nextStepOf, stageOf, timeLabel } from "@/lib/making";
+import { parseNotes, type Entry } from "@/lib/timeline";
+import { loadClient } from "../../data";
+import { Careful, DraftRow, MeetingRow, PageTitle, SectionTitle, StageBar, panel } from "../../parts";
 import { ClientDetailsForm, ClientToggles, EditOrderButton, MessagePicker, NewOrderButton, NoteForm, OrderStatusButtons, PaymentForm } from "../../ui";
+import ContactBar from "./ContactBar";
+import NextStep from "./NextStep";
+import Timeline from "./Timeline";
 
 export const metadata = { title: "Client" };
 
 const fmtDate = (iso: string | null) =>
   iso ? new Date(iso.length === 10 ? `${iso}T12:00:00` : iso).toLocaleDateString("en-CA", { month: "short", day: "numeric", year: "numeric", timeZone: "America/Toronto" }) : "—";
 
-export default async function ClientCard({ params }: PageProps<"/admin/lauren/clients/[id]">) {
+/** Stone follow-up (suivi_pierres) in plain words. */
+const STONE: Record<string, string> = {
+  a_demander: "To order",
+  demandee: "Asked the supplier",
+  en_stock_fournisseur: "The supplier has it",
+  commandee: "Ordered",
+  recue: "We have it",
+};
+const STONE_KIND: Record<string, string> = { centrale: "Center stone", petites: "Small diamonds", couleur: "Birthstones" };
+
+export default async function ClientFile({ params }: PageProps<"/admin/lauren/clients/[id]">) {
   const { id } = await params;
-  const supabase = getSupabaseAdmin();
-  const [{ data: client, error: clientError }, { data: ordersData, error: ordersError }] = await Promise.all([
-    supabase.from("clients").select("*").eq("id", id).maybeSingle<Client>(),
-    supabase.from("orders").select("*, payments(*)").eq("client_id", id).order("created_at", { ascending: false }),
-  ]);
-  if (clientError || ordersError) {
-    return <p role="alert" className="text-sm text-red-700">Could not load this client: {(clientError ?? ordersError)?.message}</p>;
-  }
+  const { client, orders, submissions, card, meetings, stones, drafts, error } = await loadClient(id);
+  if (error) return <p role="alert" className="text-sm text-red-700">Could not load this client: {error}</p>;
   if (!client) notFound();
-  const orders = (ordersData ?? []) as Order[];
+
+  const now = new Date();
   const name = firstName(client);
-  const notes = client.notes?.trim().split("\n").filter(Boolean).reverse() ?? [];
+  const order = currentOrder(orders);
+  const making = inTheMaking(client);
+  const next = nextStepOf(client, order, card);
+  const balance = order ? balanceDue(order) : null;
+  const history: Entry[] = parseNotes(client.notes);
+  const fresh = card?.headline ? history.filter((e) => e.date && e.date > card.updated_at.slice(0, 10)).length : 0;
+  const forms: Entry[] = submissions.map((s) => ({
+    date: new Date(s.created_at).toLocaleDateString("en-CA", { timeZone: "America/Toronto" }),
+    time: timeLabel(s.created_at),
+    by: null,
+    kind: "form",
+    text: Object.entries(s.fields ?? {}).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join("\n"),
+  }));
+  const entries = [...history, ...forms].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
+  const coming = meetings.filter((m) => Date.parse(m.starts_at) > now.getTime() - 2 * 3600 * 1000);
+  const ring = order
+    ? ([
+        ["Ring", order.description],
+        ["Stone", [order.stone, order.carat && !/\d\s*ct/i.test(order.stone ?? "") ? `${order.carat} ct` : null].filter(Boolean).join(", ")],
+        ["Metal", order.metal],
+        ["Finger size", order.ring_size],
+        ["Promised for", order.promised_date ? dayLabel(order.promised_date, now) : null],
+        ["Notes", order.notes],
+      ].filter(([, v]) => v) as [string, string][])
+    : [];
 
   return (
-    <div className="space-y-6">
-      <Link href="/admin/lauren/clients" className="text-xs text-beto-gray-light hover:text-beto-gold">
-        ← Clients
-      </Link>
-
-      <div className="bg-beto-white border border-beto-gray-subtle p-5">
-        <h1 className="text-xl font-medium text-beto-black">
+    <div className="space-y-7">
+      <div className="space-y-4">
+        <Link href={making ? "/admin/lauren/making" : "/admin/lauren/clients"} className="inline-flex items-center gap-1.5 text-sm text-beto-gray min-h-11 -my-2">
+          <ArrowLeft size={17} strokeWidth={1.6} aria-hidden /> {making ? "In the making" : "Clients"}
+        </Link>
+        <PageTitle sub={[client.source, `followed by ${client.owner === "lauren" ? "Lauren" : "Ryan"}`, client.last_contact_at ? `last contact ${inSentence(dayLabel(client.last_contact_at, now))}` : null].filter(Boolean).join(" · ")}>
           {client.full_name || "No name"}
-          {client.seriousness === "serious" && <span className="ml-2 text-sm text-beto-gold-dark">★ serious</span>}
-        </h1>
-        <p className="text-xs text-beto-gray-light mt-1">
-          {client.source || "—"} · followed by {client.owner === "lauren" ? "Lauren" : "Rayane"} · added {fmtDate(client.created_at)} · last contact{" "}
-          {fmtDate(client.last_contact_at)}
-        </p>
-        <div className="text-sm mt-3 space-y-1">
-          {client.phone && (
-            <p>
-              <a className="underline" href={`tel:${client.phone}`}>
-                {client.phone}
-              </a>
-            </p>
-          )}
-          {client.email && <p className="text-beto-gray">{client.email}</p>}
-          {client.messenger_url && (
-            <p>
-              <a className="underline" href={client.messenger_url} target="_blank" rel="noreferrer">
-                Open Messenger chat
-              </a>
-            </p>
-          )}
-        </div>
-        <div className="mt-3">
-          <ClientDetailsForm
-            clientId={client.id}
-            initial={{ name: client.full_name ?? "", phone: client.phone ?? "", email: client.email ?? "", messengerUrl: client.messenger_url ?? "" }}
-          />
-        </div>
-        <div className="mt-4">
-          <ClientToggles clientId={client.id} serious={client.seriousness === "serious"} paused={client.followups_paused} lost={client.status === "perdu"} />
-        </div>
-        <MessagePicker name={name} messengerUrl={client.messenger_url} initial={client.seriousness === "serious" ? "serious" : "checkin"} />
+        </PageTitle>
+        {(making || client.status === "livre") && <StageBar stage={stageOf(client, order)} named />}
+        {card?.careful && <Careful text={card.careful} />}
+        <ContactBar phone={client.phone} email={client.email} messengerUrl={client.messenger_url} />
+        {making && <NextStep clientId={client.id} text={next.text} owner={next.owner} due={next.due} careful={card?.careful ?? null} written={next.written} />}
       </div>
 
+      {drafts.length > 0 && (
+        <section aria-labelledby="dr">
+          <SectionTitle id="dr">Draft waiting</SectionTitle>
+          <ul className={`${panel} divide-y divide-beto-gray-subtle`}>
+            {drafts.map((d) => <DraftRow key={d.draft_id} draft={d} clientName={client.full_name} now={now} />)}
+          </ul>
+        </section>
+      )}
+
+      {coming.length > 0 && (
+        <section aria-labelledby="me">
+          <SectionTitle id="me">Next meeting</SectionTitle>
+          <ul className={`${panel} divide-y divide-beto-gray-subtle`}>{coming.map((m) => <MeetingRow key={m.event_id} meeting={m} now={now} />)}</ul>
+        </section>
+      )}
+
+      {card?.headline && (
+        <section aria-labelledby="wh">
+          <SectionTitle id="wh">Where we are</SectionTitle>
+          <div className={`${panel} p-4`}>
+            <p className="text-base leading-relaxed text-beto-black">{card.headline}</p>
+            <p className="text-sm text-beto-gray-light mt-2">
+              Written {inSentence(dayLabel(card.updated_at, now))}
+              {fresh > 0 && <a href="#history" className="text-beto-gold-dark underline underline-offset-4 ml-1">· {fresh} newer note{fresh === 1 ? "" : "s"} below</a>}
+            </p>
+          </div>
+        </section>
+      )}
+
+      {ring.length > 0 && (
+        <section aria-labelledby="ri">
+          <SectionTitle id="ri">The ring</SectionTitle>
+          <div className={panel}>
+            <dl className="divide-y divide-beto-gray-subtle">
+              {ring.map(([k, v]) => (
+                <div key={k} className="px-4 py-3">
+                  <dt className="text-sm text-beto-gray-light">{k}</dt>
+                  <dd className="text-base leading-snug text-beto-black whitespace-pre-line">{v}</dd>
+                </div>
+              ))}
+            </dl>
+            {stones.filter((s) => STONE_KIND[s.categorie]).length > 0 && (
+              <ul className="border-t border-beto-gray-subtle divide-y divide-beto-gray-subtle">
+                {stones.filter((s) => STONE_KIND[s.categorie]).map((s) => (
+                  <li key={s.id} className="px-4 py-3 flex justify-between gap-4">
+                    <span className="min-w-0">
+                      <span className="block text-sm text-beto-gray-light">{STONE_KIND[s.categorie]}</span>
+                      <span className="block text-[0.9375rem] leading-snug text-beto-black">{s.description}</span>
+                    </span>
+                    <span className={`shrink-0 text-sm ${s.statut === "a_demander" ? "text-red-700 font-medium" : "text-beto-gold-dark"}`}>{STONE[s.statut] ?? s.statut}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      )}
+
       <section aria-labelledby="orders-h" className="space-y-3">
-        <h2 id="orders-h" className="text-label text-beto-gold">Orders</h2>
+        <SectionTitle id="orders-h">Money{balance && balance > 0 ? `: ${money(balance)} to pay` : ""}</SectionTitle>
         {orders.map((o) => {
           const balance = balanceDue(o);
           const paid = paidTotal(o);
@@ -130,34 +195,45 @@ export default async function ClientCard({ params }: PageProps<"/admin/lauren/cl
                 />
                 <EditOrderButton clientId={client.id} order={o} />
               </div>
-              <MessagePicker
-                name={name}
-                messengerUrl={client.messenger_url}
-                initial={o.status === "ready" ? "ready" : "update"}
-                orderStatus={o.status}
-                balance={balance && balance > 0 ? balance : undefined}
-              />
             </article>
           );
         })}
         <NewOrderButton clientId={client.id} />
       </section>
 
-      <section aria-labelledby="notes-h" className="space-y-3">
-        <h2 id="notes-h" className="text-label text-beto-gold">Notes</h2>
-        <NoteForm clientId={client.id} />
-        {notes.length > 0 ? (
-          <ul className="bg-beto-white border border-beto-gray-subtle divide-y divide-beto-gray-subtle text-sm">
-            {notes.map((n, i) => (
-              <li key={i} className="px-4 py-2 text-beto-gray whitespace-pre-line">
-                {n}
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="text-sm text-beto-gray-light">No notes yet.</p>
-        )}
+      <section aria-labelledby="msg">
+        <SectionTitle id="msg">Write to {name}</SectionTitle>
+        <div className={`${panel} px-4 pb-4`}>
+          <MessagePicker
+            name={name}
+            messengerUrl={client.messenger_url}
+            initial={order?.status === "ready" ? "ready" : making ? "update" : client.seriousness === "serious" ? "serious" : "checkin"}
+            orderStatus={order?.status}
+            balance={balance && balance > 0 ? balance : undefined}
+          />
+        </div>
       </section>
+
+      <section aria-labelledby="history" className="space-y-3">
+        <SectionTitle id="history" count={entries.length}>Everything so far</SectionTitle>
+        <NoteForm clientId={client.id} />
+        <Timeline entries={entries} />
+      </section>
+
+      <details className={`${panel} group`}>
+        <summary className="flex items-center justify-between px-4 min-h-14 text-base font-medium text-beto-black cursor-pointer list-none">
+          Client details
+          <ChevronRight size={18} strokeWidth={1.5} className="transition-transform group-open:rotate-90" aria-hidden />
+        </summary>
+        <div className="px-4 pb-4 space-y-4">
+          <p className="text-sm text-beto-gray break-all">{[client.phone, client.email].filter(Boolean).join(" · ") || "No phone or email yet"} · added {fmtDate(client.created_at)}</p>
+          <ClientDetailsForm
+            clientId={client.id}
+            initial={{ name: client.full_name ?? "", phone: client.phone ?? "", email: client.email ?? "", messengerUrl: client.messenger_url ?? "" }}
+          />
+          <ClientToggles clientId={client.id} serious={client.seriousness === "serious"} paused={client.followups_paused} lost={client.status === "perdu"} />
+        </div>
+      </details>
     </div>
   );
 }

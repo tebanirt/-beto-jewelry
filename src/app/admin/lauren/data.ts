@@ -1,5 +1,7 @@
-import { getSupabaseAdmin, type Client } from "@/lib/supabase";
+import { getSupabaseAdmin, type Client, type Submission } from "@/lib/supabase";
 import type { Order } from "@/lib/workspace";
+import type { ClientCard } from "@/lib/making";
+import type { AppDraft } from "@/lib/drafts";
 
 /** Clients and their orders (with payments). Errors are returned, never swallowed. */
 export async function loadWorkspace(): Promise<{ clients: Client[]; orders: Order[]; error: string | null }> {
@@ -14,4 +16,84 @@ export async function loadWorkspace(): Promise<{ clients: Client[]; orders: Orde
   } catch (err) {
     return { clients: [], orders: [], error: err instanceof Error ? err.message : "Database unavailable" };
   }
+}
+
+export interface Meeting {
+  event_id: string;
+  client_id: string | null;
+  title: string;
+  starts_at: string;
+  ends_at: string | null;
+  place: string | null;
+}
+
+/** Drafts still in Gmail, upcoming meetings and next steps: what the phone app adds to the CRM. */
+export async function loadApp(): Promise<{
+  drafts: AppDraft[];
+  meetings: Meeting[];
+  cards: Map<string, ClientCard>;
+  lastSync: string | null;
+  error: string | null;
+}> {
+  try {
+    const db = getSupabaseAdmin();
+    const [drafts, meetings, cards, state] = await Promise.all([
+      db.from("app_drafts").select("*").in("status", ["open", "sending"]).order("written_at", { ascending: false }),
+      db.from("app_events").select("*").gte("starts_at", new Date(Date.now() - 2 * 3600 * 1000).toISOString()).order("starts_at"),
+      db.from("client_cards").select("*"),
+      db.from("app_state").select("last_sync_at").eq("id", 1).maybeSingle(),
+    ]);
+    const error = drafts.error ?? meetings.error ?? cards.error ?? state.error;
+    return {
+      drafts: (drafts.data ?? []) as AppDraft[],
+      meetings: (meetings.data ?? []) as Meeting[],
+      cards: new Map(((cards.data ?? []) as ClientCard[]).map((c) => [c.client_id, c])),
+      lastSync: (state.data?.last_sync_at as string | undefined) ?? null,
+      error: error?.message ?? null,
+    };
+  } catch (err) {
+    return { drafts: [], meetings: [], cards: new Map(), lastSync: null, error: err instanceof Error ? err.message : "Database unavailable" };
+  }
+}
+
+export interface Stone {
+  id: string;
+  order_id: string | null;
+  categorie: string;
+  description: string;
+  statut: string;
+  arrivee_prevue: string | null;
+}
+
+/** Everything about one client, in one trip. */
+export async function loadClient(id: string) {
+  const db = getSupabaseAdmin();
+  const [client, orders, submissions, card, meetings] = await Promise.all([
+    db.from("clients").select("*").eq("id", id).maybeSingle<Client>(),
+    db.from("orders").select("*, payments(*)").eq("client_id", id).order("created_at", { ascending: false }),
+    db.from("submissions").select("*").eq("client_id", id).order("created_at", { ascending: false }),
+    db.from("client_cards").select("*").eq("client_id", id).maybeSingle<ClientCard>(),
+    db.from("app_events").select("*").eq("client_id", id).order("starts_at"),
+  ]);
+  const error = client.error ?? orders.error ?? submissions.error ?? card.error ?? meetings.error;
+  const orderRows = (orders.data ?? []) as Order[];
+  const email = client.data?.email?.toLowerCase();
+  const [stones, drafts] = await Promise.all([
+    orderRows.length
+      ? db.from("suivi_pierres").select("id, order_id, categorie, description, statut, arrivee_prevue").in("order_id", orderRows.map((o) => o.id))
+      : Promise.resolve({ data: [], error: null }),
+    email
+      ? db.from("app_drafts").select("*").in("status", ["open", "sending"]).eq("to_email", email)
+      : Promise.resolve({ data: [], error: null }),
+  ]);
+  return {
+    client: client.data,
+    orders: orderRows,
+    submissions: (submissions.data ?? []) as Submission[],
+    card: card.data ?? undefined,
+    meetings: (meetings.data ?? []) as Meeting[],
+    stones: (stones.data ?? []) as Stone[],
+    drafts: (drafts.data ?? []) as AppDraft[],
+    error: (error ?? stones.error ?? drafts.error)?.message ?? null,
+  };
 }

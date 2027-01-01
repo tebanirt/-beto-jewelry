@@ -1,9 +1,15 @@
 import { createHmac, randomBytes, scryptSync, timingSafeEqual } from "crypto";
 
 export const ADMIN_SESSION_COOKIE = "beto_admin_session";
-const SESSION_DURATION_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
+const DAY_S = 24 * 60 * 60;
 
 export type StaffRole = "owner" | "assistant";
+
+/**
+ * 7 days for Rayane. 90 days for a staff login, so the phone app opens
+ * straight in: switching that login off on /admin/team still cuts it at once.
+ */
+export const sessionSeconds = (role: StaffRole) => (role === "assistant" ? 90 : 7) * DAY_S;
 
 /** Who is logged in. Rayane (ADMIN_PASSWORD) is the owner; Lauren is a staff_users row. */
 export type AdminSession = { role: StaffRole; userId: string; name: string };
@@ -26,7 +32,7 @@ function sign(payload: string): string {
  * roles existed carry only `expiresAt` and are read as the owner.
  */
 export function createSessionToken(session: AdminSession = OWNER): string {
-  const expiresAt = Date.now() + SESSION_DURATION_MS;
+  const expiresAt = Date.now() + sessionSeconds(session.role) * 1000;
   const payload = [expiresAt, session.role, session.userId, Buffer.from(session.name).toString("base64url")].join("|");
   return `${payload}.${sign(payload)}`;
 }

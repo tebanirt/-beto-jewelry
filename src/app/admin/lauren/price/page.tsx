@@ -17,7 +17,7 @@ export default async function PricePage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-medium text-beto-black mb-1">Price</h1>
+      <h1 className="font-display text-[1.75rem] leading-tight text-beto-black mb-1">Price</h1>
       <p className="text-sm text-beto-gray-light mb-6">
         Engagement rings in lab-grown diamond (E colour, VVS2, IGI certificate). Calculated from Rayane&apos;s real costs, before tax.
       </p>

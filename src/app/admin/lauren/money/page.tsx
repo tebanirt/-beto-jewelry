@@ -36,7 +36,7 @@ export default async function MoneyPage({ searchParams }: PageProps<"/admin/laur
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-medium text-beto-black">Money</h1>
+        <h1 className="font-display text-[1.75rem] leading-tight text-beto-black">Money</h1>
         <div className="flex items-center gap-3 text-sm">
           <Link href={link(shiftMonth(month, -1))} aria-label="Previous month" className="px-2">
             ←

@@ -356,7 +356,7 @@ export function ClientDetailsForm({
   const [form, setForm] = useState(initial);
   if (!open)
     return (
-      <button type="button" className="text-xs underline text-beto-gray-light" onClick={() => setOpen(true)}>
+      <button type="button" className="inline-flex items-center min-h-11 text-sm underline underline-offset-4 text-beto-gray" onClick={() => setOpen(true)}>
         Edit contact details
       </button>
     );
@@ -525,7 +525,7 @@ export function EditOrderButton({ clientId, order }: { clientId: string; order: 
   const [open, setOpen] = useState(false);
   if (open) return <OrderForm clientId={clientId} order={order} onDone={() => setOpen(false)} />;
   return (
-    <button type="button" className="text-xs underline text-beto-gray-light" onClick={() => setOpen(true)}>
+    <button type="button" className="inline-flex items-center min-h-11 text-sm underline underline-offset-4 text-beto-gray" onClick={() => setOpen(true)}>
       Edit order
     </button>
   );

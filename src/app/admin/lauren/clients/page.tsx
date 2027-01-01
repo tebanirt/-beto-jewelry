@@ -41,7 +41,7 @@ export default async function ClientsPage({ searchParams }: PageProps<"/admin/la
   const tab = (value: string, label: string) => (
     <Link
       href={value === "mine" ? "/admin/lauren/clients" : `/admin/lauren/clients?who=${value}`}
-      className={`text-xs px-3 py-1.5 border ${scope === value ? "bg-beto-black text-white border-beto-black" : "border-beto-gray-subtle text-beto-gray"}`}
+      className={`flex items-center min-h-11 text-sm px-3.5 border ${scope === value ? "bg-beto-black text-white border-beto-black" : "border-beto-gray-subtle text-beto-gray"}`}
     >
       {label}
     </Link>
@@ -49,7 +49,7 @@ export default async function ClientsPage({ searchParams }: PageProps<"/admin/la
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-medium text-beto-black">Clients</h1>
+      <h1 className="font-display text-[1.75rem] leading-tight text-beto-black">Clients</h1>
       {error && <p role="alert" className="text-sm text-red-700">Could not load everything: {error}</p>}
 
       <form className="flex gap-2" action="/admin/lauren/clients">
