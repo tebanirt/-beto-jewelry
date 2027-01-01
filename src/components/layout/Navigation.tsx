@@ -100,8 +100,8 @@ export default function Navigation() {
             <Image
               src="/brand/logo-mark.png"
               alt=""
-              width={1096}
-              height={616}
+              width={142}
+              height={80}
               priority
               className="transition-[filter] duration-300"
               style={{ height: 32, width: "auto", filter: overHero ? "brightness(0) invert(1)" : "none" }}
@@ -174,7 +174,7 @@ export default function Navigation() {
         >
           <div className="bj-gutter flex items-center justify-between" style={{ height: "var(--bj-header-top)" }}>
             <Link href={LINKS.home} aria-label={c.common.home} onClick={() => setOpen(false)} className="flex min-h-11 flex-col items-center justify-center gap-2">
-              <Image src="/brand/logo-mark.png" alt="" width={1096} height={616} style={{ height: 32, width: "auto", filter: "brightness(0) invert(1)" }} />
+              <Image src="/brand/logo-mark.png" alt="" width={142} height={80} style={{ height: 32, width: "auto", filter: "brightness(0) invert(1)" }} />
             </Link>
             <button
               type="button"

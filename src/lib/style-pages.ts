@@ -220,8 +220,8 @@ export const stylePages: StylePage[] = [
   {
     slug: "vintage",
     category: "engagement-rings",
-    heroImage: "/rings/ring-toi-et-moi-2.jpg",
-    heroImageAlt: { en: "A vintage-style engagement ring with intricate detail", fr: "Une bague de fiançailles de style vintage avec des détails complexes" },
+    heroImage: "/rings/marquise-gravee-gant.jpg",
+    heroImageAlt: { en: "A marquise engagement ring with an engraved yellow gold band, held in a black glove", fr: "Une bague de fiançailles marquise à l’anneau gravé en or jaune, tenue dans un gant noir" },
     relatedBlogSlugs: ["bagues-vintage-antiques-sur-mesure", "tendances-bagues-fiancailles-2026", "guide-styles-bagues-fiancailles"],
     en: {
       title: "Vintage-Style Engagement Rings",

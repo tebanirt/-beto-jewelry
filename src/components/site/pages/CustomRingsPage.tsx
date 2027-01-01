@@ -49,7 +49,7 @@ export default function CustomRingsPage() {
             </div>
           </div>
           <HeroLoop
-            src="/videos/sur-mesure/bague-tournante"
+            src="/videos/sur-mesure/marquise-gravee"
             alt={p.heroAlt}
             sizes="(max-width: 1000px) 100vw, 55vw"
             pauseLabel={c.common.pauseVideo}

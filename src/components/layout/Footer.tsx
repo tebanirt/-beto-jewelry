@@ -22,7 +22,7 @@ export default function Footer() {
       <div className="bj-container">
         <div className="grid grid-cols-2 gap-x-6 gap-y-12 sm:gap-x-10 lg:grid-cols-[minmax(0,1.3fr)_repeat(4,minmax(0,1fr))]">
           <div className="col-span-2 max-w-[340px] lg:col-span-1">
-            <Image src="/brand/logo-mark.png" alt="Beto Jewelry" width={1096} height={616} style={{ height: 40, width: "auto", filter: "brightness(0) invert(1)" }} />
+            <Image src="/brand/logo-mark.png" alt="Beto Jewelry" width={142} height={80} style={{ height: 40, width: "auto", filter: "brightness(0) invert(1)" }} />
             <p className="mt-6 text-[14px] leading-[1.7]">
               <T text={f.blurb} />
             </p>

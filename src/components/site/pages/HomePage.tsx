@@ -46,6 +46,11 @@ function HeroVideo() {
 
   return (
     <div className="bj-hero-media">
+      {/* Affiche sous la vidéo : le bon cadrage dès la première image, sur téléphone comme sur ordinateur. */}
+      <picture>
+        <source media="(max-width: 760px)" srcSet="/videos/hero-poster-mobile.jpg" />
+        <img src="/videos/hero-poster.jpg" alt="" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" style={{ objectPosition: "50% 45%" }} />
+      </picture>
       <video
         ref={ref}
         data-hero-video=""
@@ -55,12 +60,11 @@ function HeroVideo() {
         playsInline
         preload="auto"
         disablePictureInPicture
-        poster="/videos/hero-poster.jpg"
         aria-label={c.home.heroVideoLabel}
         className="absolute inset-0 h-full w-full object-cover"
         style={{ objectPosition: "50% 45%" }}
       >
-        <source src="/videos/hero-square.mp4" type="video/mp4" media="(max-width: 760px)" />
+        <source src="/videos/hero-mobile.mp4" type="video/mp4" media="(max-width: 760px)" />
         <source src="/videos/hero-1080.mp4" type="video/mp4" />
       </video>
       <button
