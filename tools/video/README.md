@@ -17,6 +17,8 @@ Règles de contenu et autorisations : voir `docs/business-ops-brief.md` §10.
 
 | Fichier | Rôle |
 |---|---|
+| **`REFERENCE_BAGUES.md`** | **Plan de référence des vidéos de bagues finies (« noir et or ») : qualité minimale et étalonnage obligatoires pour tout nouveau plan de bague. À lire en premier** |
+| `beto_look.py` | L'outil du plan de référence : cadre la bague, étalonne, contrôle la qualité (`--check`), exporte la LUT |
 | `reelkit.py` | Moteur : plans (étalonnage, recadrage 9:16, effets), grille 2×2, textes, assemblage, son |
 | `sfx.py` | Sound design synthétisé : bases `lux`, `velocity`, `ambient`, `edu`, plus whoosh, impact, scintillement, tick |
 | `layers2.js` | Cartes de texte (PNG transparents) aux couleurs de la marque |
