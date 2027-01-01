@@ -1,92 +1,15 @@
 "use client";
 
 import Link from "@/components/ui/LocaleLink";
-import { useEffect, useRef, useState } from "react";
 import { GOOGLE_REVIEW_URL } from "@/lib/constants";
 import { LINKS, PHONE_DISPLAY } from "@/lib/site-content";
 import Rich from "../Rich";
 import { useSite } from "../useSite";
-import { ArrowRight, ArrowUpRight, Check, Eyebrow, FinalCta, OfficeCards, PaymentOptions, RingPhoto, RuledList, SectionHead, T } from "../ui";
+import { ArrowRight, ArrowUpRight, Eyebrow, FinalCta, OfficeCards, PaymentOptions, RingPhoto, RuledList, SectionHead, T } from "../ui";
+import HeroFilm from "../HeroFilm";
 import VideoTiles, { LoopVideo } from "../VideoTiles";
 
 const sectionPad = { paddingTop: "clamp(88px, 10vw, 144px)", paddingBottom: "clamp(88px, 10vw, 144px)" };
-
-function HeroVideo() {
-  const { c } = useSite();
-  const ref = useRef<HTMLVideoElement>(null);
-  const [paused, setPaused] = useState(false);
-
-  // Muet forcé (iOS l'exige pour la lecture auto), respect de « moins de
-  // mouvement », et un bouton pause toujours visible (WCAG 2.2.2). Si la
-  // lecture auto est refusée (mode économie d'énergie), l'affiche reste.
-  useEffect(() => {
-    const v = ref.current;
-    if (!v) return;
-    v.muted = true;
-    v.defaultMuted = true;
-    const sync = () => setPaused(v.paused);
-    v.addEventListener("play", sync);
-    v.addEventListener("pause", sync);
-    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) v.pause();
-    else v.play().catch(sync);
-    sync();
-    return () => {
-      v.removeEventListener("play", sync);
-      v.removeEventListener("pause", sync);
-    };
-  }, []);
-
-  const toggle = () => {
-    const v = ref.current;
-    if (!v) return;
-    if (v.paused) v.play().catch(() => setPaused(true));
-    else v.pause();
-  };
-
-  return (
-    <div className="bj-hero-media">
-      {/* Affiche sous la vidéo : le bon cadrage dès la première image, sur téléphone comme sur ordinateur. */}
-      <picture>
-        <source media="(max-width: 760px)" srcSet="/videos/hero-poster-mobile.jpg" />
-        <img src="/videos/hero-poster.jpg" alt="" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" style={{ objectPosition: "50% 45%" }} />
-      </picture>
-      <video
-        ref={ref}
-        data-hero-video=""
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        disablePictureInPicture
-        aria-label={c.home.heroVideoLabel}
-        className="absolute inset-0 h-full w-full object-cover"
-        style={{ objectPosition: "50% 45%" }}
-      >
-        <source src="/videos/hero-mobile.mp4" type="video/mp4" media="(max-width: 760px)" />
-        <source src="/videos/hero-1080.mp4" type="video/mp4" />
-      </video>
-      <button
-        type="button"
-        className="bj-hero-toggle"
-        aria-pressed={paused}
-        aria-label={paused ? c.common.playVideo : c.common.pauseVideo}
-        onClick={toggle}
-      >
-        {paused ? (
-          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
-            <path d="M4 2.2v9.6L11.6 7z" />
-          </svg>
-        ) : (
-          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5">
-            <path d="M4.5 2.5v9M9.5 2.5v9" />
-          </svg>
-        )}
-      </button>
-    </div>
-  );
-}
 
 /** « À l'atelier » : quatre vrais plans (3D, établi, polissage, écrin). */
 function AtelierFilm() {
@@ -117,43 +40,8 @@ export default function HomePage() {
 
   return (
     <>
-      {/* ─── Hero ─── */}
-      <section aria-label={h.heroRegion} className="relative bg-beto-ink text-beto-offwhite">
-        <div className="bj-gutter bj-hero-wrap mx-auto" style={{ maxWidth: 1360, paddingTop: "var(--bj-header-top)" }}>
-          <div className="bj-hero-text">
-            <Eyebrow light className="mb-7">
-              {h.heroEyebrow}
-            </Eyebrow>
-            <h1 className="bj-serif text-balance text-beto-offwhite" style={{ fontSize: "clamp(46px, 5.6vw, 86px)", lineHeight: 1.02, letterSpacing: "-0.01em" }}>
-              <Rich text={h.heroTitle} lang={language} emClassName="text-beto-gold-light" />
-            </h1>
-            <p className="bj-hero-sub mt-7 text-pretty text-beto-stone" style={{ fontSize: 18, fontWeight: 300, lineHeight: 1.7, maxWidth: "30em" }}>
-              <T text={h.heroBody} />
-            </p>
-            <div className="bj-hero-cta mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
-              <div className="flex flex-col gap-2.5">
-                <Link href={LINKS.form} className="bj-btn bj-btn-gold">
-                  {c.common.seePrice}
-                </Link>
-                <span className="text-[12px] tracking-[.04em] text-beto-stone">{c.common.priceMicro}</span>
-              </div>
-              <Link href={LINKS.book} className="bj-tlink bj-tlink-light">
-                {c.common.bookConsultation}
-                <ArrowRight />
-              </Link>
-            </div>
-            <ul className="bj-hero-trust mt-12 flex flex-col gap-3 text-[13px] tracking-[.04em] text-beto-stone">
-              {h.heroTrust.map((t) => (
-                <li key={t} className="flex items-center gap-2.5">
-                  <Check />
-                  <T text={t} />
-                </li>
-              ))}
-            </ul>
-          </div>
-          <HeroVideo />
-        </div>
-      </section>
+      {/* ─── Hero : toutes les bagues en rotation, puis le titre ─── */}
+      <HeroFilm />
 
       {/* ─── Approche ─── */}
       <section aria-labelledby="approche" className="bj-gutter" style={{ paddingTop: "clamp(88px, 11vw, 160px)", paddingBottom: "clamp(88px, 11vw, 160px)" }}>
