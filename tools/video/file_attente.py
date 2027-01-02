@@ -4,6 +4,7 @@ Toujours en reel d'essai, passage MANUEL. Jamais dans le fil. Une seule publicat
   file_attente.py sons            vérifie chaque son (lecture seule)
   file_attente.py essai CLE       crée le conteneur et attend FINISHED, NE PUBLIE PAS
   file_attente.py tour            publie le reel dû le plus ancien qui n'est pas encore sorti (1 au maximum)
+  file_attente.py publie CLE      publie ce reel précis (réservé d'abord dans la table reel_queue)
   file_attente.py etat            ce qui est sorti, ce qui reste"""
 import json,sys,time,datetime as dt,os,re
 from zoneinfo import ZoneInfo
@@ -17,7 +18,7 @@ def sortis():
     if 'data' not in r: print(json.dumps({'ok':False,'erreur':'liste des reels illisible','detail':r},ensure_ascii=False)); sys.exit(1)
     return r['data']
 def conteneur(q):
-    f={'media_type':'REELS','video_url':q['video_url'],'caption':q['caption'],'trial_params':json.dumps({'graduation_strategy':'MANUAL'}),'audio_configuration':json.dumps({'audio_id':q['audio_id'],'audio_volume':100})}
+    f={'media_type':'REELS','video_url':q['video_url'],'caption':q['caption'],'trial_params':json.dumps({'graduation_strategy':'MANUAL'}),'thumb_offset':str(q.get('thumb_offset') or 0),'audio_configuration':json.dumps({'audio_id':q['audio_id'],'audio_volume':100})}
     if q.get('ia'): f['is_ai_generated']='true'
     c=post(f'{IG_USER}/media',f,120)
     if 'id' not in c: return None,c
@@ -36,9 +37,11 @@ def main(a):
         R=[q for q in Q if not fait(q)]
         if a[0]=='etat': print(json.dumps({'sortis':[q['key'] for q in Q if fait(q)],'restent':[(q['key'],q['at']) for q in R]},ensure_ascii=False)); return
         due=[q for q in R if q['video_url'] and dt.datetime.fromisoformat(q['at']).replace(tzinfo=TZ)<=now+dt.timedelta(minutes=5)]
-        if not due: print(json.dumps({'ok':True,'rien':'aucun reel dû'},ensure_ascii=False)); return
+        if not due and a[0]!='publie': print(json.dumps({'ok':True,'rien':'aucun reel dû'},ensure_ascii=False)); return
         last=max((dt.datetime.strptime(m['timestamp'],'%Y-%m-%dT%H:%M:%S%z') for m in L),default=None)
         if last and (now-last).total_seconds()<50*60: print(json.dumps({'ok':True,'rien':'un reel est sorti il y a moins de 50 minutes'},ensure_ascii=False)); return
+        if a[0]=='publie': due=[q for q in Q if q['key']==a[1] and not fait(q)]
+        if not due: print(json.dumps({'ok':False,'erreur':'déjà sorti ou clé inconnue'},ensure_ascii=False)); return
         q=due[0]; c,s=conteneur(q)
         if not c or s.get('status_code')!='FINISHED': print(json.dumps({'ok':False,'cle':q['key'],'erreur':'conteneur refusé, rien publié','detail':s},ensure_ascii=False)); sys.exit(1)
         j[q['key']]={'conteneur':c,'a':now.isoformat()}; json.dump(j,open(J,'w'))
