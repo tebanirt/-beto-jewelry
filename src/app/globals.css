@@ -541,14 +541,14 @@ video[data-hero-video]::-webkit-media-controls-panel {
   .bj-film-frame { width: 106vw; top: 37%; transform: translate(-50%, -46%); }
   .bj-film-stage::after { background: linear-gradient(180deg, rgba(15, 14, 12, 0.24) 0, rgba(15, 14, 12, 0.46) 34%, rgba(15, 14, 12, 0.46) 42%, rgba(15, 14, 12, 0.84) 56%, #0F0E0C 72%); }
   .bj-film-toggle { top: calc(var(--bj-header-top) + 44px); right: 20px; }
-  .bj-film-title { font-size: clamp(44px, 15vw, 92px); }
+  .bj-film-title { font-size: clamp(40px, 13.6vw, 92px); }
   .bj-film-sub { font-size: 16px; line-height: 1.55; }
   .bj-film-trust { justify-content: flex-start; flex-direction: column; }
 }
 /* petits téléphones : plus de place entre le titre et le texte */
 @media (max-width: 760px) and (max-height: 740px) {
   .bj-film-content { min-height: 660px; }
-  .bj-film-title { font-size: clamp(44px, 14.5vw, 64px); }
+  .bj-film-title { font-size: clamp(40px, 13.6vw, 64px); }
   .bj-film-frame { top: 34%; }
 }
 @media (prefers-reduced-motion: reduce) {

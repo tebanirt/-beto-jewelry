@@ -168,7 +168,7 @@ const fr = {
   },
   home: {
     heroEyebrow: "Bagues de fiançailles sur mesure",
-    heroTitle: "La prochaine est *la vôtre.*",
+    heroTitle: "Créez *votre* bague de rêve.",
     heroBody: "Rayane Tebani, joaillier diplômé, dessine chaque bague avec vous, puis la fait naître à son atelier de Montréal. Votre design 3D en 48 heures, votre bague en environ deux semaines.",
     heroTrust: ["Note de 5,0 ★ sur Google (20 avis)", "Joaillier diplômé (DEP)", "Plus de 500 créations", "Pierre centrale certifiée IGI", "Garantie de 12 mois"],
     heroVideoLabel: "Vidéo : cinq vraies bagues de fiançailles Beto Jewelry, filmées en rotation sur fond noir",
@@ -685,7 +685,7 @@ const en: SiteContent = {
   },
   home: {
     heroEyebrow: "Custom engagement rings",
-    heroTitle: "The next one is *yours.*",
+    heroTitle: "Create *your* dream ring.",
     heroBody: "Rayane Tebani, a certified jeweller, designs every ring with you, then brings it to life in his Montréal workshop. Your 3D design in 48 hours, your ring in about two weeks.",
     heroTrust: ["Rated 5.0 ★ on Google (20 reviews)", "Certified jeweller (DEP)", "Over 500 creations", "IGI-certified centre stone", "12-month warranty"],
     heroVideoLabel: "Video: five real Beto Jewelry engagement rings, filmed in rotation on a black background",
